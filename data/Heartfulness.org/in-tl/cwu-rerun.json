@@ -1,0 +1,1809 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+      "--project=chromium",
+      "--workers=3",
+      "--reporter=line,json"
+    ],
+    "configFile": "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\playwright.config.js",
+    "rootDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 3,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Heartfulness.org\\in-tl\\06_ConnectWithUs.spec.js",
+      "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - page & tabs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ shows Address/Comments, సాంకేతిక shows Country/Gender"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-001\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-001 | Page loads with జనరల్ tab selected and all General fields (Country, Gender, Message, consent) [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ shows Address/Comments, సాంకేతిక shows Country/Gender\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-11: Form validation messages on in-tl are in English (\"This field is required\", \"Please enter a valid email id\", \"Please enter a valid పేరు.\") - in-hi / in-mr show them translated"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-001c\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-001c | Validation messages are shown in Telugu [DEF-TL-CWU-11]\",\"error\":\"DEF-TL-CWU-11: Form validation messages on in-tl are in English (\\\"This field is required\\\", \\\"Please enter a valid email id\\\", \\\"Please enter a valid పేరు.\\\") - in-hi / in-mr show them translated\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: సాంకేతిక shows Country/Gender instead of Address/Comments"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-002\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-002 | సాంకేతిక tab shows Address and Comments instead of Country/Gender [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ has no Gender field"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-003\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-003 | Switching back to జనరల్ tab restores General fields (Gender) [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-004\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-004 | Country dropdown lists countries and allows selection\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-005\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-005 | Country dropdown can be operated with the keyboard\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-006\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-006 | Phone country-code picker opens and changes dial code (default +1 -> India +91)\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-007\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-007 | Gender radio buttons are mutually exclusive\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-008\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-008 | Consent checkbox can be checked and unchecked\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 85052,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - page & tabs: 9 scenarios - pass 0, known-defect 9, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-001 | Page loads with జనరల్ tab selected and all General fields (Country, Gender, Message, consent) [DEF-TL-CWU-1]",
+                      "duration": 9384
+                    },
+                    {
+                      "title": "HFN-TL-CWU-001c | Validation messages are shown in Telugu [DEF-TL-CWU-11]",
+                      "duration": 3298
+                    },
+                    {
+                      "title": "HFN-TL-CWU-002 | సాంకేతిక tab shows Address and Comments instead of Country/Gender [DEF-TL-CWU-1]",
+                      "duration": 5542
+                    },
+                    {
+                      "title": "HFN-TL-CWU-003 | Switching back to జనరల్ tab restores General fields (Gender) [DEF-TL-CWU-1]",
+                      "duration": 5419
+                    },
+                    {
+                      "title": "HFN-TL-CWU-004 | Country dropdown lists countries and allows selection",
+                      "duration": 11391
+                    },
+                    {
+                      "title": "HFN-TL-CWU-005 | Country dropdown can be operated with the keyboard",
+                      "duration": 11487
+                    },
+                    {
+                      "title": "HFN-TL-CWU-006 | Phone country-code picker opens and changes dial code (default +1 -> India +91)",
+                      "duration": 12496
+                    },
+                    {
+                      "title": "HFN-TL-CWU-007 | Gender radio buttons are mutually exclusive",
+                      "duration": 11567
+                    },
+                    {
+                      "title": "HFN-TL-CWU-008 | Consent checkbox can be checked and unchecked",
+                      "duration": 13112
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:15:41.111Z",
+                  "annotations": [
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ shows Address/Comments, సాంకేతిక shows Country/Gender"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-001\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-001 | Page loads with జనరల్ tab selected and all General fields (Country, Gender, Message, consent) [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ shows Address/Comments, సాంకేతిక shows Country/Gender\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-11: Form validation messages on in-tl are in English (\"This field is required\", \"Please enter a valid email id\", \"Please enter a valid పేరు.\") - in-hi / in-mr show them translated"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-001c\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-001c | Validation messages are shown in Telugu [DEF-TL-CWU-11]\",\"error\":\"DEF-TL-CWU-11: Form validation messages on in-tl are in English (\\\"This field is required\\\", \\\"Please enter a valid email id\\\", \\\"Please enter a valid పేరు.\\\") - in-hi / in-mr show them translated\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: సాంకేతిక shows Country/Gender instead of Address/Comments"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-002\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-002 | సాంకేతిక tab shows Address and Comments instead of Country/Gender [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-1: జనరల్/సాంకేతిక tab contents are swapped: జనరల్ has no Gender field"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-003\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-003 | Switching back to జనరల్ tab restores General fields (Gender) [DEF-TL-CWU-1]\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-004\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-004 | Country dropdown lists countries and allows selection\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-005\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-005 | Country dropdown can be operated with the keyboard\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-006\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-006 | Phone country-code picker opens and changes dial code (default +1 -> India +91)\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-007\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-007 | Gender radio buttons are mutually exclusive\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-008\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-008 | Consent checkbox can be checked and unchecked\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAwMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAwMSB8IFBhZ2UgbG9hZHMgd2l0aCDgsJzgsKjgsLDgsLLgsY0gdGFiIHNlbGVjdGVkIGFuZCBhbGwgR2VuZXJhbCBmaWVsZHMgKENvdW50cnksIEdlbmRlciwgTWVzc2FnZSwgY29uc2VudCkgW0RFRi1UTC1DV1UtMV0iLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTE6IOCwnOCwqOCwsOCwsuCxjS/gsLjgsL7gsILgsJXgsYfgsKTgsL/gsJUgdGFiIGNvbnRlbnRzIGFyZSBzd2FwcGVkOiDgsJzgsKjgsLDgsLLgsY0gc2hvd3MgQWRkcmVzcy9Db21tZW50cywg4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVIHNob3dzIENvdW50cnkvR2VuZGVyIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMDFjIiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDAxYyB8IFZhbGlkYXRpb24gbWVzc2FnZXMgYXJlIHNob3duIGluIFRlbHVndSBbREVGLVRMLUNXVS0xMV0iLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTExOiBGb3JtIHZhbGlkYXRpb24gbWVzc2FnZXMgb24gaW4tdGwgYXJlIGluIEVuZ2xpc2ggKFwiVGhpcyBmaWVsZCBpcyByZXF1aXJlZFwiLCBcIlBsZWFzZSBlbnRlciBhIHZhbGlkIGVtYWlsIGlkXCIsIFwiUGxlYXNlIGVudGVyIGEgdmFsaWQg4LCq4LGH4LCw4LGBLlwiKSAtIGluLWhpIC8gaW4tbXIgc2hvdyB0aGVtIHRyYW5zbGF0ZWQiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAwMiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAwMiB8IOCwuOCwvuCwguCwleCxh+CwpOCwv+CwlSB0YWIgc2hvd3MgQWRkcmVzcyBhbmQgQ29tbWVudHMgaW5zdGVhZCBvZiBDb3VudHJ5L0dlbmRlciBbREVGLVRMLUNXVS0xXSIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDAzIiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDAzIHwgU3dpdGNoaW5nIGJhY2sgdG8g4LCc4LCo4LCw4LCy4LGNIHRhYiByZXN0b3JlcyBHZW5lcmFsIGZpZWxkcyAoR2VuZGVyKSBbREVGLVRMLUNXVS0xXSIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDA0IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDA0IHwgQ291bnRyeSBkcm9wZG93biBsaXN0cyBjb3VudHJpZXMgYW5kIGFsbG93cyBzZWxlY3Rpb24iLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAwNSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAwNSB8IENvdW50cnkgZHJvcGRvd24gY2FuIGJlIG9wZXJhdGVkIHdpdGggdGhlIGtleWJvYXJkIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMDYiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMDYgfCBQaG9uZSBjb3VudHJ5LWNvZGUgcGlja2VyIG9wZW5zIGFuZCBjaGFuZ2VzIGRpYWwgY29kZSAoZGVmYXVsdCArMSAtPiBJbmRpYSArOTEpIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMDciLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMDcgfCBHZW5kZXIgcmFkaW8gYnV0dG9ucyBhcmUgbXV0dWFsbHkgZXhjbHVzaXZlIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMDgiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMDggfCBDb25zZW50IGNoZWNrYm94IGNhbiBiZSBjaGVja2VkIGFuZCB1bmNoZWNrZWQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-d57ec9d96ca0a9e8c8fb",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (1/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-010\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-010 | Submitting empty General form shows \\\"This field is required\\\" for every mandatory field\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"First Name\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Last Name\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Email\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Phone Number\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Country\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Gender\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Consent checkbox\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Newsletter checkbox\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011c\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011c | General \\\"Message\\\" (వివరణ) field exists and is optional\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011d\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011d | Newsletter subscription checkbox is optional\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-011b\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011b | All fields filled except reCAPTCHA -> only the reCAPTCHA error remains\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 144166,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (1/3): 12 scenarios - pass 0, known-defect 12, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-010 | Submitting empty General form shows \"This field is required\" for every mandatory field",
+                      "duration": 12710
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"First Name\" is mandatory and its error clears once filled",
+                      "duration": 11542
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Last Name\" is mandatory and its error clears once filled",
+                      "duration": 11517
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Email\" is mandatory and its error clears once filled",
+                      "duration": 11969
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Phone Number\" is mandatory and its error clears once filled",
+                      "duration": 11493
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Country\" is mandatory and its error clears once filled",
+                      "duration": 11726
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Gender\" is mandatory and its error clears once filled",
+                      "duration": 11859
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Consent checkbox\" is mandatory and its error clears once filled",
+                      "duration": 12071
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011 | \"Newsletter checkbox\" is mandatory and its error clears once filled",
+                      "duration": 12761
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011c | General \"Message\" (వివరణ) field exists and is optional",
+                      "duration": 11810
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011d | Newsletter subscription checkbox is optional",
+                      "duration": 11771
+                    },
+                    {
+                      "title": "HFN-TL-CWU-011b | All fields filled except reCAPTCHA -> only the reCAPTCHA error remains",
+                      "duration": 11469
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:15:41.153Z",
+                  "annotations": [
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-010\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-010 | Submitting empty General form shows \\\"This field is required\\\" for every mandatory field\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"First Name\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Last Name\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Email\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Phone Number\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Country\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Gender\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Consent checkbox\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011 | \\\"Newsletter checkbox\\\" is mandatory and its error clears once filled\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011c\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011c | General \\\"Message\\\" (వివరణ) field exists and is optional\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011d\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011d | Newsletter subscription checkbox is optional\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-011b\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-011b | All fields filled except reCAPTCHA -> only the reCAPTCHA error remains\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMCIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMCB8IFN1Ym1pdHRpbmcgZW1wdHkgR2VuZXJhbCBmb3JtIHNob3dzIFwiVGhpcyBmaWVsZCBpcyByZXF1aXJlZFwiIGZvciBldmVyeSBtYW5kYXRvcnkgZmllbGQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMSB8IFwiRmlyc3QgTmFtZVwiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDExIiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDExIHwgXCJMYXN0IE5hbWVcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMSB8IFwiRW1haWxcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMSB8IFwiUGhvbmUgTnVtYmVyXCIgaXMgbWFuZGF0b3J5IGFuZCBpdHMgZXJyb3IgY2xlYXJzIG9uY2UgZmlsbGVkIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTEiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTEgfCBcIkNvdW50cnlcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMSB8IFwiR2VuZGVyXCIgaXMgbWFuZGF0b3J5IGFuZCBpdHMgZXJyb3IgY2xlYXJzIG9uY2UgZmlsbGVkIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTEiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTEgfCBcIkNvbnNlbnQgY2hlY2tib3hcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMSB8IFwiTmV3c2xldHRlciBjaGVja2JveFwiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDExYyIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMWMgfCBHZW5lcmFsIFwiTWVzc2FnZVwiICjgsLXgsL/gsLXgsLDgsKMpIGZpZWxkIGV4aXN0cyBhbmQgaXMgb3B0aW9uYWwiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMWQiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTFkIHwgTmV3c2xldHRlciBzdWJzY3JpcHRpb24gY2hlY2tib3ggaXMgb3B0aW9uYWwiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMWIiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTFiIHwgQWxsIGZpZWxkcyBmaWxsZWQgZXhjZXB0IHJlQ0FQVENIQSAtPiBvbmx5IHRoZSByZUNBUFRDSEEgZXJyb3IgcmVtYWlucyIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-afcc7fdd78278c82ac27",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (2/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"plainaddress\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc@\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc@@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc def@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-012b\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012b | Email with consecutive dots in domain is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-013\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-013 | Valid email does not show the email error\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"12345\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"@@##$$\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"   \\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"Test123\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"Test@QA\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 143672,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (2/3): 12 scenarios - pass 0, known-defect 12, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-012 | Invalid email \"plainaddress\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 12769
+                    },
+                    {
+                      "title": "HFN-TL-CWU-012 | Invalid email \"abc@\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 11779
+                    },
+                    {
+                      "title": "HFN-TL-CWU-012 | Invalid email \"@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 11946
+                    },
+                    {
+                      "title": "HFN-TL-CWU-012 | Invalid email \"abc@@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 11773
+                    },
+                    {
+                      "title": "HFN-TL-CWU-012 | Invalid email \"abc def@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 11720
+                    },
+                    {
+                      "title": "HFN-TL-CWU-012b | Email with consecutive dots in domain is rejected",
+                      "duration": 11832
+                    },
+                    {
+                      "title": "HFN-TL-CWU-013 | Valid email does not show the email error",
+                      "duration": 11777
+                    },
+                    {
+                      "title": "HFN-TL-CWU-014 | Invalid First Name \"12345\" shows \"Please enter a valid పేరు.\"",
+                      "duration": 11961
+                    },
+                    {
+                      "title": "HFN-TL-CWU-014 | Invalid First Name \"@@##$$\" shows \"Please enter a valid పేరు.\"",
+                      "duration": 11608
+                    },
+                    {
+                      "title": "HFN-TL-CWU-014 | Invalid First Name \"   \" shows \"Please enter a valid పేరు.\"",
+                      "duration": 11575
+                    },
+                    {
+                      "title": "HFN-TL-CWU-014 | Invalid First Name \"Test123\" shows \"Please enter a valid పేరు.\"",
+                      "duration": 11856
+                    },
+                    {
+                      "title": "HFN-TL-CWU-014 | Invalid First Name \"Test@QA\" shows \"Please enter a valid పేరు.\"",
+                      "duration": 11742
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:15:41.212Z",
+                  "annotations": [
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"plainaddress\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc@\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc@@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012 | Invalid email \\\"abc def@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-012b\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-012b | Email with consecutive dots in domain is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-013\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-013 | Valid email does not show the email error\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"12345\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"@@##$$\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"   \\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"Test123\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-014\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-014 | Invalid First Name \\\"Test@QA\\\" shows \\\"Please enter a valid పేరు.\\\"\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMiB8IEludmFsaWQgZW1haWwgXCJwbGFpbmFkZHJlc3NcIiBzaG93cyBcIi9QbGVhc2UgZW50ZXIgYSB2YWxpZCBlbWFpbCBpZHzgsKbgsK/gsJrgsYfgsLjgsL8g4LC44LCw4LGI4LCoIOCwiOCwruCxhuCwr+Cwv+CwsuCxjSDgsKjgsK7gsYvgsKbgsYEg4LCa4LGH4LCv4LCC4LCh4LC/L1wiIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTIiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTIgfCBJbnZhbGlkIGVtYWlsIFwiYWJjQFwiIHNob3dzIFwiL1BsZWFzZSBlbnRlciBhIHZhbGlkIGVtYWlsIGlkfOCwpuCwr+CwmuCxh+CwuOCwvyDgsLjgsLDgsYjgsKgg4LCI4LCu4LGG4LCv4LC/4LCy4LGNIOCwqOCwruCxi+CwpuCxgSDgsJrgsYfgsK/gsILgsKHgsL8vXCIiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMiB8IEludmFsaWQgZW1haWwgXCJAZG9tYWluLmNvbVwiIHNob3dzIFwiL1BsZWFzZSBlbnRlciBhIHZhbGlkIGVtYWlsIGlkfOCwpuCwr+CwmuCxh+CwuOCwvyDgsLjgsLDgsYjgsKgg4LCI4LCu4LGG4LCv4LC/4LCy4LGNIOCwqOCwruCxi+CwpuCxgSDgsJrgsYfgsK/gsILgsKHgsL8vXCIiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxMiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMiB8IEludmFsaWQgZW1haWwgXCJhYmNAQGRvbWFpbi5jb21cIiBzaG93cyBcIi9QbGVhc2UgZW50ZXIgYSB2YWxpZCBlbWFpbCBpZHzgsKbgsK/gsJrgsYfgsLjgsL8g4LC44LCw4LGI4LCoIOCwiOCwruCxhuCwr+Cwv+CwsuCxjSDgsKjgsK7gsYvgsKbgsYEg4LCa4LGH4LCv4LCC4LCh4LC/L1wiIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTIiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTIgfCBJbnZhbGlkIGVtYWlsIFwiYWJjIGRlZkBkb21haW4uY29tXCIgc2hvd3MgXCIvUGxlYXNlIGVudGVyIGEgdmFsaWQgZW1haWwgaWR84LCm4LCv4LCa4LGH4LC44LC/IOCwuOCwsOCxiOCwqCDgsIjgsK7gsYbgsK/gsL/gsLLgsY0g4LCo4LCu4LGL4LCm4LGBIOCwmuCxh+Cwr+CwguCwoeCwvy9cIiIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDEyYiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxMmIgfCBFbWFpbCB3aXRoIGNvbnNlY3V0aXZlIGRvdHMgaW4gZG9tYWluIGlzIHJlamVjdGVkIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTMiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTMgfCBWYWxpZCBlbWFpbCBkb2VzIG5vdCBzaG93IHRoZSBlbWFpbCBlcnJvciIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDE0IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDE0IHwgSW52YWxpZCBGaXJzdCBOYW1lIFwiMTIzNDVcIiBzaG93cyBcIlBsZWFzZSBlbnRlciBhIHZhbGlkIOCwquCxh+CwsOCxgS5cIiIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDE0IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDE0IHwgSW52YWxpZCBGaXJzdCBOYW1lIFwiQEAjIyQkXCIgc2hvd3MgXCJQbGVhc2UgZW50ZXIgYSB2YWxpZCDgsKrgsYfgsLDgsYEuXCIiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxNCIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxNCB8IEludmFsaWQgRmlyc3QgTmFtZSBcIiAgIFwiIHNob3dzIFwiUGxlYXNlIGVudGVyIGEgdmFsaWQg4LCq4LGH4LCw4LGBLlwiIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTQiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTQgfCBJbnZhbGlkIEZpcnN0IE5hbWUgXCJUZXN0MTIzXCIgc2hvd3MgXCJQbGVhc2UgZW50ZXIgYSB2YWxpZCDgsKrgsYfgsLDgsYEuXCIiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxNCIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxNCB8IEludmFsaWQgRmlyc3QgTmFtZSBcIlRlc3RAUUFcIiBzaG93cyBcIlBsZWFzZSBlbnRlciBhIHZhbGlkIOCwquCxh+CwsOCxgS5cIiIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-5e3649bb0f6c3152a946",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (3/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-015\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-015 | Invalid Last Name (digits / symbols) is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-016\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-016 | Name with hyphen/apostrophe/space is accepted\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-017\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-017 | Phone number with too few digits is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-018\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-018 | Phone field ignores alphabetic characters\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-019\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-019 | Mandatory text fields containing only spaces are treated as empty\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-020\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-020 | Submit without reCAPTCHA keeps the user on the form (no success message)\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 71776,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - General (Country/Gender) form validations (3/3): 6 scenarios - pass 0, known-defect 6, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-015 | Invalid Last Name (digits / symbols) is rejected",
+                      "duration": 12095
+                    },
+                    {
+                      "title": "HFN-TL-CWU-016 | Name with hyphen/apostrophe/space is accepted",
+                      "duration": 11720
+                    },
+                    {
+                      "title": "HFN-TL-CWU-017 | Phone number with too few digits is rejected",
+                      "duration": 11760
+                    },
+                    {
+                      "title": "HFN-TL-CWU-018 | Phone field ignores alphabetic characters",
+                      "duration": 11776
+                    },
+                    {
+                      "title": "HFN-TL-CWU-019 | Mandatory text fields containing only spaces are treated as empty",
+                      "duration": 11828
+                    },
+                    {
+                      "title": "HFN-TL-CWU-020 | Submit without reCAPTCHA keeps the user on the form (no success message)",
+                      "duration": 11903
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:17:06.897Z",
+                  "annotations": [
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-015\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-015 | Invalid Last Name (digits / symbols) is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-016\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-016 | Name with hyphen/apostrophe/space is accepted\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-017\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-017 | Phone number with too few digits is rejected\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-018\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-018 | Phone field ignores alphabetic characters\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-019\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-019 | Mandatory text fields containing only spaces are treated as empty\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-020\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-020 | Submit without reCAPTCHA keeps the user on the form (no success message)\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxNSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxNSB8IEludmFsaWQgTGFzdCBOYW1lIChkaWdpdHMgLyBzeW1ib2xzKSBpcyByZWplY3RlZCIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDE2IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDE2IHwgTmFtZSB3aXRoIGh5cGhlbi9hcG9zdHJvcGhlL3NwYWNlIGlzIGFjY2VwdGVkIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMTciLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMTcgfCBQaG9uZSBudW1iZXIgd2l0aCB0b28gZmV3IGRpZ2l0cyBpcyByZWplY3RlZCIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMTA6IENsaWNraW5nIHRoZSBcIuCwuOCwvuCwguCwleCxh+CwpOCwv+CwlVwiIChUZWNobmljYWwpIHRhYiBjcmFzaGVzIHRoZSBwYWdlOiBcIlNvbWV0aGluZyB3ZW50IHdyb25nISBDYW5ub3QgcmVhZCBwcm9wZXJ0aWVzIG9mIG51bGwgKHJlYWRpbmcgJ21hcCcpXCIgLSB0aGUgQ291bnRyeS9HZW5kZXIgZm9ybSBjYW5ub3QgYmUgcmVhY2hlZCBvbiBpbi10bCIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDE4IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDE4IHwgUGhvbmUgZmllbGQgaWdub3JlcyBhbHBoYWJldGljIGNoYXJhY3RlcnMiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAxOSIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAxOSB8IE1hbmRhdG9yeSB0ZXh0IGZpZWxkcyBjb250YWluaW5nIG9ubHkgc3BhY2VzIGFyZSB0cmVhdGVkIGFzIGVtcHR5IiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMjAiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMjAgfCBTdWJtaXQgd2l0aG91dCByZUNBUFRDSEEga2VlcHMgdGhlIHVzZXIgb24gdGhlIGZvcm0gKG5vIHN1Y2Nlc3MgbWVzc2FnZSkiLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTEwOiBDbGlja2luZyB0aGUgXCLgsLjgsL7gsILgsJXgsYfgsKTgsL/gsJVcIiAoVGVjaG5pY2FsKSB0YWIgY3Jhc2hlcyB0aGUgcGFnZTogXCJTb21ldGhpbmcgd2VudCB3cm9uZyEgQ2Fubm90IHJlYWQgcHJvcGVydGllcyBvZiBudWxsIChyZWFkaW5nICdtYXAnKVwiIC0gdGhlIENvdW50cnkvR2VuZGVyIGZvcm0gY2Fubm90IGJlIHJlYWNoZWQgb24gaW4tdGwiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-a76ca13ec2f1bf6c4689",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (1/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-021\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-021 | Submitting empty Technical form shows required errors\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-022\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-022 | Technical form: invalid email and name are rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-023\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-023 | Technical form: errors clear as Address and Comments are filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"First Name\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Last Name\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Email\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Phone Number\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Address\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Comments\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox (with Terms of Use / Privacy Policy links)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Consent checkbox\\\" is mandatory and its error clears once filled [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox (with Terms of Use / Privacy Policy links)\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-041\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-041 | Technical: all fields filled except reCAPTCHA -> only the reCAPTCHA error remains\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"plainaddress\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 48871,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (1/3): 12 scenarios - pass 11, known-defect 1, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-021 | Submitting empty Technical form shows required errors",
+                      "duration": 4101
+                    },
+                    {
+                      "title": "HFN-TL-CWU-022 | Technical form: invalid email and name are rejected",
+                      "duration": 3400
+                    },
+                    {
+                      "title": "HFN-TL-CWU-023 | Technical form: errors clear as Address and Comments are filled",
+                      "duration": 4159
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"First Name\" is mandatory and its error clears once filled",
+                      "duration": 4424
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Last Name\" is mandatory and its error clears once filled",
+                      "duration": 3228
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Email\" is mandatory and its error clears once filled",
+                      "duration": 3236
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Phone Number\" is mandatory and its error clears once filled",
+                      "duration": 3383
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Address\" is mandatory and its error clears once filled",
+                      "duration": 3359
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Comments\" is mandatory and its error clears once filled",
+                      "duration": 3394
+                    },
+                    {
+                      "title": "HFN-TL-CWU-040 | Technical: \"Consent checkbox\" is mandatory and its error clears once filled [DEF-TL-CWU-2]",
+                      "duration": 8619
+                    },
+                    {
+                      "title": "HFN-TL-CWU-041 | Technical: all fields filled except reCAPTCHA -> only the reCAPTCHA error remains",
+                      "duration": 3478
+                    },
+                    {
+                      "title": "HFN-TL-CWU-042 | Technical: invalid email \"plainaddress\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 3821
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:18:05.865Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-021\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-021 | Submitting empty Technical form shows required errors\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-022\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-022 | Technical form: invalid email and name are rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-023\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-023 | Technical form: errors clear as Address and Comments are filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"First Name\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Last Name\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Email\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Phone Number\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Address\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Comments\\\" is mandatory and its error clears once filled\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox (with Terms of Use / Privacy Policy links)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-040\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-040 | Technical: \\\"Consent checkbox\\\" is mandatory and its error clears once filled [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox (with Terms of Use / Privacy Policy links)\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-041\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-041 | Technical: all fields filled except reCAPTCHA -> only the reCAPTCHA error remains\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"plainaddress\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAyMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMjEgfCBTdWJtaXR0aW5nIGVtcHR5IFRlY2huaWNhbCBmb3JtIHNob3dzIHJlcXVpcmVkIGVycm9ycyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDIyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAyMiB8IFRlY2huaWNhbCBmb3JtOiBpbnZhbGlkIGVtYWlsIGFuZCBuYW1lIGFyZSByZWplY3RlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDIzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAyMyB8IFRlY2huaWNhbCBmb3JtOiBlcnJvcnMgY2xlYXIgYXMgQWRkcmVzcyBhbmQgQ29tbWVudHMgYXJlIGZpbGxlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MCB8IFRlY2huaWNhbDogXCJGaXJzdCBOYW1lXCIgaXMgbWFuZGF0b3J5IGFuZCBpdHMgZXJyb3IgY2xlYXJzIG9uY2UgZmlsbGVkIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQwIHwgVGVjaG5pY2FsOiBcIkxhc3QgTmFtZVwiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MCB8IFRlY2huaWNhbDogXCJFbWFpbFwiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MCB8IFRlY2huaWNhbDogXCJQaG9uZSBOdW1iZXJcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0MCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDAgfCBUZWNobmljYWw6IFwiQWRkcmVzc1wiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MCB8IFRlY2huaWNhbDogXCJDb21tZW50c1wiIGlzIG1hbmRhdG9yeSBhbmQgaXRzIGVycm9yIGNsZWFycyBvbmNlIGZpbGxlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQwIiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQwIHwgVGVjaG5pY2FsOiBcIkNvbnNlbnQgY2hlY2tib3hcIiBpcyBtYW5kYXRvcnkgYW5kIGl0cyBlcnJvciBjbGVhcnMgb25jZSBmaWxsZWQgW0RFRi1UTC1DV1UtMl0iLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTI6IFRlY2huaWNhbCAoQWRkcmVzcy9Db21tZW50cykgZm9ybSBoYXMgbm8gY29uc2VudCBjaGVja2JveCAod2l0aCBUZXJtcyBvZiBVc2UgLyBQcml2YWN5IFBvbGljeSBsaW5rcykiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0MSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDEgfCBUZWNobmljYWw6IGFsbCBmaWVsZHMgZmlsbGVkIGV4Y2VwdCByZUNBUFRDSEEgLT4gb25seSB0aGUgcmVDQVBUQ0hBIGVycm9yIHJlbWFpbnMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0MiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDIgfCBUZWNobmljYWw6IGludmFsaWQgZW1haWwgXCJwbGFpbmFkZHJlc3NcIiBzaG93cyBcIi9QbGVhc2UgZW50ZXIgYSB2YWxpZCBlbWFpbCBpZHzgsKbgsK/gsJrgsYfgsLjgsL8g4LC44LCw4LGI4LCoIOCwiOCwruCxhuCwr+Cwv+CwsuCxjSDgsKjgsK7gsYvgsKbgsYEg4LCa4LGH4LCv4LCC4LCh4LC/L1wiIiwKICAiZXJyb3IiOiAiIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-7dbcb5e7ce3e673e9792",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (2/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc@\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc@@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc def@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-043\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-043 | Technical: valid email does not show the email error\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"12345\\\" is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"@@##$$\\\" is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"   \\\" is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"Test123\\\" is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"Test@QA\\\" is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-045\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-045 | Technical: invalid Last Name (digits / symbols) is rejected\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-6: Valid names containing hyphen/apostrophe (e.g. Mary-Ann O'Neil) are rejected (same as in-en DEF-011)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-046\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-046 | Technical: name with hyphen/apostrophe is accepted [DEF-TL-CWU-6]\",\"error\":\"DEF-TL-CWU-6: Valid names containing hyphen/apostrophe (e.g. Mary-Ann O'Neil) are rejected (same as in-en DEF-011)\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 55552,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (2/3): 12 scenarios - pass 11, known-defect 1, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-042 | Technical: invalid email \"abc@\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 4046
+                    },
+                    {
+                      "title": "HFN-TL-CWU-042 | Technical: invalid email \"@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 3300
+                    },
+                    {
+                      "title": "HFN-TL-CWU-042 | Technical: invalid email \"abc@@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 3961
+                    },
+                    {
+                      "title": "HFN-TL-CWU-042 | Technical: invalid email \"abc def@domain.com\" shows \"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\"",
+                      "duration": 3855
+                    },
+                    {
+                      "title": "HFN-TL-CWU-043 | Technical: valid email does not show the email error",
+                      "duration": 3089
+                    },
+                    {
+                      "title": "HFN-TL-CWU-044 | Technical: invalid First Name \"12345\" is rejected",
+                      "duration": 3191
+                    },
+                    {
+                      "title": "HFN-TL-CWU-044 | Technical: invalid First Name \"@@##$$\" is rejected",
+                      "duration": 2957
+                    },
+                    {
+                      "title": "HFN-TL-CWU-044 | Technical: invalid First Name \"   \" is rejected",
+                      "duration": 3009
+                    },
+                    {
+                      "title": "HFN-TL-CWU-044 | Technical: invalid First Name \"Test123\" is rejected",
+                      "duration": 3042
+                    },
+                    {
+                      "title": "HFN-TL-CWU-044 | Technical: invalid First Name \"Test@QA\" is rejected",
+                      "duration": 3265
+                    },
+                    {
+                      "title": "HFN-TL-CWU-045 | Technical: invalid Last Name (digits / symbols) is rejected",
+                      "duration": 3308
+                    },
+                    {
+                      "title": "HFN-TL-CWU-046 | Technical: name with hyphen/apostrophe is accepted [DEF-TL-CWU-6]",
+                      "duration": 18231
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:18:06.111Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc@\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc@@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-042\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-042 | Technical: invalid email \\\"abc def@domain.com\\\" shows \\\"/Please enter a valid email id|దయచేసి సరైన ఈమెయిల్ నమోదు చేయండి/\\\"\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-043\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-043 | Technical: valid email does not show the email error\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"12345\\\" is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"@@##$$\\\" is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"   \\\" is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"Test123\\\" is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-044\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-044 | Technical: invalid First Name \\\"Test@QA\\\" is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-045\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-045 | Technical: invalid Last Name (digits / symbols) is rejected\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-6: Valid names containing hyphen/apostrophe (e.g. Mary-Ann O'Neil) are rejected (same as in-en DEF-011)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-046\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-046 | Technical: name with hyphen/apostrophe is accepted [DEF-TL-CWU-6]\",\"error\":\"DEF-TL-CWU-6: Valid names containing hyphen/apostrophe (e.g. Mary-Ann O'Neil) are rejected (same as in-en DEF-011)\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0MiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDIgfCBUZWNobmljYWw6IGludmFsaWQgZW1haWwgXCJhYmNAXCIgc2hvd3MgXCIvUGxlYXNlIGVudGVyIGEgdmFsaWQgZW1haWwgaWR84LCm4LCv4LCa4LGH4LC44LC/IOCwuOCwsOCxiOCwqCDgsIjgsK7gsYbgsK/gsL/gsLLgsY0g4LCo4LCu4LGL4LCm4LGBIOCwmuCxh+Cwr+CwguCwoeCwvy9cIiIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MiB8IFRlY2huaWNhbDogaW52YWxpZCBlbWFpbCBcIkBkb21haW4uY29tXCIgc2hvd3MgXCIvUGxlYXNlIGVudGVyIGEgdmFsaWQgZW1haWwgaWR84LCm4LCv4LCa4LGH4LC44LC/IOCwuOCwsOCxiOCwqCDgsIjgsK7gsYbgsK/gsL/gsLLgsY0g4LCo4LCu4LGL4LCm4LGBIOCwmuCxh+Cwr+CwguCwoeCwvy9cIiIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0MiB8IFRlY2huaWNhbDogaW52YWxpZCBlbWFpbCBcImFiY0BAZG9tYWluLmNvbVwiIHNob3dzIFwiL1BsZWFzZSBlbnRlciBhIHZhbGlkIGVtYWlsIGlkfOCwpuCwr+CwmuCxh+CwuOCwvyDgsLjgsLDgsYjgsKgg4LCI4LCu4LGG4LCv4LC/4LCy4LGNIOCwqOCwruCxi+CwpuCxgSDgsJrgsYfgsK/gsILgsKHgsL8vXCIiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0MiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDIgfCBUZWNobmljYWw6IGludmFsaWQgZW1haWwgXCJhYmMgZGVmQGRvbWFpbi5jb21cIiBzaG93cyBcIi9QbGVhc2UgZW50ZXIgYSB2YWxpZCBlbWFpbCBpZHzgsKbgsK/gsJrgsYfgsLjgsL8g4LC44LCw4LGI4LCoIOCwiOCwruCxhuCwr+Cwv+CwsuCxjSDgsKjgsK7gsYvgsKbgsYEg4LCa4LGH4LCv4LCC4LCh4LC/L1wiIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQzIHwgVGVjaG5pY2FsOiB2YWxpZCBlbWFpbCBkb2VzIG5vdCBzaG93IHRoZSBlbWFpbCBlcnJvciIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQ0IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0NCB8IFRlY2huaWNhbDogaW52YWxpZCBGaXJzdCBOYW1lIFwiMTIzNDVcIiBpcyByZWplY3RlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQ0IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0NCB8IFRlY2huaWNhbDogaW52YWxpZCBGaXJzdCBOYW1lIFwiQEAjIyQkXCIgaXMgcmVqZWN0ZWQiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0NCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDQgfCBUZWNobmljYWw6IGludmFsaWQgRmlyc3QgTmFtZSBcIiAgIFwiIGlzIHJlamVjdGVkIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQ0IHwgVGVjaG5pY2FsOiBpbnZhbGlkIEZpcnN0IE5hbWUgXCJUZXN0MTIzXCIgaXMgcmVqZWN0ZWQiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0NCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDQgfCBUZWNobmljYWw6IGludmFsaWQgRmlyc3QgTmFtZSBcIlRlc3RAUUFcIiBpcyByZWplY3RlZCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1UTC1DV1UtMDQ1IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0NSB8IFRlY2huaWNhbDogaW52YWxpZCBMYXN0IE5hbWUgKGRpZ2l0cyAvIHN5bWJvbHMpIGlzIHJlamVjdGVkIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDYiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDYgfCBUZWNobmljYWw6IG5hbWUgd2l0aCBoeXBoZW4vYXBvc3Ryb3BoZSBpcyBhY2NlcHRlZCBbREVGLVRMLUNXVS02XSIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtNjogVmFsaWQgbmFtZXMgY29udGFpbmluZyBoeXBoZW4vYXBvc3Ryb3BoZSAoZS5nLiBNYXJ5LUFubiBPJ05laWwpIGFyZSByZWplY3RlZCAoc2FtZSBhcyBpbi1lbiBERUYtMDExKSIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-588ddeeb88a67632af3e",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (3/3)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-7: Phone field accepts 2-digit numbers without any validation error (same as in-en DEF-009)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-047\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-047 | Technical: phone number with too few digits is rejected [DEF-TL-CWU-7]\",\"error\":\"DEF-TL-CWU-7: Phone field accepts 2-digit numbers without any validation error (same as in-en DEF-009)\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-048\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-048 | Technical: phone field ignores alphabetic characters\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"First Name\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Last Name\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Address\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Comments\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-050\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-050 | Technical: phone country-code picker opens and changes dial code\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-051\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-051 | Technical: consent checkbox can be checked and unchecked [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent Terms of Use / Privacy Policy links"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-052\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-052 | Technical: consent Terms of Use / Privacy Policy links open in a new tab (verified, closed) [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent Terms of Use / Privacy Policy links\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-053\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-053 | Technical: fully valid form without reCAPTCHA is not submitted (no success message)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 59982,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - Technical (Address/Comments) form validations (3/3): 10 scenarios - pass 7, known-defect 3, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-047 | Technical: phone number with too few digits is rejected [DEF-TL-CWU-7]",
+                      "duration": 18606
+                    },
+                    {
+                      "title": "HFN-TL-CWU-048 | Technical: phone field ignores alphabetic characters",
+                      "duration": 3177
+                    },
+                    {
+                      "title": "HFN-TL-CWU-049 | Technical: \"First Name\" containing only spaces is treated as empty",
+                      "duration": 3401
+                    },
+                    {
+                      "title": "HFN-TL-CWU-049 | Technical: \"Last Name\" containing only spaces is treated as empty",
+                      "duration": 3299
+                    },
+                    {
+                      "title": "HFN-TL-CWU-049 | Technical: \"Address\" containing only spaces is treated as empty",
+                      "duration": 3433
+                    },
+                    {
+                      "title": "HFN-TL-CWU-049 | Technical: \"Comments\" containing only spaces is treated as empty",
+                      "duration": 4135
+                    },
+                    {
+                      "title": "HFN-TL-CWU-050 | Technical: phone country-code picker opens and changes dial code",
+                      "duration": 3504
+                    },
+                    {
+                      "title": "HFN-TL-CWU-051 | Technical: consent checkbox can be checked and unchecked [DEF-TL-CWU-2]",
+                      "duration": 8416
+                    },
+                    {
+                      "title": "HFN-TL-CWU-052 | Technical: consent Terms of Use / Privacy Policy links open in a new tab (verified, closed) [DEF-TL-CWU-2]",
+                      "duration": 8265
+                    },
+                    {
+                      "title": "HFN-TL-CWU-053 | Technical: fully valid form without reCAPTCHA is not submitted (no success message)",
+                      "duration": 3341
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:18:18.719Z",
+                  "annotations": [
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-7: Phone field accepts 2-digit numbers without any validation error (same as in-en DEF-009)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-047\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-047 | Technical: phone number with too few digits is rejected [DEF-TL-CWU-7]\",\"error\":\"DEF-TL-CWU-7: Phone field accepts 2-digit numbers without any validation error (same as in-en DEF-009)\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-048\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-048 | Technical: phone field ignores alphabetic characters\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"First Name\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Last Name\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Address\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-049\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-049 | Technical: \\\"Comments\\\" containing only spaces is treated as empty\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-050\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-050 | Technical: phone country-code picker opens and changes dial code\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-051\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-051 | Technical: consent checkbox can be checked and unchecked [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent checkbox\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-2: Technical (Address/Comments) form has no consent Terms of Use / Privacy Policy links"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-052\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-052 | Technical: consent Terms of Use / Privacy Policy links open in a new tab (verified, closed) [DEF-TL-CWU-2]\",\"error\":\"DEF-TL-CWU-2: Technical (Address/Comments) form has no consent Terms of Use / Privacy Policy links\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-053\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-053 | Technical: fully valid form without reCAPTCHA is not submitted (no success message)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0NyIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTA0NyB8IFRlY2huaWNhbDogcGhvbmUgbnVtYmVyIHdpdGggdG9vIGZldyBkaWdpdHMgaXMgcmVqZWN0ZWQgW0RFRi1UTC1DV1UtN10iLAogICJlcnJvciI6ICJERUYtVEwtQ1dVLTc6IFBob25lIGZpZWxkIGFjY2VwdHMgMi1kaWdpdCBudW1iZXJzIHdpdGhvdXQgYW55IHZhbGlkYXRpb24gZXJyb3IgKHNhbWUgYXMgaW4tZW4gREVGLTAwOSkiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0OCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDggfCBUZWNobmljYWw6IHBob25lIGZpZWxkIGlnbm9yZXMgYWxwaGFiZXRpYyBjaGFyYWN0ZXJzIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDkiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQ5IHwgVGVjaG5pY2FsOiBcIkZpcnN0IE5hbWVcIiBjb250YWluaW5nIG9ubHkgc3BhY2VzIGlzIHRyZWF0ZWQgYXMgZW1wdHkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0OSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDkgfCBUZWNobmljYWw6IFwiTGFzdCBOYW1lXCIgY29udGFpbmluZyBvbmx5IHNwYWNlcyBpcyB0cmVhdGVkIGFzIGVtcHR5IiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNDkiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDQ5IHwgVGVjaG5pY2FsOiBcIkFkZHJlc3NcIiBjb250YWluaW5nIG9ubHkgc3BhY2VzIGlzIHRyZWF0ZWQgYXMgZW1wdHkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA0OSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNDkgfCBUZWNobmljYWw6IFwiQ29tbWVudHNcIiBjb250YWluaW5nIG9ubHkgc3BhY2VzIGlzIHRyZWF0ZWQgYXMgZW1wdHkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA1MCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNTAgfCBUZWNobmljYWw6IHBob25lIGNvdW50cnktY29kZSBwaWNrZXIgb3BlbnMgYW5kIGNoYW5nZXMgZGlhbCBjb2RlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNTEiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNTEgfCBUZWNobmljYWw6IGNvbnNlbnQgY2hlY2tib3ggY2FuIGJlIGNoZWNrZWQgYW5kIHVuY2hlY2tlZCBbREVGLVRMLUNXVS0yXSIsCiAgImVycm9yIjogIkRFRi1UTC1DV1UtMjogVGVjaG5pY2FsIChBZGRyZXNzL0NvbW1lbnRzKSBmb3JtIGhhcyBubyBjb25zZW50IGNoZWNrYm94IgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wNTIiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNTIgfCBUZWNobmljYWw6IGNvbnNlbnQgVGVybXMgb2YgVXNlIC8gUHJpdmFjeSBQb2xpY3kgbGlua3Mgb3BlbiBpbiBhIG5ldyB0YWIgKHZlcmlmaWVkLCBjbG9zZWQpIFtERUYtVEwtQ1dVLTJdIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0yOiBUZWNobmljYWwgKEFkZHJlc3MvQ29tbWVudHMpIGZvcm0gaGFzIG5vIGNvbnNlbnQgVGVybXMgb2YgVXNlIC8gUHJpdmFjeSBQb2xpY3kgbGlua3MiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTA1MyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wNTMgfCBUZWNobmljYWw6IGZ1bGx5IHZhbGlkIGZvcm0gd2l0aG91dCByZUNBUFRDSEEgaXMgbm90IHN1Ym1pdHRlZCAobm8gc3VjY2VzcyBtZXNzYWdlKSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-1b381ac5ef637dfc51a6",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        },
+        {
+          "title": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - contact links",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-030\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-030 | Toll-free and phone numbers (ఫోన్ మద్దతు) are tel: links\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-031\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-031 | E-mail addresses (ఇమెయిల్ చిరునామా) are mailto: links\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-033\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-033 | Consent Terms of Use / Privacy Policy links stay on the in-tl locale\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-TL-CWU-034\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-034 | Consent Terms of Use / Privacy Policy links open in a new tab\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 31017,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-tl | 06 Connect With Us - General & Technical forms, validations, contacts > Connect With Us - contact links: 4 scenarios - pass 2, known-defect 2, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-TL-CWU-030 | Toll-free and phone numbers (ఫోన్ మద్దతు) are tel: links",
+                      "duration": 3367
+                    },
+                    {
+                      "title": "HFN-TL-CWU-031 | E-mail addresses (ఇమెయిల్ చిరునామా) are mailto: links",
+                      "duration": 3028
+                    },
+                    {
+                      "title": "HFN-TL-CWU-033 | Consent Terms of Use / Privacy Policy links stay on the in-tl locale",
+                      "duration": 12162
+                    },
+                    {
+                      "title": "HFN-TL-CWU-034 | Consent Terms of Use / Privacy Policy links open in a new tab",
+                      "duration": 12160
+                    }
+                  ],
+                  "startTime": "2026-11-20T11:18:54.759Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-030\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-030 | Toll-free and phone numbers (ఫోన్ మద్దతు) are tel: links\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-031\",\"status\":\"pass\",\"title\":\"HFN-TL-CWU-031 | E-mail addresses (ఇమెయిల్ చిరునామా) are mailto: links\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-033\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-033 | Consent Terms of Use / Privacy Policy links stay on the in-tl locale\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-TL-CWU-10: Clicking the \"సాంకేతిక\" (Technical) tab crashes the page: \"Something went wrong! Cannot read properties of null (reading 'map')\" - the Country/Gender form cannot be reached on in-tl"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-TL-CWU-034\",\"status\":\"known-defect\",\"title\":\"HFN-TL-CWU-034 | Consent Terms of Use / Privacy Policy links open in a new tab\",\"error\":\"DEF-TL-CWU-10: Clicking the \\\"సాంకేతిక\\\" (Technical) tab crashes the page: \\\"Something went wrong! Cannot read properties of null (reading 'map')\\\" - the Country/Gender form cannot be reached on in-tl\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAzMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMzAgfCBUb2xsLWZyZWUgYW5kIHBob25lIG51bWJlcnMgKOCwq+Cxi+CwqOCxjSDgsK7gsKbgsY3gsKbgsKTgsYEpIGFyZSB0ZWw6IGxpbmtzIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMzEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1UTC1DV1UtMDMxIHwgRS1tYWlsIGFkZHJlc3NlcyAo4LCH4LCu4LGG4LCv4LC/4LCy4LGNIOCwmuCwv+CwsOCxgeCwqOCwvuCwruCwvikgYXJlIG1haWx0bzogbGlua3MiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tVEwtQ1dVLTAzMyIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tVEwtQ1dVLTAzMyB8IENvbnNlbnQgVGVybXMgb2YgVXNlIC8gUHJpdmFjeSBQb2xpY3kgbGlua3Mgc3RheSBvbiB0aGUgaW4tdGwgbG9jYWxlIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfSwKIHsKICAiaWQiOiAiSEZOLVRMLUNXVS0wMzQiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLVRMLUNXVS0wMzQgfCBDb25zZW50IFRlcm1zIG9mIFVzZSAvIFByaXZhY3kgUG9saWN5IGxpbmtzIG9wZW4gaW4gYSBuZXcgdGFiIiwKICAiZXJyb3IiOiAiREVGLVRMLUNXVS0xMDogQ2xpY2tpbmcgdGhlIFwi4LC44LC+4LCC4LCV4LGH4LCk4LC/4LCVXCIgKFRlY2huaWNhbCkgdGFiIGNyYXNoZXMgdGhlIHBhZ2U6IFwiU29tZXRoaW5nIHdlbnQgd3JvbmchIENhbm5vdCByZWFkIHByb3BlcnRpZXMgb2YgbnVsbCAocmVhZGluZyAnbWFwJylcIiAtIHRoZSBDb3VudHJ5L0dlbmRlciBmb3JtIGNhbm5vdCBiZSByZWFjaGVkIG9uIGluLXRsIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d566c6f09180436fbc3e-20d1bfa6d5b4ea0a43e6",
+          "file": "Heartfulness.org/in-tl/06_ConnectWithUs.spec.js",
+          "line": 530,
+          "column": 37
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-20T11:15:38.938Z",
+    "duration": 227188.331,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

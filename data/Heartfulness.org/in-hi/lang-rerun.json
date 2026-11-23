@@ -1,0 +1,1448 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/Heartfulness.org/in-hi/01_Header.spec.js",
+      "tests/Heartfulness.org/in-mr/01_Header.spec.js",
+      "--project=chromium",
+      "--workers=4",
+      "--grep",
+      "Language selector",
+      "--reporter=line,json"
+    ],
+    "configFile": "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\playwright.config.js",
+    "rootDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Heartfulness.org\\in-hi\\01_Header.spec.js",
+      "file": "Heartfulness.org/in-hi/01_Header.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (1/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-001\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-001 | Header shows logo and all primary controls\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-002\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-002 | Logo click from an inner page returns to in-hi home\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-003\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-004\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-005\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-006\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-006 | जानिए (Explore) menu lists all 4 options\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-007\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-007 | Explore > व्यक्तिगत साधना (Individual Practice) navigates within in-hi\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-008\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-008 | Explore > निजी प्रशिक्षक (Personal Trainer) navigates within in-hi\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-010\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-010 | Explore > हार्टफुलनेस पहल (Heartfulness Initiatives) navigates within in-hi\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-009\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-021\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-012\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-012 | Insights > हार्टफुलनेस शोध (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 66374,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (1/2): 12 scenarios - pass 12, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-HDR-001 | Header shows logo and all primary controls",
+                      "duration": 5716
+                    },
+                    {
+                      "title": "HFN-HI-HDR-002 | Logo click from an inner page returns to in-hi home",
+                      "duration": 6533
+                    },
+                    {
+                      "title": "HFN-HI-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें",
+                      "duration": 3038
+                    },
+                    {
+                      "title": "HFN-HI-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page",
+                      "duration": 3149
+                    },
+                    {
+                      "title": "HFN-HI-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page",
+                      "duration": 3144
+                    },
+                    {
+                      "title": "HFN-HI-HDR-006 | जानिए (Explore) menu lists all 4 options",
+                      "duration": 2982
+                    },
+                    {
+                      "title": "HFN-HI-HDR-007 | Explore > व्यक्तिगत साधना (Individual Practice) navigates within in-hi",
+                      "duration": 3238
+                    },
+                    {
+                      "title": "HFN-HI-HDR-008 | Explore > निजी प्रशिक्षक (Personal Trainer) navigates within in-hi",
+                      "duration": 4509
+                    },
+                    {
+                      "title": "HFN-HI-HDR-010 | Explore > हार्टफुलनेस पहल (Heartfulness Initiatives) navigates within in-hi",
+                      "duration": 5211
+                    },
+                    {
+                      "title": "HFN-HI-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page",
+                      "duration": 9834
+                    },
+                    {
+                      "title": "HFN-HI-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)",
+                      "duration": 8358
+                    },
+                    {
+                      "title": "HFN-HI-HDR-012 | Insights > हार्टफुलनेस शोध (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)",
+                      "duration": 8500
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:04:13.914Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-001\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-001 | Header shows logo and all primary controls\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-002\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-002 | Logo click from an inner page returns to in-hi home\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-003\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-004\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-005\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-006\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-006 | जानिए (Explore) menu lists all 4 options\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-007\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-007 | Explore > व्यक्तिगत साधना (Individual Practice) navigates within in-hi\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-008\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-008 | Explore > निजी प्रशिक्षक (Personal Trainer) navigates within in-hi\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-010\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-010 | Explore > हार्टफुलनेस पहल (Heartfulness Initiatives) navigates within in-hi\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-009\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-021\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-012\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-012 | Insights > हार्टफुलनेस शोध (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktSERSLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDEgfCBIZWFkZXIgc2hvd3MgbG9nbyBhbmQgYWxsIHByaW1hcnkgY29udHJvbHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAwMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDIgfCBMb2dvIGNsaWNrIGZyb20gYW4gaW5uZXIgcGFnZSByZXR1cm5zIHRvIGluLWhpIGhvbWUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDMgfCDgpLngpK7gpL7gpLDgpYcg4KSs4KS+4KSw4KWHIOCkruClh+CkgiAoQWJvdXQpIG1lbnUgbGlzdHMg4KS54KSuIOCkleCljOCkqCDgpLngpYjgpIIgYW5kIOCkueCkruCkuOClhyDgpLjgpILgpKrgpLDgpY3gpJUg4KSV4KSw4KWH4KSCIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMDQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDA0IHwgQWJvdXQgPiDgpLngpK4g4KSV4KWM4KSoIOCkueCliOCkgiAoV2hvIFdlIEFyZSkgb3BlbnMgQWJvdXQgSGVhcnRmdWxuZXNzIHBhZ2UiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAwNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDUgfCBBYm91dCA+IOCkueCkruCkuOClhyDgpLjgpILgpKrgpLDgpY3gpJUg4KSV4KSw4KWH4KSCIChDb25uZWN0IFdpdGggVXMpIG9wZW5zIGNvbnRhY3QgcGFnZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1IRFItMDA2IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktSERSLTAwNiB8IOCknOCkvuCkqOCkv+CkjyAoRXhwbG9yZSkgbWVudSBsaXN0cyBhbGwgNCBvcHRpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMDciLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDA3IHwgRXhwbG9yZSA+IOCkteCljeCkr+CkleCljeCkpOCkv+Ckl+CkpCDgpLjgpL7gpKfgpKjgpL4gKEluZGl2aWR1YWwgUHJhY3RpY2UpIG5hdmlnYXRlcyB3aXRoaW4gaW4taGkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAwOCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDggfCBFeHBsb3JlID4g4KSo4KS/4KSc4KWAIOCkquCljeCksOCktuCkv+CkleCljeCkt+CklSAoUGVyc29uYWwgVHJhaW5lcikgbmF2aWdhdGVzIHdpdGhpbiBpbi1oaSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1IRFItMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktSERSLTAxMCB8IEV4cGxvcmUgPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KSq4KS54KSyIChIZWFydGZ1bG5lc3MgSW5pdGlhdGl2ZXMpIG5hdmlnYXRlcyB3aXRoaW4gaW4taGkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAwOSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMDkgfCBFeHBsb3JlID4g4KS44KS+4KSu4KWC4KS54KS/4KSVIOCkuOCkpOCljeCksCAoR3JvdXAgU2Vzc2lvbnMpIG9wZW5zIHRoZSBIZWFydHNwb3RzIChmaW5kIGEgdHJhaW5lcikgcGFnZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1IRFItMDIxIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktSERSLTAyMSB8IOCkquCksOCkv+CknOCljeCknuCkvuCkqCAoSW5zaWdodHMpIG1lbnUgbGlzdHMgYWxsIDMgaXRlbXMgKFJlc2VhcmNoLCBNYWdhemluZSwgQmhhbmRhcmEgTWVzc2FnZXMpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMTIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDEyIHwgSW5zaWdodHMgPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KS24KWL4KSnIChIZWFydGZ1bG5lc3MgUmVzZWFyY2gpIG9wZW5zIGluIGEgbmV3IHRhYiAoVVJMICsgcGFnZSBsb2FkIHZlcmlmaWVkLCB0YWIgY2xvc2VkKSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "137dc6c5ae905633611f-5b1c9bf11d2b79d4baad",
+          "file": "Heartfulness.org/in-hi/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (2/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-024\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-024 | Insights > हार्टफुलनेस पत्रिका (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-035\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-hi Bhandara Messages page (in-hi only)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-014\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-014 | आयोजन (Events) link opens Events page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-015\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-015 | दान (Donate) link points to contributions portal\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-016\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-016 | Menus close with Escape / outside click\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-017\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-hi)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-HDR-018\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-018 | Search opens Google site search and returns results (Hindi query)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 34058,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (2/2): 7 scenarios - pass 7, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-HDR-024 | Insights > हार्टफुलनेस पत्रिका (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)",
+                      "duration": 6956
+                    },
+                    {
+                      "title": "HFN-HI-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-hi Bhandara Messages page (in-hi only)",
+                      "duration": 3438
+                    },
+                    {
+                      "title": "HFN-HI-HDR-014 | आयोजन (Events) link opens Events page",
+                      "duration": 4589
+                    },
+                    {
+                      "title": "HFN-HI-HDR-015 | दान (Donate) link points to contributions portal",
+                      "duration": 3999
+                    },
+                    {
+                      "title": "HFN-HI-HDR-016 | Menus close with Escape / outside click",
+                      "duration": 3841
+                    },
+                    {
+                      "title": "HFN-HI-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-hi)",
+                      "duration": 3330
+                    },
+                    {
+                      "title": "HFN-HI-HDR-018 | Search opens Google site search and returns results (Hindi query)",
+                      "duration": 5551
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:04:14.053Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-024\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-024 | Insights > हार्टफुलनेस पत्रिका (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-035\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-hi Bhandara Messages page (in-hi only)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-014\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-014 | आयोजन (Events) link opens Events page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-015\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-015 | दान (Donate) link points to contributions portal\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-016\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-016 | Menus close with Escape / outside click\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-017\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-hi)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-HDR-018\",\"status\":\"pass\",\"title\":\"HFN-HI-HDR-018 | Search opens Google site search and returns results (Hindi query)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktSERSLTAyNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMjQgfCBJbnNpZ2h0cyA+IOCkueCkvuCksOCljeCkn+Ckq+ClgeCksuCkqOClh+CkuCDgpKrgpKTgpY3gpLDgpL/gpJXgpL4gKEhlYXJ0ZnVsbmVzcyBNYWdhemluZSkgb3BlbnMgaW4gYSBuZXcgdGFiIChVUkwgKyBwYWdlIGxvYWQgdmVyaWZpZWQsIHRhYiBjbG9zZWQpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMzUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDM1IHwgSW5zaWdodHMgPiDgpK3gpILgpKHgpL7gpLDgpL4g4KS44KSC4KSm4KWH4KS2IChCaGFuZGFyYSBNZXNzYWdlcykgb3BlbnMgdGhlIGluLWhpIEJoYW5kYXJhIE1lc3NhZ2VzIHBhZ2UgKGluLWhpIG9ubHkpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMTQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDE0IHwg4KSG4KSv4KWL4KSc4KSoIChFdmVudHMpIGxpbmsgb3BlbnMgRXZlbnRzIHBhZ2UiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAxNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMTUgfCDgpKbgpL7gpKggKERvbmF0ZSkgbGluayBwb2ludHMgdG8gY29udHJpYnV0aW9ucyBwb3J0YWwiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAxNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMTYgfCBNZW51cyBjbG9zZSB3aXRoIEVzY2FwZSAvIG91dHNpZGUgY2xpY2siLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktSERSLTAxNyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUhEUi0wMTcgfCBTaWduIEluIGJ1dHRvbiBpcyB2aXNpYmxlIChzaWduLWluIGZsb3cgaXRzZWxmIGlzIG91dCBvZiBzY29wZSBmb3IgaW4taGkpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUhEUi0wMTgiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1IRFItMDE4IHwgU2VhcmNoIG9wZW5zIEdvb2dsZSBzaXRlIHNlYXJjaCBhbmQgcmV0dXJucyByZXN1bHRzIChIaW5kaSBxdWVyeSkiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "137dc6c5ae905633611f-f561c93b20638082e325",
+          "file": "Heartfulness.org/in-hi/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Language selector (1/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-001\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-002\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-002 | Selector closes with Escape and stays on in-hi\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-003\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-003 | Selecting \\\"English\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-004\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-004 | Selecting \\\"हिंदी\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-005\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-005 | Selecting \\\"मराठी\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-006\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-006 | Selecting \\\"JP\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-007\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-007 | Selecting \\\"SG\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-008\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-008 | Selecting \\\"తెలుగు\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-009\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-009 | Selecting \\\"UK\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-010\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-010 | Selecting \\\"LV\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-011\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-011 | Selecting \\\"UA\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-012\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-012 | Selecting \\\"SI\\\" loads the matching site\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 107795,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Language selector (1/2): 12 scenarios - pass 12, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales",
+                      "duration": 4770
+                    },
+                    {
+                      "title": "HFN-HI-LANG-002 | Selector closes with Escape and stays on in-hi",
+                      "duration": 3697
+                    },
+                    {
+                      "title": "HFN-HI-LANG-003 | Selecting \"English\" loads the matching site",
+                      "duration": 8431
+                    },
+                    {
+                      "title": "HFN-HI-LANG-004 | Selecting \"हिंदी\" loads the matching site",
+                      "duration": 7974
+                    },
+                    {
+                      "title": "HFN-HI-LANG-005 | Selecting \"मराठी\" loads the matching site",
+                      "duration": 8729
+                    },
+                    {
+                      "title": "HFN-HI-LANG-006 | Selecting \"JP\" loads the matching site",
+                      "duration": 9877
+                    },
+                    {
+                      "title": "HFN-HI-LANG-007 | Selecting \"SG\" loads the matching site",
+                      "duration": 14796
+                    },
+                    {
+                      "title": "HFN-HI-LANG-008 | Selecting \"తెలుగు\" loads the matching site",
+                      "duration": 9810
+                    },
+                    {
+                      "title": "HFN-HI-LANG-009 | Selecting \"UK\" loads the matching site",
+                      "duration": 8939
+                    },
+                    {
+                      "title": "HFN-HI-LANG-010 | Selecting \"LV\" loads the matching site",
+                      "duration": 9329
+                    },
+                    {
+                      "title": "HFN-HI-LANG-011 | Selecting \"UA\" loads the matching site",
+                      "duration": 8366
+                    },
+                    {
+                      "title": "HFN-HI-LANG-012 | Selecting \"SI\" loads the matching site",
+                      "duration": 10586
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:04:14.046Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-001\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-002\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-002 | Selector closes with Escape and stays on in-hi\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-003\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-003 | Selecting \\\"English\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-004\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-004 | Selecting \\\"हिंदी\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-005\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-005 | Selecting \\\"मराठी\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-006\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-006 | Selecting \\\"JP\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-007\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-007 | Selecting \\\"SG\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-008\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-008 | Selecting \\\"తెలుగు\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-009\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-009 | Selecting \\\"UK\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-010\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-010 | Selecting \\\"LV\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-011\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-011 | Selecting \\\"UA\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-012\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-012 | Selecting \\\"SI\\\" loads the matching site\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktTEFORy0wMDEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAwMSB8IFNlbGVjdG9yIHNob3dzIEFzaWEgUGFjaWZpYywgRXVyb3BlLCBBZnJpY2EgYW5kIEdsb2JhbCByZWdpb25zIHdpdGggYWxsIDE4IGxvY2FsZXMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAwMiB8IFNlbGVjdG9yIGNsb3NlcyB3aXRoIEVzY2FwZSBhbmQgc3RheXMgb24gaW4taGkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAwMyB8IFNlbGVjdGluZyBcIkVuZ2xpc2hcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1MQU5HLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxBTkctMDA0IHwgU2VsZWN0aW5nIFwi4KS54KS/4KSC4KSm4KWAXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMDUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAwNSB8IFNlbGVjdGluZyBcIuCkruCksOCkvuCkoOClgFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUxBTkctMDA2IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktTEFORy0wMDYgfCBTZWxlY3RpbmcgXCJKUFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUxBTkctMDA3IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktTEFORy0wMDcgfCBTZWxlY3RpbmcgXCJTR1wiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUxBTkctMDA4IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktTEFORy0wMDggfCBTZWxlY3RpbmcgXCLgsKTgsYbgsLLgsYHgsJfgsYFcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1MQU5HLTAwOSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxBTkctMDA5IHwgU2VsZWN0aW5nIFwiVUtcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1MQU5HLTAxMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxBTkctMDEwIHwgU2VsZWN0aW5nIFwiTFZcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1MQU5HLTAxMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxBTkctMDExIHwgU2VsZWN0aW5nIFwiVUFcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1MQU5HLTAxMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxBTkctMDEyIHwgU2VsZWN0aW5nIFwiU0lcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "137dc6c5ae905633611f-3f41ba154a7c38675083",
+          "file": "Heartfulness.org/in-hi/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Language selector (2/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-013\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-013 | Selecting \\\"RU\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-014\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-014 | Selecting \\\"RO\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-015\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-015 | Selecting \\\"NO-EN\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-016\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-016 | Selecting \\\"NO-NO\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-017\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-017 | Selecting \\\"KE\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-018\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-018 | Selecting \\\"US\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-019\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-019 | Selecting \\\"HR\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LANG-020\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-020 | Selecting \\\"Global\\\" loads the matching site\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 78859,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 01 Header - logo, menus, events, donate, search, language selector > Language selector (2/2): 8 scenarios - pass 8, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-LANG-013 | Selecting \"RU\" loads the matching site",
+                      "duration": 9737
+                    },
+                    {
+                      "title": "HFN-HI-LANG-014 | Selecting \"RO\" loads the matching site",
+                      "duration": 8374
+                    },
+                    {
+                      "title": "HFN-HI-LANG-015 | Selecting \"NO-EN\" loads the matching site",
+                      "duration": 8392
+                    },
+                    {
+                      "title": "HFN-HI-LANG-016 | Selecting \"NO-NO\" loads the matching site",
+                      "duration": 8371
+                    },
+                    {
+                      "title": "HFN-HI-LANG-017 | Selecting \"KE\" loads the matching site",
+                      "duration": 10296
+                    },
+                    {
+                      "title": "HFN-HI-LANG-018 | Selecting \"US\" loads the matching site",
+                      "duration": 14168
+                    },
+                    {
+                      "title": "HFN-HI-LANG-019 | Selecting \"HR\" loads the matching site",
+                      "duration": 9667
+                    },
+                    {
+                      "title": "HFN-HI-LANG-020 | Selecting \"Global\" loads the matching site",
+                      "duration": 8374
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:04:14.134Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-013\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-013 | Selecting \\\"RU\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-014\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-014 | Selecting \\\"RO\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-015\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-015 | Selecting \\\"NO-EN\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-016\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-016 | Selecting \\\"NO-NO\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-017\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-017 | Selecting \\\"KE\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-018\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-018 | Selecting \\\"US\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-019\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-019 | Selecting \\\"HR\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LANG-020\",\"status\":\"pass\",\"title\":\"HFN-HI-LANG-020 | Selecting \\\"Global\\\" loads the matching site\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxMyB8IFNlbGVjdGluZyBcIlJVXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxNCB8IFNlbGVjdGluZyBcIlJPXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxNSB8IFNlbGVjdGluZyBcIk5PLUVOXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTYiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxNiB8IFNlbGVjdGluZyBcIk5PLU5PXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTciLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxNyB8IFNlbGVjdGluZyBcIktFXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTgiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxOCB8IFNlbGVjdGluZyBcIlVTXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMTkiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAxOSB8IFNlbGVjdGluZyBcIkhSXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEFORy0wMjAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MQU5HLTAyMCB8IFNlbGVjdGluZyBcIkdsb2JhbFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "137dc6c5ae905633611f-a7ed481fe600968ab68d",
+          "file": "Heartfulness.org/in-hi/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        }
+      ]
+    },
+    {
+      "title": "Heartfulness.org\\in-mr\\01_Header.spec.js",
+      "file": "Heartfulness.org/in-mr/01_Header.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (1/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-001\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-001 | Header shows logo and all primary controls\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-002\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-002 | Logo click from an inner page returns to in-mr home\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-003\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-004\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-005\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-006\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-006 | जानिए (Explore) menu lists all 4 options\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-007\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-007 | Explore > वैयक्तिक सराव (Individual Practice) navigates within in-mr\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-008\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-008 | Explore > वैयक्तिक प्रशिक्षक (Personal Trainer) navigates within in-mr\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-010\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-010 | Explore > हार्टफुलनेस उपक्रम (Heartfulness Initiatives) navigates within in-mr\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-009\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-021\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-012\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-012 | Insights > हार्टफुलनेस रिसर्च (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 66172,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (1/2): 12 scenarios - pass 12, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-HDR-001 | Header shows logo and all primary controls",
+                      "duration": 6650
+                    },
+                    {
+                      "title": "HFN-MR-HDR-002 | Logo click from an inner page returns to in-mr home",
+                      "duration": 14437
+                    },
+                    {
+                      "title": "HFN-MR-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें",
+                      "duration": 6381
+                    },
+                    {
+                      "title": "HFN-MR-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page",
+                      "duration": 5019
+                    },
+                    {
+                      "title": "HFN-MR-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page",
+                      "duration": 4514
+                    },
+                    {
+                      "title": "HFN-MR-HDR-006 | जानिए (Explore) menu lists all 4 options",
+                      "duration": 3244
+                    },
+                    {
+                      "title": "HFN-MR-HDR-007 | Explore > वैयक्तिक सराव (Individual Practice) navigates within in-mr",
+                      "duration": 3437
+                    },
+                    {
+                      "title": "HFN-MR-HDR-008 | Explore > वैयक्तिक प्रशिक्षक (Personal Trainer) navigates within in-mr",
+                      "duration": 3598
+                    },
+                    {
+                      "title": "HFN-MR-HDR-010 | Explore > हार्टफुलनेस उपक्रम (Heartfulness Initiatives) navigates within in-mr",
+                      "duration": 4485
+                    },
+                    {
+                      "title": "HFN-MR-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page",
+                      "duration": 4020
+                    },
+                    {
+                      "title": "HFN-MR-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)",
+                      "duration": 3274
+                    },
+                    {
+                      "title": "HFN-MR-HDR-012 | Insights > हार्टफुलनेस रिसर्च (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)",
+                      "duration": 6074
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:04:49.254Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-001\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-001 | Header shows logo and all primary controls\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-002\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-002 | Logo click from an inner page returns to in-mr home\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-003\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-003 | हमारे बारे में (About) menu lists हम कौन हैं and हमसे संपर्क करें\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-004\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-004 | About > हम कौन हैं (Who We Are) opens About Heartfulness page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-005\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-005 | About > हमसे संपर्क करें (Connect With Us) opens contact page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-006\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-006 | जानिए (Explore) menu lists all 4 options\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-007\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-007 | Explore > वैयक्तिक सराव (Individual Practice) navigates within in-mr\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-008\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-008 | Explore > वैयक्तिक प्रशिक्षक (Personal Trainer) navigates within in-mr\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-010\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-010 | Explore > हार्टफुलनेस उपक्रम (Heartfulness Initiatives) navigates within in-mr\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-009\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-009 | Explore > सामूहिक सत्र (Group Sessions) opens the Heartspots (find a trainer) page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-021\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-021 | परिज्ञान (Insights) menu lists all 3 items (Research, Magazine, Bhandara Messages)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-012\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-012 | Insights > हार्टफुलनेस रिसर्च (Heartfulness Research) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItSERSLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDEgfCBIZWFkZXIgc2hvd3MgbG9nbyBhbmQgYWxsIHByaW1hcnkgY29udHJvbHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAwMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDIgfCBMb2dvIGNsaWNrIGZyb20gYW4gaW5uZXIgcGFnZSByZXR1cm5zIHRvIGluLW1yIGhvbWUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDMgfCDgpLngpK7gpL7gpLDgpYcg4KSs4KS+4KSw4KWHIOCkruClh+CkgiAoQWJvdXQpIG1lbnUgbGlzdHMg4KS54KSuIOCkleCljOCkqCDgpLngpYjgpIIgYW5kIOCkueCkruCkuOClhyDgpLjgpILgpKrgpLDgpY3gpJUg4KSV4KSw4KWH4KSCIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMDQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDA0IHwgQWJvdXQgPiDgpLngpK4g4KSV4KWM4KSoIOCkueCliOCkgiAoV2hvIFdlIEFyZSkgb3BlbnMgQWJvdXQgSGVhcnRmdWxuZXNzIHBhZ2UiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAwNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDUgfCBBYm91dCA+IOCkueCkruCkuOClhyDgpLjgpILgpKrgpLDgpY3gpJUg4KSV4KSw4KWH4KSCIChDb25uZWN0IFdpdGggVXMpIG9wZW5zIGNvbnRhY3QgcGFnZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1IRFItMDA2IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItSERSLTAwNiB8IOCknOCkvuCkqOCkv+CkjyAoRXhwbG9yZSkgbWVudSBsaXN0cyBhbGwgNCBvcHRpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMDciLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDA3IHwgRXhwbG9yZSA+IOCkteCliOCkr+CkleCljeCkpOCkv+CklSDgpLjgpLDgpL7gpLUgKEluZGl2aWR1YWwgUHJhY3RpY2UpIG5hdmlnYXRlcyB3aXRoaW4gaW4tbXIiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAwOCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDggfCBFeHBsb3JlID4g4KS14KWI4KSv4KSV4KWN4KSk4KS/4KSVIOCkquCljeCksOCktuCkv+CkleCljeCkt+CklSAoUGVyc29uYWwgVHJhaW5lcikgbmF2aWdhdGVzIHdpdGhpbiBpbi1tciIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1IRFItMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItSERSLTAxMCB8IEV4cGxvcmUgPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KSJ4KSq4KSV4KWN4KSw4KSuIChIZWFydGZ1bG5lc3MgSW5pdGlhdGl2ZXMpIG5hdmlnYXRlcyB3aXRoaW4gaW4tbXIiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAwOSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMDkgfCBFeHBsb3JlID4g4KS44KS+4KSu4KWC4KS54KS/4KSVIOCkuOCkpOCljeCksCAoR3JvdXAgU2Vzc2lvbnMpIG9wZW5zIHRoZSBIZWFydHNwb3RzIChmaW5kIGEgdHJhaW5lcikgcGFnZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1IRFItMDIxIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItSERSLTAyMSB8IOCkquCksOCkv+CknOCljeCknuCkvuCkqCAoSW5zaWdodHMpIG1lbnUgbGlzdHMgYWxsIDMgaXRlbXMgKFJlc2VhcmNoLCBNYWdhemluZSwgQmhhbmRhcmEgTWVzc2FnZXMpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMTIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDEyIHwgSW5zaWdodHMgPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KSw4KS/4KS44KSw4KWN4KSaIChIZWFydGZ1bG5lc3MgUmVzZWFyY2gpIG9wZW5zIGluIGEgbmV3IHRhYiAoVVJMICsgcGFnZSBsb2FkIHZlcmlmaWVkLCB0YWIgY2xvc2VkKSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a2a055be4dc6106ceebc-b2866f87e18642a231ef",
+          "file": "Heartfulness.org/in-mr/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (2/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-024\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-024 | Insights > हार्टफुलनेस मासिक (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-035\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-mr Bhandara Messages page (in-mr only)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-014\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-014 | आयोजन (Events) link opens Events page\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-015\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-015 | दान (Donate) link points to contributions portal\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-016\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-016 | Menus close with Escape / outside click\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-017\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-mr)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-HDR-018\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-018 | Search opens Google site search and returns results (Hindi query)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 31438,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Header navigation (2/2): 7 scenarios - pass 7, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-HDR-024 | Insights > हार्टफुलनेस मासिक (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)",
+                      "duration": 6129
+                    },
+                    {
+                      "title": "HFN-MR-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-mr Bhandara Messages page (in-mr only)",
+                      "duration": 3526
+                    },
+                    {
+                      "title": "HFN-MR-HDR-014 | आयोजन (Events) link opens Events page",
+                      "duration": 4144
+                    },
+                    {
+                      "title": "HFN-MR-HDR-015 | दान (Donate) link points to contributions portal",
+                      "duration": 4056
+                    },
+                    {
+                      "title": "HFN-MR-HDR-016 | Menus close with Escape / outside click",
+                      "duration": 3673
+                    },
+                    {
+                      "title": "HFN-MR-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-mr)",
+                      "duration": 3243
+                    },
+                    {
+                      "title": "HFN-MR-HDR-018 | Search opens Google site search and returns results (Hindi query)",
+                      "duration": 5719
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:05:21.377Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-024\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-024 | Insights > हार्टफुलनेस मासिक (Heartfulness Magazine) opens in a new tab (URL + page load verified, tab closed)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-035\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-035 | Insights > भंडारा संदेश (Bhandara Messages) opens the in-mr Bhandara Messages page (in-mr only)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-014\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-014 | आयोजन (Events) link opens Events page\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-015\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-015 | दान (Donate) link points to contributions portal\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-016\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-016 | Menus close with Escape / outside click\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-017\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-017 | Sign In button is visible (sign-in flow itself is out of scope for in-mr)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-HDR-018\",\"status\":\"pass\",\"title\":\"HFN-MR-HDR-018 | Search opens Google site search and returns results (Hindi query)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItSERSLTAyNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMjQgfCBJbnNpZ2h0cyA+IOCkueCkvuCksOCljeCkn+Ckq+ClgeCksuCkqOClh+CkuCDgpK7gpL7gpLjgpL/gpJUgKEhlYXJ0ZnVsbmVzcyBNYWdhemluZSkgb3BlbnMgaW4gYSBuZXcgdGFiIChVUkwgKyBwYWdlIGxvYWQgdmVyaWZpZWQsIHRhYiBjbG9zZWQpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMzUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDM1IHwgSW5zaWdodHMgPiDgpK3gpILgpKHgpL7gpLDgpL4g4KS44KSC4KSm4KWH4KS2IChCaGFuZGFyYSBNZXNzYWdlcykgb3BlbnMgdGhlIGluLW1yIEJoYW5kYXJhIE1lc3NhZ2VzIHBhZ2UgKGluLW1yIG9ubHkpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMTQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDE0IHwg4KSG4KSv4KWL4KSc4KSoIChFdmVudHMpIGxpbmsgb3BlbnMgRXZlbnRzIHBhZ2UiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAxNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMTUgfCDgpKbgpL7gpKggKERvbmF0ZSkgbGluayBwb2ludHMgdG8gY29udHJpYnV0aW9ucyBwb3J0YWwiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAxNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMTYgfCBNZW51cyBjbG9zZSB3aXRoIEVzY2FwZSAvIG91dHNpZGUgY2xpY2siLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItSERSLTAxNyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUhEUi0wMTcgfCBTaWduIEluIGJ1dHRvbiBpcyB2aXNpYmxlIChzaWduLWluIGZsb3cgaXRzZWxmIGlzIG91dCBvZiBzY29wZSBmb3IgaW4tbXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUhEUi0wMTgiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1IRFItMDE4IHwgU2VhcmNoIG9wZW5zIEdvb2dsZSBzaXRlIHNlYXJjaCBhbmQgcmV0dXJucyByZXN1bHRzIChIaW5kaSBxdWVyeSkiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a2a055be4dc6106ceebc-110eb072d307f0777932",
+          "file": "Heartfulness.org/in-mr/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Language selector (1/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-001\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-002\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-002 | Selector closes with Escape and stays on in-mr\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-003\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-003 | Selecting \\\"English\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-004\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-004 | Selecting \\\"हिंदी\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-005\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-005 | Selecting \\\"मराठी\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-006\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-006 | Selecting \\\"JP\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-007\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-007 | Selecting \\\"SG\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-008\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-008 | Selecting \\\"తెలుగు\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-009\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-009 | Selecting \\\"UK\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-010\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-010 | Selecting \\\"LV\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-011\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-011 | Selecting \\\"UA\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-012\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-012 | Selecting \\\"SI\\\" loads the matching site\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 107710,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Language selector (1/2): 12 scenarios - pass 12, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales",
+                      "duration": 5694
+                    },
+                    {
+                      "title": "HFN-MR-LANG-002 | Selector closes with Escape and stays on in-mr",
+                      "duration": 3793
+                    },
+                    {
+                      "title": "HFN-MR-LANG-003 | Selecting \"English\" loads the matching site",
+                      "duration": 8501
+                    },
+                    {
+                      "title": "HFN-MR-LANG-004 | Selecting \"हिंदी\" loads the matching site",
+                      "duration": 9664
+                    },
+                    {
+                      "title": "HFN-MR-LANG-005 | Selecting \"मराठी\" loads the matching site",
+                      "duration": 12568
+                    },
+                    {
+                      "title": "HFN-MR-LANG-006 | Selecting \"JP\" loads the matching site",
+                      "duration": 10423
+                    },
+                    {
+                      "title": "HFN-MR-LANG-007 | Selecting \"SG\" loads the matching site",
+                      "duration": 8793
+                    },
+                    {
+                      "title": "HFN-MR-LANG-008 | Selecting \"తెలుగు\" loads the matching site",
+                      "duration": 8390
+                    },
+                    {
+                      "title": "HFN-MR-LANG-009 | Selecting \"UK\" loads the matching site",
+                      "duration": 12248
+                    },
+                    {
+                      "title": "HFN-MR-LANG-010 | Selecting \"LV\" loads the matching site",
+                      "duration": 8629
+                    },
+                    {
+                      "title": "HFN-MR-LANG-011 | Selecting \"UA\" loads the matching site",
+                      "duration": 8381
+                    },
+                    {
+                      "title": "HFN-MR-LANG-012 | Selecting \"SI\" loads the matching site",
+                      "duration": 9985
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:05:35.316Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-001\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-001 | Selector shows Asia Pacific, Europe, Africa and Global regions with all 18 locales\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-002\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-002 | Selector closes with Escape and stays on in-mr\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-003\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-003 | Selecting \\\"English\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-004\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-004 | Selecting \\\"हिंदी\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-005\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-005 | Selecting \\\"मराठी\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-006\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-006 | Selecting \\\"JP\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-007\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-007 | Selecting \\\"SG\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-008\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-008 | Selecting \\\"తెలుగు\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-009\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-009 | Selecting \\\"UK\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-010\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-010 | Selecting \\\"LV\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-011\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-011 | Selecting \\\"UA\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-012\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-012 | Selecting \\\"SI\\\" loads the matching site\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItTEFORy0wMDEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAwMSB8IFNlbGVjdG9yIHNob3dzIEFzaWEgUGFjaWZpYywgRXVyb3BlLCBBZnJpY2EgYW5kIEdsb2JhbCByZWdpb25zIHdpdGggYWxsIDE4IGxvY2FsZXMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAwMiB8IFNlbGVjdG9yIGNsb3NlcyB3aXRoIEVzY2FwZSBhbmQgc3RheXMgb24gaW4tbXIiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAwMyB8IFNlbGVjdGluZyBcIkVuZ2xpc2hcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MQU5HLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxBTkctMDA0IHwgU2VsZWN0aW5nIFwi4KS54KS/4KSC4KSm4KWAXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMDUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAwNSB8IFNlbGVjdGluZyBcIuCkruCksOCkvuCkoOClgFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUxBTkctMDA2IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItTEFORy0wMDYgfCBTZWxlY3RpbmcgXCJKUFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUxBTkctMDA3IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItTEFORy0wMDcgfCBTZWxlY3RpbmcgXCJTR1wiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUxBTkctMDA4IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItTEFORy0wMDggfCBTZWxlY3RpbmcgXCLgsKTgsYbgsLLgsYHgsJfgsYFcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MQU5HLTAwOSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxBTkctMDA5IHwgU2VsZWN0aW5nIFwiVUtcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MQU5HLTAxMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxBTkctMDEwIHwgU2VsZWN0aW5nIFwiTFZcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MQU5HLTAxMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxBTkctMDExIHwgU2VsZWN0aW5nIFwiVUFcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MQU5HLTAxMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxBTkctMDEyIHwgU2VsZWN0aW5nIFwiU0lcIiBsb2FkcyB0aGUgbWF0Y2hpbmcgc2l0ZSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a2a055be4dc6106ceebc-d19cb6eb9bd0ff2a7cdc",
+          "file": "Heartfulness.org/in-mr/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Language selector (2/2)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-013\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-013 | Selecting \\\"RU\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-014\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-014 | Selecting \\\"RO\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-015\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-015 | Selecting \\\"NO-EN\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-016\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-016 | Selecting \\\"NO-NO\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-017\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-017 | Selecting \\\"KE\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-018\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-018 | Selecting \\\"US\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-019\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-019 | Selecting \\\"HR\\\" loads the matching site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LANG-020\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-020 | Selecting \\\"Global\\\" loads the matching site\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 82147,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 01 Header - logo, menus, events, donate, search, language selector > Language selector (2/2): 8 scenarios - pass 8, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-LANG-013 | Selecting \"RU\" loads the matching site",
+                      "duration": 14231
+                    },
+                    {
+                      "title": "HFN-MR-LANG-014 | Selecting \"RO\" loads the matching site",
+                      "duration": 11003
+                    },
+                    {
+                      "title": "HFN-MR-LANG-015 | Selecting \"NO-EN\" loads the matching site",
+                      "duration": 8736
+                    },
+                    {
+                      "title": "HFN-MR-LANG-016 | Selecting \"NO-NO\" loads the matching site",
+                      "duration": 8246
+                    },
+                    {
+                      "title": "HFN-MR-LANG-017 | Selecting \"KE\" loads the matching site",
+                      "duration": 12135
+                    },
+                    {
+                      "title": "HFN-MR-LANG-018 | Selecting \"US\" loads the matching site",
+                      "duration": 8326
+                    },
+                    {
+                      "title": "HFN-MR-LANG-019 | Selecting \"HR\" loads the matching site",
+                      "duration": 8118
+                    },
+                    {
+                      "title": "HFN-MR-LANG-020 | Selecting \"Global\" loads the matching site",
+                      "duration": 10132
+                    }
+                  ],
+                  "startTime": "2026-11-20T07:05:52.888Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-013\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-013 | Selecting \\\"RU\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-014\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-014 | Selecting \\\"RO\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-015\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-015 | Selecting \\\"NO-EN\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-016\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-016 | Selecting \\\"NO-NO\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-017\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-017 | Selecting \\\"KE\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-018\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-018 | Selecting \\\"US\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-019\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-019 | Selecting \\\"HR\\\" loads the matching site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LANG-020\",\"status\":\"pass\",\"title\":\"HFN-MR-LANG-020 | Selecting \\\"Global\\\" loads the matching site\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxMyB8IFNlbGVjdGluZyBcIlJVXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxNCB8IFNlbGVjdGluZyBcIlJPXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxNSB8IFNlbGVjdGluZyBcIk5PLUVOXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTYiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxNiB8IFNlbGVjdGluZyBcIk5PLU5PXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTciLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxNyB8IFNlbGVjdGluZyBcIktFXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTgiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxOCB8IFNlbGVjdGluZyBcIlVTXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMTkiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAxOSB8IFNlbGVjdGluZyBcIkhSXCIgbG9hZHMgdGhlIG1hdGNoaW5nIHNpdGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEFORy0wMjAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MQU5HLTAyMCB8IFNlbGVjdGluZyBcIkdsb2JhbFwiIGxvYWRzIHRoZSBtYXRjaGluZyBzaXRlIiwKICAiZXJyb3IiOiAiIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a2a055be4dc6106ceebc-115681033539024ccee0",
+          "file": "Heartfulness.org/in-mr/01_Header.spec.js",
+          "line": 218,
+          "column": 37
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-20T07:04:11.655Z",
+    "duration": 191734.22100000002,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "hfn_web_automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^22.10.2",
+    "allure-playwright": "^3.0.7"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "imapflow": "^1.3.6",
+    "mailparser": "^3.9.9"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "node scripts/test-report.js",
+    "test:hfn-in-en": "playwright test tests/Heartfulness.org/in-en --project=chromium",
+    "report:hfn-in-en": "python scripts/Heartfulness.org/build_hfn_in_en_scenarios.py data/Heartfulness.org/in-en/results.json data/Heartfulness.org/in-en/crawl.json",
+    "test:hfn-in-en:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js",
+    "test:hfn-in-en:one-by-one:pause": "node scripts/Heartfulness.org/run-hfn-suites.js --pause --slowmo",
+    "test:hfn-in-en:parallel": "playwright test tests/Heartfulness.org/in-en --project=chromium --workers=4 --retries=0",
+    "test:hfn-in-hi": "playwright test tests/Heartfulness.org/in-hi --project=chromium",
+    "test:hfn-in-hi:parallel": "playwright test tests/Heartfulness.org/in-hi --project=chromium --workers=4 --retries=0",
+    "test:hfn-in-hi:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale in-hi",
+    "report:hfn-in-hi": "python scripts/Heartfulness.org/build_hfn_in_hi_scenarios.py data/Heartfulness.org/in-hi/results.json data/Heartfulness.org/in-hi/crawl.json && python scripts/Heartfulness.org/build_hfn_in_hi_issue_log.py",
+    "report:allure": "allure open allure-report",
+    "test:hfn-in-mr": "playwright test tests/Heartfulness.org/in-mr --project=chromium --workers=4 --retries=0",
+    "test:hfn-in-mr:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale in-mr",
+    "report:hfn-in-mr": "python scripts/Heartfulness.org/build_hfn_in_mr_scenarios.py data/Heartfulness.org/in-mr/results.json data/Heartfulness.org/in-mr/crawl.json && python scripts/Heartfulness.org/build_hfn_in_mr_issue_log.py",
+    "test:hfn-in-tl": "playwright test tests/Heartfulness.org/in-tl --project=chromium --workers=4 --retries=0",
+    "test:hfn-in-tl:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale in-tl",
+    "report:hfn-in-tl": "python scripts/Heartfulness.org/build_hfn_in_tl_scenarios.py data/Heartfulness.org/in-tl/results.json data/Heartfulness.org/in-tl/crawl.json && python scripts/Heartfulness.org/build_hfn_in_tl_issue_log.py",
+    "test:hfn-jp": "playwright test tests/Heartfulness.org/jp --project=chromium --workers=4 --retries=0",
+    "test:hfn-jp:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale jp",
+    "report:hfn-jp": "python scripts/Heartfulness.org/build_hfn_jp_scenarios.py data/Heartfulness.org/jp/results.json data/Heartfulness.org/jp/crawl.json && python scripts/Heartfulness.org/build_hfn_jp_issue_log.py",
+    "test:hfn-sg": "playwright test tests/Heartfulness.org/sg --project=chromium --workers=4 --retries=0",
+    "test:hfn-sg:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale sg",
+    "report:hfn-sg": "python scripts/Heartfulness.org/build_hfn_sg_scenarios.py data/Heartfulness.org/sg/results.json data/Heartfulness.org/sg/crawl.json && python scripts/Heartfulness.org/build_hfn_sg_issue_log.py",
+    "hfn:new-locale": "node scripts/Heartfulness.org/new-locale.js"
+  }
+}

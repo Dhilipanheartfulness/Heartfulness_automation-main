@@ -1,0 +1,150 @@
+{
+ "01_Header.spec.js": [
+  "వ్యక్తిగత సాధన",
+  "ప్రశిక్షకునితో ధ్యాన సాధన",
+  "సామూహిక ధ్యాన సాధన",
+  "भंडारा వివరణ",
+  "मराठी"
+ ],
+ "02_Home.spec.js": [
+  "इरिना ताश्मेटोवा",
+  "डॉ .श्री वर्मा",
+  "వాలంటీర్ వద్ద హృదయపూర్వకత",
+  "वर्ष",
+  "तुम्ही आमच्या टीमचा भाग बनू इच्छिता?"
+ ],
+ "03_Footer.spec.js": [
+  "लिंकडिन (LinkedIn)",
+  "ఫేస్బుక్ (Facebook)",
+  "ట్విట్టర్ (Twitter / X)",
+  "ఇన్స్టాగ్రామ్ (Instagram)",
+  "व्हाट्सएप (Whatsapp)"
+ ],
+ "05_About.spec.js": [
+  "उगम"
+ ],
+ "06_ConnectWithUs.spec.js": [
+  "कृपया\\s+वैध\\s+(पहिले\\s+)?नाव\\s+प्रविष्ट\\s+करा",
+  "कृपया\\s+वैध\\s+आडनाव\\s+प्रविष्ट\\s+करा",
+  "thank you|submitted successfully|धन्यवाद|यशस्वी",
+  "జనరల్/సాంకేతిక tab contents are swapped: జనరల్ shows Address/Comments, సాంకేతిక shows Country/Gender",
+  "ఇమెయిల్ చిరునామా पत्ता",
+  "దేశం निवडा",
+  "लिंग",
+  "पुरुष",
+  "स्त्री",
+  "अन्य",
+  "జనరల్/సాంకేతిక tab contents are swapped: సాంకేతిక shows Country/Gender instead of Address/Comments",
+  "జనరల్/సాంకేతిక tab contents are swapped: జనరల్ has no Gender field",
+  "Newsletter checkbox \"హార్ట్‌ఫుల్‌నెస్ మ్యాగజైన్/वृत्तपत्राची చందా పొందండి*\" is MANDATORY - the form cannot be sent without subscribing (optional on in-en / in-hi)",
+  "वापराच्या నిబంధనలు",
+  "గోప్యత धोरण",
+  "Consent link \"గోప్యత धोरण\" (Privacy Policy) has href \"/en/ privacy-policy\" (space) -> opens https://heartfulness.org/global/%20privacy-policy/ = Page not found"
+ ],
+ "07_Volunteer.spec.js": [
+  "कृपया\\s+वैध\\s+नाव\\s+प्रविष्ट\\s+करा",
+  "तुम्ही आमच्या टीमचा भाग बनू इच्छिता?",
+  "नाव",
+  "वयोगट",
+  "स्वारस्य विभाग హృదయపూర్వకత",
+  "कृपया खालील फॉर्म भरा",
+  "Age Group (वयोगट) is optional on in-tl (no * and no error) - it is mandatory on in-en and in-hi",
+  "thank you|submitted successfully|धन्यवाद|यशस्वी",
+  "वापरण्याच्या నిబంధనలు"
+ ],
+ "08_Masterclass.spec.js": [
+  "రోజు 1 (Day 1)",
+  "రోజు 2 (Day 2)",
+  "రోజు 3 (Day 3)",
+  "जर्మనసు",
+  "मराठी",
+  "Assamese భాష",
+  "थाई",
+  "Language list: \"German\" is ONE link (opens the German video - the ఆంగ్లం video is missing on the ఆంగ్లం site) and \"Assamese భాష\" (Sign language) is split into two links \"Assamese\" + \"భాష\"",
+  "\"ఇంకా చదవండి\" (Read More) links to #one, but the description section id is \"row_one\" - the click does not scroll anywhere (in-hi links to #row_one correctly)",
+  "Registration: \"ప్రస్తుతం హార్ట్‌ఫుల్‌నెస్ ధ్యానం అభ్యసిస్తున్నాను\" (currently practising) is MANDATORY - a person who does not practise yet cannot register (optional on in-hi)",
+  "कृपया वैध",
+  "Name validation reads \"कृपया वैध మీ పేరును నమోదు చేయండి प्रविष्ट करा.\" (\"प्रविष्ट करा\" repeated - label text injected into the message, same as in-en DEF-006)",
+  "कृपया वैध మీ పేరును నమోదు చేయండి.",
+  "స్పృహ పరిణామం"
+ ],
+ "09_Practices.spec.js": [
+  "Universal prayer (విశ్వప్రార్థన) \"ఆడియో వినండి\" plays Guided_Meditation_ఆంగ్లం…mp3 (the Meditation recording) instead of the prayer",
+  "रात्री 9 वाजताची वैश्विक प्रार्थना जगातील विविध भाषांमध्ये"
+ ],
+ "10_Heartspots.spec.js": [
+  "^प्रशिक्षक",
+  "^ध्यान केंद्र",
+  "వివరణ पाठवा",
+  "दिशानिर्దేశం मिळवा",
+  "वेबसाइटला भेट द्या",
+  "నిబంధనలు आणि शर्ती",
+  "कृपया నిబంధనలు आणि शर्तींशी सहमत व्हा.",
+  "प्रविष्ट केलेल्या नावात अवैध वर्ण आहेत.",
+  "चुकीचा ఇమెయిల్ చిరునామా",
+  "वैध ఫోన్ एंटर करा",
+  "नाव रिकामे नसावे",
+  "ఇమెయిల్ చిరునామా रिकामा नसावा",
+  "^प्रशिक्षक\\(\\d+\\)$",
+  "^ध्यान केंद्रे\\(\\d+\\)$",
+  "Heartspots - వివరణ पाठवा pop-up (validations only, never submitted)",
+  "टीमकडून पडताळणी केल्यानंतर पाठवला जाईल",
+  "नाव*",
+  "ఇమెయిల్ చిరునామా पत्ता*",
+  "स्थान",
+  "तुमचा వివరణ",
+  "message (has been )?sent|thank you|धन्यवाद|संदेश पाठवला",
+  "వివరణ पाठवा pop-up says \"हियरस्पॉट्स टीमकडून\" (\"Hearspots\" - same typo as in-en DEF-020) instead of \"हार्टस्पॉट्स टीमकडून\"",
+  "हार्टस्पॉट्स टीमकडून पडताळणी"
+ ],
+ "11_Initiatives.spec.js": [
+  "आमचे स्थानिक उपक्रम पाहा|आमचे स्थानीय उपक्रम पाहा",
+  "Initiatives - every card \"మరింత తెలుసుకోండి\" button"
+ ],
+ "12_Events.spec.js": [
+  "कोणतेही कार्यक्रम नाहीत|no (events|records|results)",
+  "in-tl Events page lists no active events (\"కార్యక్రమాలు లేవు\"): it queries websites=heartfulness_in-tl (0 results) while in-en lists 14 active events",
+  "After Clear Filters the Event Type (కార్యక్రమం వర్గం) dropdown is blank instead of showing \"All\" (same as in-en DEF-016)"
+ ],
+ "13_Blogs.spec.js": [
+  "कोणतेही रेकॉर्ड सापडले नाहीत",
+  "झोप",
+  "/in-tl/getting-better-sleep/: link \"कॉलेज त्रिपक्षीय त्रिकोण\" goes to a removed thepolypost.com article (404); also the relative magazine links of DEF-TL-BLG-2 resolve to a 404",
+  "/in-tl/getting-better-sleep/ has <title> and og:title \"भारत में वैलनेस रिट्रीट्स | Wellness Retreats in India\" (copied from the Wellness Retreats page) instead of the post title \"ఉగాది శుభాకాంక్షలు నవ యుగాదికి నిలయ మీ హృదయ పథము అందరికీ శోభకృతు నామ సంవత్సర ఉగాది శుభాకాంక్షలు\""
+ ],
+ "14_ContentPages.spec.js": [
+  "सोम|मंगळ|बुध|गुरु|शुक्र|शनि|रवि",
+  "जानेवारी",
+  "फेब्रुवारी",
+  "मार्च",
+  "एप्रिल",
+  "मे",
+  "जून",
+  "जुलै",
+  "ऑगस्ट",
+  "सप्टेंबर",
+  "ऑक्टोबर",
+  "नोव्हेंबर",
+  "डिसेंबर",
+  "़",
+  "कोणतेही रेकॉर्ड सापडले नाहीत",
+  "शीर्षकाद्वारे వెతకండి",
+  "भंडारा వివరణ",
+  "रिट्रीट के लिए पंजीकरण करें",
+  "గోప్యత & कुकी धोरण"
+ ],
+ "16_Mobile.spec.js": [
+  "వ్యక్తిగత సాధన",
+  "^\\s*ध्यान ",
+  "Kaushalam testimonials (టెస్టిమోనియల్‌లు): the quote is one line that does not wrap on a phone - the text is cut off on both sides of the screen (-305..695 px on a 390 px screen); in-en wraps it correctly",
+  "ప్రశిక్షకునితో ధ్యాన సాధన",
+  "సామూహిక ధ్యాన సాధన",
+  "भंडारा వివరణ",
+  "^प्रशिक्षक",
+  "వివరణ पाठवा",
+  "कृपया నిబంధనలు आणि शर्तींशी सहमत व्हा.",
+  "फिल्टर",
+  "कोणतेही कार्यक्रम नाहीत|no (events|records|results)",
+  "On mobile the Events \"फिल्टर\" toggle has aria-label=\"SEARCH\" - screen readers announce it as a second \"SEARCH\" button (same as in-en DEF-023)"
+ ]
+}

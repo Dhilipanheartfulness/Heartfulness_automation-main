@@ -1,0 +1,2712 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/Heartfulness.org/in-en/14_ContentPages.spec.js",
+      "tests/Heartfulness.org/in-hi/14_ContentPages.spec.js",
+      "tests/Heartfulness.org/in-mr/14_ContentPages.spec.js",
+      "tests/Heartfulness.org/in-hi/16_Mobile.spec.js",
+      "--project=chromium",
+      "--workers=4",
+      "--reporter=line,json"
+    ],
+    "configFile": "C:\\Users\\dhilipan.william\\Downloads\\Heartfulness_automation-main\\Heartfulness_automation-main\\playwright.config.js",
+    "rootDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/dhilipan.william/Downloads/Heartfulness_automation-main/Heartfulness_automation-main/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Heartfulness.org\\in-en\\14_ContentPages.spec.js",
+      "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > One Beautiful Thought archive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "search",
+                  "description": "OBT search word (from the newest thought): tendencies"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-OBT-004 | Search filters thoughts by text (a word of today's thought)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-OBT-005 | SUBSCRIBE opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-OBT-006 | Back returns to in-en home\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24568,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > One Beautiful Thought archive: 6 scenarios - pass 6, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts",
+                      "duration": 3844
+                    },
+                    {
+                      "title": "HFN-OBT-002 | Today's thought is shown first (latest date at top)",
+                      "duration": 3266
+                    },
+                    {
+                      "title": "HFN-OBT-003 | Month filter changes the listed thoughts",
+                      "duration": 3706
+                    },
+                    {
+                      "title": "HFN-OBT-004 | Search filters thoughts by text (a word of today's thought)",
+                      "duration": 3806
+                    },
+                    {
+                      "title": "HFN-OBT-005 | SUBSCRIBE opens the One Beautiful Thought subscription (new tab)",
+                      "duration": 3737
+                    },
+                    {
+                      "title": "HFN-OBT-006 | Back returns to in-en home",
+                      "duration": 4068
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:29.156Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "search",
+                      "description": "OBT search word (from the newest thought): tendencies"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-OBT-004 | Search filters thoughts by text (a word of today's thought)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-OBT-005 | SUBSCRIBE opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-OBT-006 | Back returns to in-en home\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tT0JULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU9CVC0wMDEgfCBBcmNoaXZlIHNob3dzIGhlYWRpbmcsIG1vbnRoL3llYXIvbGFuZ3VhZ2UgZmlsdGVycywgc2VhcmNoIGFuZCBkYWlseSB0aG91Z2h0cyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1PQlQtMDAyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tT0JULTAwMiB8IFRvZGF5J3MgdGhvdWdodCBpcyBzaG93biBmaXJzdCAobGF0ZXN0IGRhdGUgYXQgdG9wKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1PQlQtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tT0JULTAwMyB8IE1vbnRoIGZpbHRlciBjaGFuZ2VzIHRoZSBsaXN0ZWQgdGhvdWdodHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tT0JULTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU9CVC0wMDQgfCBTZWFyY2ggZmlsdGVycyB0aG91Z2h0cyBieSB0ZXh0IChhIHdvcmQgb2YgdG9kYXkncyB0aG91Z2h0KSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1PQlQtMDA1IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tT0JULTAwNSB8IFNVQlNDUklCRSBvcGVucyB0aGUgT25lIEJlYXV0aWZ1bCBUaG91Z2h0IHN1YnNjcmlwdGlvbiAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tT0JULTAwNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU9CVC0wMDYgfCBCYWNrIHJldHVybnMgdG8gaW4tZW4gaG9tZSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "610bc11905cc5f930f16-edd85173d716b4dab43f",
+          "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+          "line": 266,
+          "column": 37
+        },
+        {
+          "title": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Bhandara Messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 17805,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Bhandara Messages: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-BHM-001 | Page shows heading, Year filter, title search and message cards",
+                      "duration": 4549
+                    },
+                    {
+                      "title": "HFN-BHM-002 | Title search narrows the list; nonsense shows no cards",
+                      "duration": 3780
+                    },
+                    {
+                      "title": "HFN-BHM-003 | Year filter lists years and filters the cards",
+                      "duration": 4115
+                    },
+                    {
+                      "title": "HFN-BHM-004 | VIEW DETAILS opens the message / event detail",
+                      "duration": 3345
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:29.179Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tQkhNLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUJITS0wMDEgfCBQYWdlIHNob3dzIGhlYWRpbmcsIFllYXIgZmlsdGVyLCB0aXRsZSBzZWFyY2ggYW5kIG1lc3NhZ2UgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQkhNLTAwMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUJITS0wMDIgfCBUaXRsZSBzZWFyY2ggbmFycm93cyB0aGUgbGlzdDsgbm9uc2Vuc2Ugc2hvd3Mgbm8gY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQkhNLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUJITS0wMDMgfCBZZWFyIGZpbHRlciBsaXN0cyB5ZWFycyBhbmQgZmlsdGVycyB0aGUgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQkhNLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUJITS0wMDQgfCBWSUVXIERFVEFJTFMgb3BlbnMgdGhlIG1lc3NhZ2UgLyBldmVudCBkZXRhaWwiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "610bc11905cc5f930f16-c0829b39f42f621d28aa",
+          "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+          "line": 266,
+          "column": 37
+        },
+        {
+          "title": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Celebrations",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-001\",\"status\":\"pass\",\"title\":\"HFN-CEL-001 | Page shows celebration details, venue, how to reach and helpline sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-002\",\"status\":\"pass\",\"title\":\"HFN-CEL-002 | Venue tabs Kanha Shanti Vanam / Shahjahanpur Ashram switch content\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-003\",\"status\":\"pass\",\"title\":\"HFN-CEL-003 | Nearby tabs Hotels / Airports / Cities switch content\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-004\",\"status\":\"pass\",\"title\":\"HFN-CEL-004 | \\\"How to reach\\\" accordions expand (Road, Car, Bus, Train, Air)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-005\",\"status\":\"pass\",\"title\":\"HFN-CEL-005 | \\\"Contribute\\\" opens the Bhandara donation page (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-006\",\"status\":\"pass\",\"title\":\"HFN-CEL-006 | Venue map links open Google Maps (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-007\",\"status\":\"pass\",\"title\":\"HFN-CEL-007 | Helpline numbers / e-mails are tel: and mailto: links\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-008\",\"status\":\"pass\",\"title\":\"HFN-CEL-008 | \\\"Select celebration\\\" dropdown opens\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-CEL-009\",\"status\":\"pass\",\"title\":\"HFN-CEL-009 | Hotel \\\"The Pearl\\\" link opens pearlhotel.in (new tab)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 64478,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Celebrations: 9 scenarios - pass 9, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-CEL-001 | Page shows celebration details, venue, how to reach and helpline sections",
+                      "duration": 4691
+                    },
+                    {
+                      "title": "HFN-CEL-002 | Venue tabs Kanha Shanti Vanam / Shahjahanpur Ashram switch content",
+                      "duration": 4574
+                    },
+                    {
+                      "title": "HFN-CEL-003 | Nearby tabs Hotels / Airports / Cities switch content",
+                      "duration": 7197
+                    },
+                    {
+                      "title": "HFN-CEL-004 | \"How to reach\" accordions expand (Road, Car, Bus, Train, Air)",
+                      "duration": 7283
+                    },
+                    {
+                      "title": "HFN-CEL-005 | \"Contribute\" opens the Bhandara donation page (new tab)",
+                      "duration": 6365
+                    },
+                    {
+                      "title": "HFN-CEL-006 | Venue map links open Google Maps (new tab)",
+                      "duration": 15301
+                    },
+                    {
+                      "title": "HFN-CEL-007 | Helpline numbers / e-mails are tel: and mailto: links",
+                      "duration": 4017
+                    },
+                    {
+                      "title": "HFN-CEL-008 | \"Select celebration\" dropdown opens",
+                      "duration": 5865
+                    },
+                    {
+                      "title": "HFN-CEL-009 | Hotel \"The Pearl\" link opens pearlhotel.in (new tab)",
+                      "duration": 7164
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:29.228Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-001\",\"status\":\"pass\",\"title\":\"HFN-CEL-001 | Page shows celebration details, venue, how to reach and helpline sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-002\",\"status\":\"pass\",\"title\":\"HFN-CEL-002 | Venue tabs Kanha Shanti Vanam / Shahjahanpur Ashram switch content\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-003\",\"status\":\"pass\",\"title\":\"HFN-CEL-003 | Nearby tabs Hotels / Airports / Cities switch content\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-004\",\"status\":\"pass\",\"title\":\"HFN-CEL-004 | \\\"How to reach\\\" accordions expand (Road, Car, Bus, Train, Air)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-005\",\"status\":\"pass\",\"title\":\"HFN-CEL-005 | \\\"Contribute\\\" opens the Bhandara donation page (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-006\",\"status\":\"pass\",\"title\":\"HFN-CEL-006 | Venue map links open Google Maps (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-007\",\"status\":\"pass\",\"title\":\"HFN-CEL-007 | Helpline numbers / e-mails are tel: and mailto: links\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-008\",\"status\":\"pass\",\"title\":\"HFN-CEL-008 | \\\"Select celebration\\\" dropdown opens\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-CEL-009\",\"status\":\"pass\",\"title\":\"HFN-CEL-009 | Hotel \\\"The Pearl\\\" link opens pearlhotel.in (new tab)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tQ0VMLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDEgfCBQYWdlIHNob3dzIGNlbGVicmF0aW9uIGRldGFpbHMsIHZlbnVlLCBob3cgdG8gcmVhY2ggYW5kIGhlbHBsaW5lIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUNFTC0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1DRUwtMDAyIHwgVmVudWUgdGFicyBLYW5oYSBTaGFudGkgVmFuYW0gLyBTaGFoamFoYW5wdXIgQXNocmFtIHN3aXRjaCBjb250ZW50IiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUNFTC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1DRUwtMDAzIHwgTmVhcmJ5IHRhYnMgSG90ZWxzIC8gQWlycG9ydHMgLyBDaXRpZXMgc3dpdGNoIGNvbnRlbnQiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQ0VMLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDQgfCBcIkhvdyB0byByZWFjaFwiIGFjY29yZGlvbnMgZXhwYW5kIChSb2FkLCBDYXIsIEJ1cywgVHJhaW4sIEFpcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQ0VMLTAwNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDUgfCBcIkNvbnRyaWJ1dGVcIiBvcGVucyB0aGUgQmhhbmRhcmEgZG9uYXRpb24gcGFnZSAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQ0VMLTAwNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDYgfCBWZW51ZSBtYXAgbGlua3Mgb3BlbiBHb29nbGUgTWFwcyAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQ0VMLTAwNyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDcgfCBIZWxwbGluZSBudW1iZXJzIC8gZS1tYWlscyBhcmUgdGVsOiBhbmQgbWFpbHRvOiBsaW5rcyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1DRUwtMDA4IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tQ0VMLTAwOCB8IFwiU2VsZWN0IGNlbGVicmF0aW9uXCIgZHJvcGRvd24gb3BlbnMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tQ0VMLTAwOSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUNFTC0wMDkgfCBIb3RlbCBcIlRoZSBQZWFybFwiIGxpbmsgb3BlbnMgcGVhcmxob3RlbC5pbiAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "610bc11905cc5f930f16-bb90ea2d1dcf0d477373",
+          "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+          "line": 266,
+          "column": 37
+        },
+        {
+          "title": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Retreat & Kaushalam",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-RET-001\",\"status\":\"pass\",\"title\":\"HFN-RET-001 | Retreat page shows registration, agenda and FAQ section\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-RET-002\",\"status\":\"pass\",\"title\":\"HFN-RET-002 | Retreat AGENDA and every FAQ expand and show their answer; an open item closes again\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-RET-003\",\"status\":\"pass\",\"title\":\"HFN-RET-003 | Retreat helpline numbers are tel: links\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-KAU-002 | \\\"Download Brochure\\\" opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 28589,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Retreat & Kaushalam: 6 scenarios - pass 6, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-RET-001 | Retreat page shows registration, agenda and FAQ section",
+                      "duration": 3825
+                    },
+                    {
+                      "title": "HFN-RET-002 | Retreat AGENDA and every FAQ expand and show their answer; an open item closes again",
+                      "duration": 8276
+                    },
+                    {
+                      "title": "HFN-RET-003 | Retreat helpline numbers are tel: links",
+                      "duration": 3411
+                    },
+                    {
+                      "title": "HFN-KAU-001 | Kaushalam page shows program sections and testimonials carousel",
+                      "duration": 3754
+                    },
+                    {
+                      "title": "HFN-KAU-002 | \"Download Brochure\" opens the brochure PDF (new tab)",
+                      "duration": 4219
+                    },
+                    {
+                      "title": "HFN-KAU-003 | Kaushalam contact links (tel / mailto)",
+                      "duration": 3356
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:29.294Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-RET-001\",\"status\":\"pass\",\"title\":\"HFN-RET-001 | Retreat page shows registration, agenda and FAQ section\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-RET-002\",\"status\":\"pass\",\"title\":\"HFN-RET-002 | Retreat AGENDA and every FAQ expand and show their answer; an open item closes again\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-RET-003\",\"status\":\"pass\",\"title\":\"HFN-RET-003 | Retreat helpline numbers are tel: links\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-KAU-002 | \\\"Download Brochure\\\" opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tUkVULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLVJFVC0wMDEgfCBSZXRyZWF0IHBhZ2Ugc2hvd3MgcmVnaXN0cmF0aW9uLCBhZ2VuZGEgYW5kIEZBUSBzZWN0aW9uIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVJFVC0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1SRVQtMDAyIHwgUmV0cmVhdCBBR0VOREEgYW5kIGV2ZXJ5IEZBUSBleHBhbmQgYW5kIHNob3cgdGhlaXIgYW5zd2VyOyBhbiBvcGVuIGl0ZW0gY2xvc2VzIGFnYWluIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLVJFVC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1SRVQtMDAzIHwgUmV0cmVhdCBoZWxwbGluZSBudW1iZXJzIGFyZSB0ZWw6IGxpbmtzIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUtBVS0wMDEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1LQVUtMDAxIHwgS2F1c2hhbGFtIHBhZ2Ugc2hvd3MgcHJvZ3JhbSBzZWN0aW9ucyBhbmQgdGVzdGltb25pYWxzIGNhcm91c2VsIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUtBVS0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1LQVUtMDAyIHwgXCJEb3dubG9hZCBCcm9jaHVyZVwiIG9wZW5zIHRoZSBicm9jaHVyZSBQREYgKG5ldyB0YWIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUtBVS0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1LQVUtMDAzIHwgS2F1c2hhbGFtIGNvbnRhY3QgbGlua3MgKHRlbCAvIG1haWx0bykiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "610bc11905cc5f930f16-93bc4d79f4f90925e337",
+          "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+          "line": 266,
+          "column": 37
+        },
+        {
+          "title": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Legal pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-LGL-002 | Privacy & Cookie Policy page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-LGL-003 | Refund Policy page loads with heading and numbered sections\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 10469,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-en | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal > Legal pages: 3 scenarios - pass 3, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-LGL-001 | Terms of Use page loads with heading and numbered sections",
+                      "duration": 3801
+                    },
+                    {
+                      "title": "HFN-LGL-002 | Privacy & Cookie Policy page loads with heading and numbered sections",
+                      "duration": 3206
+                    },
+                    {
+                      "title": "HFN-LGL-003 | Refund Policy page loads with heading and numbered sections",
+                      "duration": 3171
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:47.875Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-LGL-002 | Privacy & Cookie Policy page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-LGL-003 | Refund Policy page loads with heading and numbered sections\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTEdMLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUxHTC0wMDEgfCBUZXJtcyBvZiBVc2UgcGFnZSBsb2FkcyB3aXRoIGhlYWRpbmcgYW5kIG51bWJlcmVkIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUxHTC0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1MR0wtMDAyIHwgUHJpdmFjeSAmIENvb2tpZSBQb2xpY3kgcGFnZSBsb2FkcyB3aXRoIGhlYWRpbmcgYW5kIG51bWJlcmVkIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUxHTC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1MR0wtMDAzIHwgUmVmdW5kIFBvbGljeSBwYWdlIGxvYWRzIHdpdGggaGVhZGluZyBhbmQgbnVtYmVyZWQgc2VjdGlvbnMiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "610bc11905cc5f930f16-9f34118f66b6ef8e8bcc",
+          "file": "Heartfulness.org/in-en/14_ContentPages.spec.js",
+          "line": 266,
+          "column": 37
+        }
+      ]
+    },
+    {
+      "title": "Heartfulness.org\\in-hi\\14_ContentPages.spec.js",
+      "file": "Heartfulness.org/in-hi/14_ContentPages.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > One Beautiful Thought archive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "search",
+                  "description": "OBT search word (from the newest thought): प्रवृत्तियों"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-004 | Search filters thoughts by text\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-006 | वापस (Back) returns to in-hi home\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26169,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > One Beautiful Thought archive: 6 scenarios - pass 6, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts",
+                      "duration": 3960
+                    },
+                    {
+                      "title": "HFN-HI-OBT-002 | Today's thought is shown first (latest date at top)",
+                      "duration": 3149
+                    },
+                    {
+                      "title": "HFN-HI-OBT-003 | Month filter changes the listed thoughts",
+                      "duration": 3881
+                    },
+                    {
+                      "title": "HFN-HI-OBT-004 | Search filters thoughts by text",
+                      "duration": 5328
+                    },
+                    {
+                      "title": "HFN-HI-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)",
+                      "duration": 4833
+                    },
+                    {
+                      "title": "HFN-HI-OBT-006 | वापस (Back) returns to in-hi home",
+                      "duration": 4733
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:54.924Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "search",
+                      "description": "OBT search word (from the newest thought): प्रवृत्तियों"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-004 | Search filters thoughts by text\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-HI-OBT-006 | वापस (Back) returns to in-hi home\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktT0JULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLU9CVC0wMDEgfCBBcmNoaXZlIHNob3dzIGhlYWRpbmcsIG1vbnRoL3llYXIvbGFuZ3VhZ2UgZmlsdGVycywgc2VhcmNoIGFuZCBkYWlseSB0aG91Z2h0cyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1PQlQtMDAyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktT0JULTAwMiB8IFRvZGF5J3MgdGhvdWdodCBpcyBzaG93biBmaXJzdCAobGF0ZXN0IGRhdGUgYXQgdG9wKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1PQlQtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktT0JULTAwMyB8IE1vbnRoIGZpbHRlciBjaGFuZ2VzIHRoZSBsaXN0ZWQgdGhvdWdodHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktT0JULTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLU9CVC0wMDQgfCBTZWFyY2ggZmlsdGVycyB0aG91Z2h0cyBieSB0ZXh0IiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLU9CVC0wMDUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1PQlQtMDA1IHwg4KS44KSm4KS44KWN4KSv4KSk4KS+IOCksuClh+CkgiAoU1VCU0NSSUJFKSBvcGVucyB0aGUgT25lIEJlYXV0aWZ1bCBUaG91Z2h0IHN1YnNjcmlwdGlvbiAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktT0JULTAwNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLU9CVC0wMDYgfCDgpLXgpL7gpKrgpLggKEJhY2spIHJldHVybnMgdG8gaW4taGkgaG9tZSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca6426fa68264406e84b-4aa72f77f6f4653b92e0",
+          "file": "Heartfulness.org/in-hi/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Bhandara Messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 15520,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Bhandara Messages: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-BHM-001 | Page shows heading, Year filter, title search and message cards",
+                      "duration": 3894
+                    },
+                    {
+                      "title": "HFN-HI-BHM-002 | Title search narrows the list; nonsense shows no cards",
+                      "duration": 3565
+                    },
+                    {
+                      "title": "HFN-HI-BHM-003 | Year filter lists years and filters the cards",
+                      "duration": 3959
+                    },
+                    {
+                      "title": "HFN-HI-BHM-004 | VIEW DETAILS opens the message / event detail",
+                      "duration": 3824
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:58.401Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-HI-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktQkhNLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUJITS0wMDEgfCBQYWdlIHNob3dzIGhlYWRpbmcsIFllYXIgZmlsdGVyLCB0aXRsZSBzZWFyY2ggYW5kIG1lc3NhZ2UgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktQkhNLTAwMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUJITS0wMDIgfCBUaXRsZSBzZWFyY2ggbmFycm93cyB0aGUgbGlzdDsgbm9uc2Vuc2Ugc2hvd3Mgbm8gY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktQkhNLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUJITS0wMDMgfCBZZWFyIGZpbHRlciBsaXN0cyB5ZWFycyBhbmQgZmlsdGVycyB0aGUgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktQkhNLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUJITS0wMDQgfCBWSUVXIERFVEFJTFMgb3BlbnMgdGhlIG1lc3NhZ2UgLyBldmVudCBkZXRhaWwiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca6426fa68264406e84b-cc682c04cbf06e9ef666",
+          "file": "Heartfulness.org/in-hi/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Wellness Retreats & Kaushalam",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RET-001\",\"status\":\"pass\",\"title\":\"HFN-HI-RET-001 | Wellness Retreats page shows the retreat heading and registration section\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-002 | \\\"विवरण पुस्तिका डाउनलोड करें\\\" (Download Brochure) opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 15425,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Wellness Retreats & Kaushalam: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RET-001 | Wellness Retreats page shows the retreat heading and registration section",
+                      "duration": 3580
+                    },
+                    {
+                      "title": "HFN-HI-KAU-001 | Kaushalam page shows program sections and testimonials carousel",
+                      "duration": 4084
+                    },
+                    {
+                      "title": "HFN-HI-KAU-002 | \"विवरण पुस्तिका डाउनलोड करें\" (Download Brochure) opens the brochure PDF (new tab)",
+                      "duration": 3588
+                    },
+                    {
+                      "title": "HFN-HI-KAU-003 | Kaushalam contact links (tel / mailto)",
+                      "duration": 3659
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:17:59.627Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RET-001\",\"status\":\"pass\",\"title\":\"HFN-HI-RET-001 | Wellness Retreats page shows the retreat heading and registration section\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-002 | \\\"विवरण पुस्तिका डाउनलोड करें\\\" (Download Brochure) opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-HI-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUkVULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJFVC0wMDEgfCBXZWxsbmVzcyBSZXRyZWF0cyBwYWdlIHNob3dzIHRoZSByZXRyZWF0IGhlYWRpbmcgYW5kIHJlZ2lzdHJhdGlvbiBzZWN0aW9uIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUtBVS0wMDEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1LQVUtMDAxIHwgS2F1c2hhbGFtIHBhZ2Ugc2hvd3MgcHJvZ3JhbSBzZWN0aW9ucyBhbmQgdGVzdGltb25pYWxzIGNhcm91c2VsIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUtBVS0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1LQVUtMDAyIHwgXCLgpLXgpL/gpLXgpLDgpKMg4KSq4KWB4KS44KWN4KSk4KS/4KSV4KS+IOCkoeCkvuCkieCkqOCksuCli+CkoSDgpJXgpLDgpYfgpIJcIiAoRG93bmxvYWQgQnJvY2h1cmUpIG9wZW5zIHRoZSBicm9jaHVyZSBQREYgKG5ldyB0YWIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUtBVS0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1LQVUtMDAzIHwgS2F1c2hhbGFtIGNvbnRhY3QgbGlua3MgKHRlbCAvIG1haWx0bykiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca6426fa68264406e84b-d67b2b8f0e0bab1ceb36",
+          "file": "Heartfulness.org/in-hi/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Legal pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-002 | गोपनीयता नीति page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-003 | भुगतान वापसी की नीति page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-HI-CP-1: /in-hi/terms/ is not translated: heading \"Terms of Use\" and all sections are in English, while /in-hi/privacy-policy/ and /in-hi/refund-policy/ are in Hindi"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-LGL-004\",\"status\":\"known-defect\",\"title\":\"HFN-HI-LGL-004 | Terms page (footer \\\"नियम\\\") is in Hindi like the other legal pages [DEF-HI-CP-1]\",\"error\":\"DEF-HI-CP-1: /in-hi/terms/ is not translated: heading \\\"Terms of Use\\\" and all sections are in English, while /in-hi/privacy-policy/ and /in-hi/refund-policy/ are in Hindi\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 30447,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Legal pages: 4 scenarios - pass 3, known-defect 1, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-LGL-001 | Terms of Use page loads with heading and numbered sections",
+                      "duration": 3663
+                    },
+                    {
+                      "title": "HFN-HI-LGL-002 | गोपनीयता नीति page loads with heading and numbered sections",
+                      "duration": 3395
+                    },
+                    {
+                      "title": "HFN-HI-LGL-003 | भुगतान वापसी की नीति page loads with heading and numbered sections",
+                      "duration": 3621
+                    },
+                    {
+                      "title": "HFN-HI-LGL-004 | Terms page (footer \"नियम\") is in Hindi like the other legal pages [DEF-HI-CP-1]",
+                      "duration": 19277
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:13.958Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-002 | गोपनीयता नीति page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-HI-LGL-003 | भुगतान वापसी की नीति page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-HI-CP-1: /in-hi/terms/ is not translated: heading \"Terms of Use\" and all sections are in English, while /in-hi/privacy-policy/ and /in-hi/refund-policy/ are in Hindi"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-LGL-004\",\"status\":\"known-defect\",\"title\":\"HFN-HI-LGL-004 | Terms page (footer \\\"नियम\\\") is in Hindi like the other legal pages [DEF-HI-CP-1]\",\"error\":\"DEF-HI-CP-1: /in-hi/terms/ is not translated: heading \\\"Terms of Use\\\" and all sections are in English, while /in-hi/privacy-policy/ and /in-hi/refund-policy/ are in Hindi\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktTEdMLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxHTC0wMDEgfCBUZXJtcyBvZiBVc2UgcGFnZSBsb2FkcyB3aXRoIGhlYWRpbmcgYW5kIG51bWJlcmVkIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUxHTC0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1MR0wtMDAyIHwg4KSX4KWL4KSq4KSo4KWA4KSv4KSk4KS+IOCkqOClgOCkpOCkvyBwYWdlIGxvYWRzIHdpdGggaGVhZGluZyBhbmQgbnVtYmVyZWQgc2VjdGlvbnMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktTEdMLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLUxHTC0wMDMgfCDgpK3gpYHgpJfgpKTgpL7gpKgg4KS14KS+4KSq4KS44KWAIOCkleClgCDgpKjgpYDgpKTgpL8gcGFnZSBsb2FkcyB3aXRoIGhlYWRpbmcgYW5kIG51bWJlcmVkIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLUxHTC0wMDQiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLUhJLUxHTC0wMDQgfCBUZXJtcyBwYWdlIChmb290ZXIgXCLgpKjgpL/gpK/gpK5cIikgaXMgaW4gSGluZGkgbGlrZSB0aGUgb3RoZXIgbGVnYWwgcGFnZXMgW0RFRi1ISS1DUC0xXSIsCiAgImVycm9yIjogIkRFRi1ISS1DUC0xOiAvaW4taGkvdGVybXMvIGlzIG5vdCB0cmFuc2xhdGVkOiBoZWFkaW5nIFwiVGVybXMgb2YgVXNlXCIgYW5kIGFsbCBzZWN0aW9ucyBhcmUgaW4gRW5nbGlzaCwgd2hpbGUgL2luLWhpL3ByaXZhY3ktcG9saWN5LyBhbmQgL2luLWhpL3JlZnVuZC1wb2xpY3kvIGFyZSBpbiBIaW5kaSIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ca6426fa68264406e84b-e285fd68112117ae7500",
+          "file": "Heartfulness.org/in-hi/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        }
+      ]
+    },
+    {
+      "title": "Heartfulness.org\\in-hi\\16_Mobile.spec.js",
+      "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-001\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-001 | Hamburger menu shows हमारे बारे में / जानिए / परिज्ञान / आयोजन / दान\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-002\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-002 | Mobile menu: जानिए > व्यक्तिगत साधना (Explore > Individual Practice) navigates\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-004\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-004 | Mobile हम से जुड़ें (Connect With Us) form validates on empty submit (nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-005\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-005 | Mobile FAQ accordion expands\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 15586,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-001 | Hamburger menu shows हमारे बारे में / जानिए / परिज्ञान / आयोजन / दान",
+                      "duration": 4043
+                    },
+                    {
+                      "title": "HFN-HI-RSP-002 | Mobile menu: जानिए > व्यक्तिगत साधना (Explore > Individual Practice) navigates",
+                      "duration": 3581
+                    },
+                    {
+                      "title": "HFN-HI-RSP-004 | Mobile हम से जुड़ें (Connect With Us) form validates on empty submit (nothing is sent)",
+                      "duration": 3235
+                    },
+                    {
+                      "title": "HFN-HI-RSP-005 | Mobile FAQ accordion expands",
+                      "duration": 4057
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:46.900Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-001\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-001 | Hamburger menu shows हमारे बारे में / जानिए / परिज्ञान / आयोजन / दान\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-002\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-002 | Mobile menu: जानिए > व्यक्तिगत साधना (Explore > Individual Practice) navigates\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-004\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-004 | Mobile हम से जुड़ें (Connect With Us) form validates on empty submit (nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-005\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-005 | Mobile FAQ accordion expands\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDEgfCBIYW1idXJnZXIgbWVudSBzaG93cyDgpLngpK7gpL7gpLDgpYcg4KSs4KS+4KSw4KWHIOCkruClh+CkgiAvIOCknOCkvuCkqOCkv+CkjyAvIOCkquCksOCkv+CknOCljeCknuCkvuCkqCAvIOCkhuCkr+Cli+CknOCkqCAvIOCkpuCkvuCkqCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMiB8IE1vYmlsZSBtZW51OiDgpJzgpL7gpKjgpL/gpI8gPiDgpLXgpY3gpK/gpJXgpY3gpKTgpL/gpJfgpKQg4KS44KS+4KSn4KSo4KS+IChFeHBsb3JlID4gSW5kaXZpZHVhbCBQcmFjdGljZSkgbmF2aWdhdGVzIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDQiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDA0IHwgTW9iaWxlIOCkueCkriDgpLjgpYcg4KSc4KWB4KSh4KS84KWH4KSCIChDb25uZWN0IFdpdGggVXMpIGZvcm0gdmFsaWRhdGVzIG9uIGVtcHR5IHN1Ym1pdCAobm90aGluZyBpcyBzZW50KSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDA1IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwNSB8IE1vYmlsZSBGQVEgYWNjb3JkaW9uIGV4cGFuZHMiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-a5d431fddce427c36bfe",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - every page fits the phone screen",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/about-heartfulness/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/connect-with-us/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-practices/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/meditate-online/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartspots/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-initiatives/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/bhandara-messages/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/events fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "warning",
+                  "description": "Content entered with &nbsp; between words cannot wrap and is cut off on a phone: स्वयं को शुद्ध करने के लिए हमें अपनी उन सभी आदतों और भावनाओं (-20..410px)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/one-beautiful-thought-archive/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartful-suggestions/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/youth-are-future/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/becoming-whole/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/masterclass/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/terms/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/privacy-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/refund-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/universal-prayer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/kaushalam/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/wellness-retreats/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-blogs/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/getting-better-sleep/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/healing-power-of-trees/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/babuji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/lalaji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/chariji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/kamlesh-d-patel/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/volunteer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 138135,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - every page fits the phone screen: 28 scenarios - pass 28, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5880
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/about-heartfulness/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4623
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/connect-with-us/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 3732
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/heartfulness-practices/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4104
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/meditate-online/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4224
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/heartspots/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 3534
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/heartfulness-initiatives/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5783
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/bhandara-messages/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4795
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/events fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 3745
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/one-beautiful-thought-archive/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4498
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/heartful-suggestions/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4145
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/youth-are-future/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5350
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/becoming-whole/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5527
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/masterclass/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4730
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/terms/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 8767
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/privacy-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 6467
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/refund-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5106
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/universal-prayer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 3933
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/kaushalam/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5333
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/wellness-retreats/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4087
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/heartfulness-blogs/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4079
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/getting-better-sleep/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5304
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/healing-power-of-trees/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5585
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/babuji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4257
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/lalaji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4410
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/chariji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5565
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/kamlesh-d-patel/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 4424
+                    },
+                    {
+                      "title": "HFN-HI-RSP-003 | /in-hi/volunteer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)",
+                      "duration": 5069
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:48.264Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/about-heartfulness/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/connect-with-us/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-practices/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/meditate-online/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartspots/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-initiatives/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/bhandara-messages/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/events fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "warning",
+                      "description": "Content entered with &nbsp; between words cannot wrap and is cut off on a phone: स्वयं को शुद्ध करने के लिए हमें अपनी उन सभी आदतों और भावनाओं (-20..410px)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/one-beautiful-thought-archive/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartful-suggestions/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/youth-are-future/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/becoming-whole/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/masterclass/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/terms/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/privacy-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/refund-policy/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/universal-prayer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/kaushalam/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/wellness-retreats/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/heartfulness-blogs/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/getting-better-sleep/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/healing-power-of-trees/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/babuji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/lalaji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/chariji/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/kamlesh-d-patel/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-003\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-003 | /in-hi/volunteer/ fits the phone screen (no sideways scroll, nothing cut off, header + footer)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvYWJvdXQtaGVhcnRmdWxuZXNzLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2Nvbm5lY3Qtd2l0aC11cy8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9oZWFydGZ1bG5lc3MtcHJhY3RpY2VzLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL21lZGl0YXRlLW9ubGluZS8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9oZWFydHNwb3RzLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2hlYXJ0ZnVsbmVzcy1pbml0aWF0aXZlcy8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9iaGFuZGFyYS1tZXNzYWdlcy8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9ldmVudHMgZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9vbmUtYmVhdXRpZnVsLXRob3VnaHQtYXJjaGl2ZS8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9oZWFydGZ1bC1zdWdnZXN0aW9ucy8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS95b3V0aC1hcmUtZnV0dXJlLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2JlY29taW5nLXdob2xlLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL21hc3RlcmNsYXNzLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL3Rlcm1zLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL3ByaXZhY3ktcG9saWN5LyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL3JlZnVuZC1wb2xpY3kvIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvdW5pdmVyc2FsLXByYXllci8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9rYXVzaGFsYW0vIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvd2VsbG5lc3MtcmV0cmVhdHMvIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvaGVhcnRmdWxuZXNzLWJsb2dzLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2dldHRpbmctYmV0dGVyLXNsZWVwLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2hlYWxpbmctcG93ZXItb2YtdHJlZXMvIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMDMgfCAvaW4taGkvYmFidWppLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2xhbGFqaS8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS9jaGFyaWppLyBmaXRzIHRoZSBwaG9uZSBzY3JlZW4gKG5vIHNpZGV3YXlzIHNjcm9sbCwgbm90aGluZyBjdXQgb2ZmLCBoZWFkZXIgKyBmb290ZXIpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMDMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDAzIHwgL2luLWhpL2thbWxlc2gtZC1wYXRlbC8gZml0cyB0aGUgcGhvbmUgc2NyZWVuIChubyBzaWRld2F5cyBzY3JvbGwsIG5vdGhpbmcgY3V0IG9mZiwgaGVhZGVyICsgZm9vdGVyKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAwMyB8IC9pbi1oaS92b2x1bnRlZXIvIGZpdHMgdGhlIHBob25lIHNjcmVlbiAobm8gc2lkZXdheXMgc2Nyb2xsLCBub3RoaW5nIGN1dCBvZmYsIGhlYWRlciArIGZvb3RlcikiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-2ce59cadba9bf6b8f0f6",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - header and menu",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > हमारे बारे में > हम कौन हैं opens /in-hi/about-heartfulness/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > हमारे बारे में > हमसे संपर्क करें opens /in-hi/connect-with-us/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > व्यक्तिगत साधना opens /in-hi/heartfulness-practices/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > निजी प्रशिक्षक opens /in-hi/meditate-online/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > सामूहिक सत्र opens /in-hi/heartspots/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > हार्टफुलनेस पहल opens /in-hi/heartfulness-initiatives/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस शोध opens heartfulness.org/research|heartfulnessinstitute.org/research\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस पत्रिका opens heartfulnessmagazine.com|heartfulness.org/magazine\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > भंडारा संदेश opens /in-hi/bhandara-messages/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > आयोजन opens /in-hi/events/?$\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > दान opens contributions.heartfulness.org\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-011\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-011 | Menu closes with \\\"Close menu\\\"\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-012\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-012 | Logo on an inner page returns to the in-hi home\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-013\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-013 | Search icon opens the site search and returns results\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-014\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-014 | Language icon opens the region dialog; \\\"English\\\" switches the site\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-015\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-015 | Sign In button is visible and tappable on mobile\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-HI-RSP-1: On mobile the header language (globe) and search (magnifier) buttons have no accessible name - their text labels are hidden at phone width, so screen readers announce just \"button\" (same as in-en DEF-022)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-016\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-016 | Mobile header icon buttons (language, search) have an accessible name [DEF-HI-RSP-1]\",\"error\":\"DEF-HI-RSP-1: On mobile the header language (globe) and search (magnifier) buttons have no accessible name - their text labels are hidden at phone width, so screen readers announce just \\\"button\\\" (same as in-en DEF-022)\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 67467,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - header and menu: 17 scenarios - pass 16, known-defect 1, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > हमारे बारे में > हम कौन हैं opens /in-hi/about-heartfulness/?$",
+                      "duration": 4471
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > हमारे बारे में > हमसे संपर्क करें opens /in-hi/connect-with-us/?$",
+                      "duration": 3977
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > जानिए > व्यक्तिगत साधना opens /in-hi/heartfulness-practices/?$",
+                      "duration": 4299
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > जानिए > निजी प्रशिक्षक opens /in-hi/meditate-online/?$",
+                      "duration": 4419
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > जानिए > सामूहिक सत्र opens /in-hi/heartspots/?$",
+                      "duration": 4275
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > जानिए > हार्टफुलनेस पहल opens /in-hi/heartfulness-initiatives/?$",
+                      "duration": 4294
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस शोध opens heartfulness.org/research|heartfulnessinstitute.org/research",
+                      "duration": 4147
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस पत्रिका opens heartfulnessmagazine.com|heartfulness.org/magazine",
+                      "duration": 3959
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > परिज्ञान > भंडारा संदेश opens /in-hi/bhandara-messages/?$",
+                      "duration": 3597
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > आयोजन opens /in-hi/events/?$",
+                      "duration": 3677
+                    },
+                    {
+                      "title": "HFN-HI-RSP-010 | Menu > दान opens contributions.heartfulness.org",
+                      "duration": 3541
+                    },
+                    {
+                      "title": "HFN-HI-RSP-011 | Menu closes with \"Close menu\"",
+                      "duration": 3355
+                    },
+                    {
+                      "title": "HFN-HI-RSP-012 | Logo on an inner page returns to the in-hi home",
+                      "duration": 3368
+                    },
+                    {
+                      "title": "HFN-HI-RSP-013 | Search icon opens the site search and returns results",
+                      "duration": 5820
+                    },
+                    {
+                      "title": "HFN-HI-RSP-014 | Language icon opens the region dialog; \"English\" switches the site",
+                      "duration": 3269
+                    },
+                    {
+                      "title": "HFN-HI-RSP-015 | Sign In button is visible and tappable on mobile",
+                      "duration": 3076
+                    },
+                    {
+                      "title": "HFN-HI-RSP-016 | Mobile header icon buttons (language, search) have an accessible name [DEF-HI-RSP-1]",
+                      "duration": 3209
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:51.333Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > हमारे बारे में > हम कौन हैं opens /in-hi/about-heartfulness/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > हमारे बारे में > हमसे संपर्क करें opens /in-hi/connect-with-us/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > व्यक्तिगत साधना opens /in-hi/heartfulness-practices/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > निजी प्रशिक्षक opens /in-hi/meditate-online/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > सामूहिक सत्र opens /in-hi/heartspots/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > जानिए > हार्टफुलनेस पहल opens /in-hi/heartfulness-initiatives/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस शोध opens heartfulness.org/research|heartfulnessinstitute.org/research\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > हार्टफुलनेस पत्रिका opens heartfulnessmagazine.com|heartfulness.org/magazine\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > परिज्ञान > भंडारा संदेश opens /in-hi/bhandara-messages/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > आयोजन opens /in-hi/events/?$\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-010\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-010 | Menu > दान opens contributions.heartfulness.org\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-011\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-011 | Menu closes with \\\"Close menu\\\"\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-012\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-012 | Logo on an inner page returns to the in-hi home\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-013\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-013 | Search icon opens the site search and returns results\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-014\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-014 | Language icon opens the region dialog; \\\"English\\\" switches the site\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-015\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-015 | Sign In button is visible and tappable on mobile\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-HI-RSP-1: On mobile the header language (globe) and search (magnifier) buttons have no accessible name - their text labels are hidden at phone width, so screen readers announce just \"button\" (same as in-en DEF-022)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-016\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-016 | Mobile header icon buttons (language, search) have an accessible name [DEF-HI-RSP-1]\",\"error\":\"DEF-HI-RSP-1: On mobile the header language (globe) and search (magnifier) buttons have no accessible name - their text labels are hidden at phone width, so screen readers announce just \\\"button\\\" (same as in-en DEF-022)\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAxMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMTAgfCBNZW51ID4g4KS54KSu4KS+4KSw4KWHIOCkrOCkvuCksOClhyDgpK7gpYfgpIIgPiDgpLngpK4g4KSV4KWM4KSoIOCkueCliOCkgiBvcGVucyAvaW4taGkvYWJvdXQtaGVhcnRmdWxuZXNzLz8kIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCkueCkruCkvuCksOClhyDgpKzgpL7gpLDgpYcg4KSu4KWH4KSCID4g4KS54KSu4KS44KWHIOCkuOCkguCkquCksOCljeCklSDgpJXgpLDgpYfgpIIgb3BlbnMgL2luLWhpL2Nvbm5lY3Qtd2l0aC11cy8/JCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAxMCB8IE1lbnUgPiDgpJzgpL7gpKjgpL/gpI8gPiDgpLXgpY3gpK/gpJXgpY3gpKTgpL/gpJfgpKQg4KS44KS+4KSn4KSo4KS+IG9wZW5zIC9pbi1oaS9oZWFydGZ1bG5lc3MtcHJhY3RpY2VzLz8kIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCknOCkvuCkqOCkv+CkjyA+IOCkqOCkv+CknOClgCDgpKrgpY3gpLDgpLbgpL/gpJXgpY3gpLfgpJUgb3BlbnMgL2luLWhpL21lZGl0YXRlLW9ubGluZS8/JCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAxMCB8IE1lbnUgPiDgpJzgpL7gpKjgpL/gpI8gPiDgpLjgpL7gpK7gpYLgpLngpL/gpJUg4KS44KSk4KWN4KSwIG9wZW5zIC9pbi1oaS9oZWFydHNwb3RzLz8kIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCknOCkvuCkqOCkv+CkjyA+IOCkueCkvuCksOCljeCkn+Ckq+ClgeCksuCkqOClh+CkuCDgpKrgpLngpLIgb3BlbnMgL2luLWhpL2hlYXJ0ZnVsbmVzcy1pbml0aWF0aXZlcy8/JCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAxMCB8IE1lbnUgPiDgpKrgpLDgpL/gpJzgpY3gpJ7gpL7gpKggPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KS24KWL4KSnIG9wZW5zIGhlYXJ0ZnVsbmVzcy5vcmcvcmVzZWFyY2h8aGVhcnRmdWxuZXNzaW5zdGl0dXRlLm9yZy9yZXNlYXJjaCIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDEwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAxMCB8IE1lbnUgPiDgpKrgpLDgpL/gpJzgpY3gpJ7gpL7gpKggPiDgpLngpL7gpLDgpY3gpJ/gpKvgpYHgpLLgpKjgpYfgpLgg4KSq4KSk4KWN4KSw4KS/4KSV4KS+IG9wZW5zIGhlYXJ0ZnVsbmVzc21hZ2F6aW5lLmNvbXxoZWFydGZ1bG5lc3Mub3JnL21hZ2F6aW5lIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCkquCksOCkv+CknOCljeCknuCkvuCkqCA+IOCkreCkguCkoeCkvuCksOCkviDgpLjgpILgpKbgpYfgpLYgb3BlbnMgL2luLWhpL2JoYW5kYXJhLW1lc3NhZ2VzLz8kIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCkhuCkr+Cli+CknOCkqCBvcGVucyAvaW4taGkvZXZlbnRzLz8kIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTAiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEwIHwgTWVudSA+IOCkpuCkvuCkqCBvcGVucyBjb250cmlidXRpb25zLmhlYXJ0ZnVsbmVzcy5vcmciLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAxMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMTEgfCBNZW51IGNsb3NlcyB3aXRoIFwiQ2xvc2UgbWVudVwiIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDEyIHwgTG9nbyBvbiBhbiBpbm5lciBwYWdlIHJldHVybnMgdG8gdGhlIGluLWhpIGhvbWUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAxMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMTMgfCBTZWFyY2ggaWNvbiBvcGVucyB0aGUgc2l0ZSBzZWFyY2ggYW5kIHJldHVybnMgcmVzdWx0cyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDE0IiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAxNCB8IExhbmd1YWdlIGljb24gb3BlbnMgdGhlIHJlZ2lvbiBkaWFsb2c7IFwiRW5nbGlzaFwiIHN3aXRjaGVzIHRoZSBzaXRlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDE1IHwgU2lnbiBJbiBidXR0b24gaXMgdmlzaWJsZSBhbmQgdGFwcGFibGUgb24gbW9iaWxlIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMTYiLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMTYgfCBNb2JpbGUgaGVhZGVyIGljb24gYnV0dG9ucyAobGFuZ3VhZ2UsIHNlYXJjaCkgaGF2ZSBhbiBhY2Nlc3NpYmxlIG5hbWUgW0RFRi1ISS1SU1AtMV0iLAogICJlcnJvciI6ICJERUYtSEktUlNQLTE6IE9uIG1vYmlsZSB0aGUgaGVhZGVyIGxhbmd1YWdlIChnbG9iZSkgYW5kIHNlYXJjaCAobWFnbmlmaWVyKSBidXR0b25zIGhhdmUgbm8gYWNjZXNzaWJsZSBuYW1lIC0gdGhlaXIgdGV4dCBsYWJlbHMgYXJlIGhpZGRlbiBhdCBwaG9uZSB3aWR0aCwgc28gc2NyZWVuIHJlYWRlcnMgYW5ub3VuY2UganVzdCBcImJ1dHRvblwiIChzYW1lIGFzIGluLWVuIERFRi0wMjIpIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-ebb731246533eaa70ac4",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - footer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "link",
+                  "description": "16 footer links checked on mobile"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-020\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-020 | Footer: every link fits the phone screen and responds\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 8977,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - footer: 1 scenarios - pass 1, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-020 | Footer: every link fits the phone screen and responds",
+                      "duration": 8728
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:19:03.176Z",
+                  "annotations": [
+                    {
+                      "type": "link",
+                      "description": "16 footer links checked on mobile"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-020\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-020 | Footer: every link fits the phone screen and responds\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAyMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMjAgfCBGb290ZXI6IGV2ZXJ5IGxpbmsgZml0cyB0aGUgcGhvbmUgc2NyZWVuIGFuZCByZXNwb25kcyIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-5ab962fea6702ceab3c7",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - forms",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-030\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-030 | Connect With Us \\\"सामान्य\\\" form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-030\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-030 | Connect With Us \\\"तकनीकी\\\" form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-031\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-031 | Volunteer form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-032\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-032 | Masterclass registration form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-033\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-033 | Masterclass question form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-034\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-034 | Heartspots: location search finds trainers; \\\"एक संदेश भेजो\\\" pop-up fits the screen and validates\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25207,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - forms: 6 scenarios - pass 6, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-030 | Connect With Us \"सामान्य\" form validates on empty submit (fits the screen, nothing is sent)",
+                      "duration": 4221
+                    },
+                    {
+                      "title": "HFN-HI-RSP-030 | Connect With Us \"तकनीकी\" form validates on empty submit (fits the screen, nothing is sent)",
+                      "duration": 3391
+                    },
+                    {
+                      "title": "HFN-HI-RSP-031 | Volunteer form validates on empty submit (fits the screen, nothing is sent)",
+                      "duration": 4251
+                    },
+                    {
+                      "title": "HFN-HI-RSP-032 | Masterclass registration form validates on empty submit (fits the screen, nothing is sent)",
+                      "duration": 3925
+                    },
+                    {
+                      "title": "HFN-HI-RSP-033 | Masterclass question form validates on empty submit (fits the screen, nothing is sent)",
+                      "duration": 3563
+                    },
+                    {
+                      "title": "HFN-HI-RSP-034 | Heartspots: location search finds trainers; \"एक संदेश भेजो\" pop-up fits the screen and validates",
+                      "duration": 5100
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:19:07.645Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-030\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-030 | Connect With Us \\\"सामान्य\\\" form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-030\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-030 | Connect With Us \\\"तकनीकी\\\" form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-031\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-031 | Volunteer form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-032\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-032 | Masterclass registration form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-033\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-033 | Masterclass question form validates on empty submit (fits the screen, nothing is sent)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-034\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-034 | Heartspots: location search finds trainers; \\\"एक संदेश भेजो\\\" pop-up fits the screen and validates\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAzMCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMzAgfCBDb25uZWN0IFdpdGggVXMgXCLgpLjgpL7gpK7gpL7gpKjgpY3gpK9cIiBmb3JtIHZhbGlkYXRlcyBvbiBlbXB0eSBzdWJtaXQgKGZpdHMgdGhlIHNjcmVlbiwgbm90aGluZyBpcyBzZW50KSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1ISS1SU1AtMDMwIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAzMCB8IENvbm5lY3QgV2l0aCBVcyBcIuCkpOCkleCkqOClgOCkleClgFwiIGZvcm0gdmFsaWRhdGVzIG9uIGVtcHR5IHN1Ym1pdCAoZml0cyB0aGUgc2NyZWVuLCBub3RoaW5nIGlzIHNlbnQpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMzEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDMxIHwgVm9sdW50ZWVyIGZvcm0gdmFsaWRhdGVzIG9uIGVtcHR5IHN1Ym1pdCAoZml0cyB0aGUgc2NyZWVuLCBub3RoaW5nIGlzIHNlbnQpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMzIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDMyIHwgTWFzdGVyY2xhc3MgcmVnaXN0cmF0aW9uIGZvcm0gdmFsaWRhdGVzIG9uIGVtcHR5IHN1Ym1pdCAoZml0cyB0aGUgc2NyZWVuLCBub3RoaW5nIGlzIHNlbnQpIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMzMiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1ISS1SU1AtMDMzIHwgTWFzdGVyY2xhc3MgcXVlc3Rpb24gZm9ybSB2YWxpZGF0ZXMgb24gZW1wdHkgc3VibWl0IChmaXRzIHRoZSBzY3JlZW4sIG5vdGhpbmcgaXMgc2VudCkiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAzNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMzQgfCBIZWFydHNwb3RzOiBsb2NhdGlvbiBzZWFyY2ggZmluZHMgdHJhaW5lcnM7IFwi4KSP4KSVIOCkuOCkguCkpuClh+CktiDgpK3gpYfgpJzgpYtcIiBwb3AtdXAgZml0cyB0aGUgc2NyZWVuIGFuZCB2YWxpZGF0ZXMiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-c33d3da976a4d93d4e1c",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - filters and lists",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-035\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-035 | Events: \\\"फिल्टर\\\" opens the filters; language dropdown filters the list\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-HI-RSP-2: On mobile the Events \"फिल्टर\" toggle has aria-label=\"SEARCH\" - screen readers announce it as a second \"SEARCH\" button (same as in-en DEF-023)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-036\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-036 | Events: the \\\"फिल्टर\\\" toggle is announced by its own name (not \\\"SEARCH\\\") [DEF-HI-RSP-2]\",\"error\":\"DEF-HI-RSP-2: On mobile the Events \\\"फिल्टर\\\" toggle has aria-label=\\\"SEARCH\\\" - screen readers announce it as a second \\\"SEARCH\\\" button (same as in-en DEF-023)\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-HI-RSP-3: Masterclass on mobile: the सारणी (schedule) section is empty - the 3-day schedule with the \"अपनी भाषा चुनें\" language video lists is desktop-only (d-none d-md-block) and has no mobile version, so phone users cannot open any masterclass video (in-en / in-mr show it on mobile)"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-037\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-037 | Masterclass: \\\"अपनी भाषा चुनें\\\" opens the language list, which fits the screen [DEF-HI-RSP-3]\",\"error\":\"DEF-HI-RSP-3: Masterclass on mobile: the सारणी (schedule) section is empty - the 3-day schedule with the \\\"अपनी भाषा चुनें\\\" language video lists is desktop-only (d-none d-md-block) and has no mobile version, so phone users cannot open any masterclass video (in-en / in-mr show it on mobile)\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 99635,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - filters and lists: 3 scenarios - pass 1, known-defect 2, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-035 | Events: \"फिल्टर\" opens the filters; language dropdown filters the list",
+                      "duration": 4665
+                    },
+                    {
+                      "title": "HFN-HI-RSP-036 | Events: the \"फिल्टर\" toggle is announced by its own name (not \"SEARCH\") [DEF-HI-RSP-2]",
+                      "duration": 3397
+                    },
+                    {
+                      "title": "HFN-HI-RSP-037 | Masterclass: \"अपनी भाषा चुनें\" opens the language list, which fits the screen [DEF-HI-RSP-3]",
+                      "duration": 90514
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:19:12.189Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-035\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-035 | Events: \\\"फिल्टर\\\" opens the filters; language dropdown filters the list\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-HI-RSP-2: On mobile the Events \"फिल्टर\" toggle has aria-label=\"SEARCH\" - screen readers announce it as a second \"SEARCH\" button (same as in-en DEF-023)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-036\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-036 | Events: the \\\"फिल्टर\\\" toggle is announced by its own name (not \\\"SEARCH\\\") [DEF-HI-RSP-2]\",\"error\":\"DEF-HI-RSP-2: On mobile the Events \\\"फिल्टर\\\" toggle has aria-label=\\\"SEARCH\\\" - screen readers announce it as a second \\\"SEARCH\\\" button (same as in-en DEF-023)\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-HI-RSP-3: Masterclass on mobile: the सारणी (schedule) section is empty - the 3-day schedule with the \"अपनी भाषा चुनें\" language video lists is desktop-only (d-none d-md-block) and has no mobile version, so phone users cannot open any masterclass video (in-en / in-mr show it on mobile)"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-037\",\"status\":\"known-defect\",\"title\":\"HFN-HI-RSP-037 | Masterclass: \\\"अपनी भाषा चुनें\\\" opens the language list, which fits the screen [DEF-HI-RSP-3]\",\"error\":\"DEF-HI-RSP-3: Masterclass on mobile: the सारणी (schedule) section is empty - the 3-day schedule with the \\\"अपनी भाषा चुनें\\\" language video lists is desktop-only (d-none d-md-block) and has no mobile version, so phone users cannot open any masterclass video (in-en / in-mr show it on mobile)\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTAzNSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMzUgfCBFdmVudHM6IFwi4KSr4KS/4KSy4KWN4KSf4KSwXCIgb3BlbnMgdGhlIGZpbHRlcnM7IGxhbmd1YWdlIGRyb3Bkb3duIGZpbHRlcnMgdGhlIGxpc3QiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTAzNiIsCiAgInN0YXR1cyI6ICJrbm93bi1kZWZlY3QiLAogICJ0aXRsZSI6ICJIRk4tSEktUlNQLTAzNiB8IEV2ZW50czogdGhlIFwi4KSr4KS/4KSy4KWN4KSf4KSwXCIgdG9nZ2xlIGlzIGFubm91bmNlZCBieSBpdHMgb3duIG5hbWUgKG5vdCBcIlNFQVJDSFwiKSBbREVGLUhJLVJTUC0yXSIsCiAgImVycm9yIjogIkRFRi1ISS1SU1AtMjogT24gbW9iaWxlIHRoZSBFdmVudHMgXCLgpKvgpL/gpLLgpY3gpJ/gpLBcIiB0b2dnbGUgaGFzIGFyaWEtbGFiZWw9XCJTRUFSQ0hcIiAtIHNjcmVlbiByZWFkZXJzIGFubm91bmNlIGl0IGFzIGEgc2Vjb25kIFwiU0VBUkNIXCIgYnV0dG9uIChzYW1lIGFzIGluLWVuIERFRi0wMjMpIgogfSwKIHsKICAiaWQiOiAiSEZOLUhJLVJTUC0wMzciLAogICJzdGF0dXMiOiAia25vd24tZGVmZWN0IiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wMzcgfCBNYXN0ZXJjbGFzczogXCLgpIXgpKrgpKjgpYAg4KSt4KS+4KS34KS+IOCkmuClgeCkqOClh+CkglwiIG9wZW5zIHRoZSBsYW5ndWFnZSBsaXN0LCB3aGljaCBmaXRzIHRoZSBzY3JlZW4gW0RFRi1ISS1SU1AtM10iLAogICJlcnJvciI6ICJERUYtSEktUlNQLTM6IE1hc3RlcmNsYXNzIG9uIG1vYmlsZTogdGhlIOCkuOCkvuCksOCko+ClgCAoc2NoZWR1bGUpIHNlY3Rpb24gaXMgZW1wdHkgLSB0aGUgMy1kYXkgc2NoZWR1bGUgd2l0aCB0aGUgXCLgpIXgpKrgpKjgpYAg4KSt4KS+4KS34KS+IOCkmuClgeCkqOClh+CkglwiIGxhbmd1YWdlIHZpZGVvIGxpc3RzIGlzIGRlc2t0b3Atb25seSAoZC1ub25lIGQtbWQtYmxvY2spIGFuZCBoYXMgbm8gbW9iaWxlIHZlcnNpb24sIHNvIHBob25lIHVzZXJzIGNhbm5vdCBvcGVuIGFueSBtYXN0ZXJjbGFzcyB2aWRlbyAoaW4tZW4gLyBpbi1tciBzaG93IGl0IG9uIG1vYmlsZSkiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-38b0dc3137e589703b82",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        },
+        {
+          "title": "HFN in-hi | 16 Mobile / responsive > Mobile - media",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-040\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-040 | Practices: \\\"ऑडियो सुनें\\\" plays the audio on mobile\",\"error\":\"\"}"
+                },
+                {
+                  "type": "video",
+                  "description": "mobile: https://www.youtube.com/embed/z2SX9fjbLjs"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-041\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-041 | Practices: video opens and plays on mobile\",\"error\":\"\"}"
+                },
+                {
+                  "type": "video",
+                  "description": "mobile: https://www.youtube.com/embed/nJe9rR5NNRQ"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-HI-RSP-042\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-042 | Home: video opens and plays on mobile\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24058,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-hi | 16 Mobile / responsive > Mobile - media: 3 scenarios - pass 3, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-HI-RSP-040 | Practices: \"ऑडियो सुनें\" plays the audio on mobile",
+                      "duration": 5899
+                    },
+                    {
+                      "title": "HFN-HI-RSP-041 | Practices: video opens and plays on mobile",
+                      "duration": 9266
+                    },
+                    {
+                      "title": "HFN-HI-RSP-042 | Home: video opens and plays on mobile",
+                      "duration": 8499
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:19:33.243Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-040\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-040 | Practices: \\\"ऑडियो सुनें\\\" plays the audio on mobile\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "video",
+                      "description": "mobile: https://www.youtube.com/embed/z2SX9fjbLjs"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-041\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-041 | Practices: video opens and plays on mobile\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "video",
+                      "description": "mobile: https://www.youtube.com/embed/nJe9rR5NNRQ"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-HI-RSP-042\",\"status\":\"pass\",\"title\":\"HFN-HI-RSP-042 | Home: video opens and plays on mobile\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tSEktUlNQLTA0MCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wNDAgfCBQcmFjdGljZXM6IFwi4KSR4KSh4KS/4KSv4KWLIOCkuOClgeCkqOClh+CkglwiIHBsYXlzIHRoZSBhdWRpbyBvbiBtb2JpbGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTA0MSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wNDEgfCBQcmFjdGljZXM6IHZpZGVvIG9wZW5zIGFuZCBwbGF5cyBvbiBtb2JpbGUiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tSEktUlNQLTA0MiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLUhJLVJTUC0wNDIgfCBIb21lOiB2aWRlbyBvcGVucyBhbmQgcGxheXMgb24gbW9iaWxlIiwKICAiZXJyb3IiOiAiIgogfQpd"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bdb36d7b9ede9f65e417-10c49a91b94c9c72c674",
+          "file": "Heartfulness.org/in-hi/16_Mobile.spec.js",
+          "line": 119,
+          "column": 37
+        }
+      ]
+    },
+    {
+      "title": "Heartfulness.org\\in-mr\\14_ContentPages.spec.js",
+      "file": "Heartfulness.org/in-mr/14_ContentPages.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > One Beautiful Thought archive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                },
+                {
+                  "type": "search",
+                  "description": "OBT search word (from the newest thought): सुसंस्कृतपणाच्या"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-004 | Search filters thoughts by text\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-006 | वापस (Back) returns to in-mr home\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 28098,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > One Beautiful Thought archive: 6 scenarios - pass 6, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts",
+                      "duration": 4851
+                    },
+                    {
+                      "title": "HFN-MR-OBT-002 | Today's thought is shown first (latest date at top)",
+                      "duration": 3844
+                    },
+                    {
+                      "title": "HFN-MR-OBT-003 | Month filter changes the listed thoughts",
+                      "duration": 4733
+                    },
+                    {
+                      "title": "HFN-MR-OBT-004 | Search filters thoughts by text",
+                      "duration": 6146
+                    },
+                    {
+                      "title": "HFN-MR-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)",
+                      "duration": 3734
+                    },
+                    {
+                      "title": "HFN-MR-OBT-006 | वापस (Back) returns to in-mr home",
+                      "duration": 3606
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:15.203Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-001\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-002\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-002 | Today's thought is shown first (latest date at top)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-003\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-003 | Month filter changes the listed thoughts\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "search",
+                      "description": "OBT search word (from the newest thought): सुसंस्कृतपणाच्या"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-004\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-004 | Search filters thoughts by text\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-005\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-005 | सदस्यता लें (SUBSCRIBE) opens the One Beautiful Thought subscription (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-OBT-006\",\"status\":\"pass\",\"title\":\"HFN-MR-OBT-006 | वापस (Back) returns to in-mr home\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItT0JULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLU9CVC0wMDEgfCBBcmNoaXZlIHNob3dzIGhlYWRpbmcsIG1vbnRoL3llYXIvbGFuZ3VhZ2UgZmlsdGVycywgc2VhcmNoIGFuZCBkYWlseSB0aG91Z2h0cyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1PQlQtMDAyIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItT0JULTAwMiB8IFRvZGF5J3MgdGhvdWdodCBpcyBzaG93biBmaXJzdCAobGF0ZXN0IGRhdGUgYXQgdG9wKSIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1PQlQtMDAzIiwKICAic3RhdHVzIjogInBhc3MiLAogICJ0aXRsZSI6ICJIRk4tTVItT0JULTAwMyB8IE1vbnRoIGZpbHRlciBjaGFuZ2VzIHRoZSBsaXN0ZWQgdGhvdWdodHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItT0JULTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLU9CVC0wMDQgfCBTZWFyY2ggZmlsdGVycyB0aG91Z2h0cyBieSB0ZXh0IiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLU9CVC0wMDUiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1PQlQtMDA1IHwg4KS44KSm4KS44KWN4KSv4KSk4KS+IOCksuClh+CkgiAoU1VCU0NSSUJFKSBvcGVucyB0aGUgT25lIEJlYXV0aWZ1bCBUaG91Z2h0IHN1YnNjcmlwdGlvbiAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItT0JULTAwNiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLU9CVC0wMDYgfCDgpLXgpL7gpKrgpLggKEJhY2spIHJldHVybnMgdG8gaW4tbXIgaG9tZSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "00e499651dd093fc8a87-db3175ac4428fb55437f",
+          "file": "Heartfulness.org/in-mr/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Bhandara Messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17166,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Bhandara Messages: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-BHM-001 | Page shows heading, Year filter, title search and message cards",
+                      "duration": 4631
+                    },
+                    {
+                      "title": "HFN-MR-BHM-002 | Title search narrows the list; nonsense shows no cards",
+                      "duration": 3525
+                    },
+                    {
+                      "title": "HFN-MR-BHM-003 | Year filter lists years and filters the cards",
+                      "duration": 4208
+                    },
+                    {
+                      "title": "HFN-MR-BHM-004 | VIEW DETAILS opens the message / event detail",
+                      "duration": 3487
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:21.220Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-BHM-001\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-001 | Page shows heading, Year filter, title search and message cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-BHM-002\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-002 | Title search narrows the list; nonsense shows no cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-BHM-003\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-003 | Year filter lists years and filters the cards\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-BHM-004\",\"status\":\"pass\",\"title\":\"HFN-MR-BHM-004 | VIEW DETAILS opens the message / event detail\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItQkhNLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUJITS0wMDEgfCBQYWdlIHNob3dzIGhlYWRpbmcsIFllYXIgZmlsdGVyLCB0aXRsZSBzZWFyY2ggYW5kIG1lc3NhZ2UgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItQkhNLTAwMiIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUJITS0wMDIgfCBUaXRsZSBzZWFyY2ggbmFycm93cyB0aGUgbGlzdDsgbm9uc2Vuc2Ugc2hvd3Mgbm8gY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItQkhNLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUJITS0wMDMgfCBZZWFyIGZpbHRlciBsaXN0cyB5ZWFycyBhbmQgZmlsdGVycyB0aGUgY2FyZHMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItQkhNLTAwNCIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUJITS0wMDQgfCBWSUVXIERFVEFJTFMgb3BlbnMgdGhlIG1lc3NhZ2UgLyBldmVudCBkZXRhaWwiLAogICJlcnJvciI6ICIiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "00e499651dd093fc8a87-b8f78989c4ae44f4b273",
+          "file": "Heartfulness.org/in-mr/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Wellness Retreats & Kaushalam",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-RET-001\",\"status\":\"pass\",\"title\":\"HFN-MR-RET-001 | Wellness Retreats page shows the retreat heading and registration section\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-002 | \\\"माहितीपत्रक डाउनलोड करा\\\" (Download Brochure) opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 13913,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Wellness Retreats & Kaushalam: 4 scenarios - pass 4, known-defect 0, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-RET-001 | Wellness Retreats page shows the retreat heading and registration section",
+                      "duration": 3388
+                    },
+                    {
+                      "title": "HFN-MR-KAU-001 | Kaushalam page shows program sections and testimonials carousel",
+                      "duration": 3238
+                    },
+                    {
+                      "title": "HFN-MR-KAU-002 | \"माहितीपत्रक डाउनलोड करा\" (Download Brochure) opens the brochure PDF (new tab)",
+                      "duration": 3602
+                    },
+                    {
+                      "title": "HFN-MR-KAU-003 | Kaushalam contact links (tel / mailto)",
+                      "duration": 3222
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:35.150Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-RET-001\",\"status\":\"pass\",\"title\":\"HFN-MR-RET-001 | Wellness Retreats page shows the retreat heading and registration section\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-KAU-001\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-001 | Kaushalam page shows program sections and testimonials carousel\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-KAU-002\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-002 | \\\"माहितीपत्रक डाउनलोड करा\\\" (Download Brochure) opens the brochure PDF (new tab)\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-KAU-003\",\"status\":\"pass\",\"title\":\"HFN-MR-KAU-003 | Kaushalam contact links (tel / mailto)\",\"error\":\"\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItUkVULTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLVJFVC0wMDEgfCBXZWxsbmVzcyBSZXRyZWF0cyBwYWdlIHNob3dzIHRoZSByZXRyZWF0IGhlYWRpbmcgYW5kIHJlZ2lzdHJhdGlvbiBzZWN0aW9uIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUtBVS0wMDEiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1LQVUtMDAxIHwgS2F1c2hhbGFtIHBhZ2Ugc2hvd3MgcHJvZ3JhbSBzZWN0aW9ucyBhbmQgdGVzdGltb25pYWxzIGNhcm91c2VsIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUtBVS0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1LQVUtMDAyIHwgXCLgpK7gpL7gpLngpL/gpKTgpYDgpKrgpKTgpY3gpLDgpJUg4KSh4KS+4KSJ4KSo4KSy4KWL4KShIOCkleCksOCkvlwiIChEb3dubG9hZCBCcm9jaHVyZSkgb3BlbnMgdGhlIGJyb2NodXJlIFBERiAobmV3IHRhYikiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItS0FVLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUtBVS0wMDMgfCBLYXVzaGFsYW0gY29udGFjdCBsaW5rcyAodGVsIC8gbWFpbHRvKSIsCiAgImVycm9yIjogIiIKIH0KXQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "00e499651dd093fc8a87-6a9f4947d5f623b139c8",
+          "file": "Heartfulness.org/in-mr/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        },
+        {
+          "title": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Legal pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 0,
+              "annotations": [
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-002 | गोपनीयता & कुकी धोरण page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-003 | परतावा धोरण page loads with heading and numbered sections\",\"error\":\"\"}"
+                },
+                {
+                  "type": "known-defect",
+                  "description": "DEF-MR-CP-1: /in-mr/terms/ is not translated: heading \"Terms of Use\" and all sections are in English, while /in-mr/privacy-cookie-policy-het/ and /in-mr/refund-policy/ are in Marathi"
+                },
+                {
+                  "type": "scenario",
+                  "description": "{\"id\":\"HFN-MR-LGL-004\",\"status\":\"known-defect\",\"title\":\"HFN-MR-LGL-004 | Terms page (footer \\\"अटी\\\") is in Marathi like the other legal pages [DEF-MR-CP-1]\",\"error\":\"DEF-MR-CP-1: /in-mr/terms/ is not translated: heading \\\"Terms of Use\\\" and all sections are in English, while /in-mr/privacy-cookie-policy-het/ and /in-mr/refund-policy/ are in Marathi\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28035,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "HFN in-mr | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal > Legal pages: 4 scenarios - pass 3, known-defect 1, skipped 0, FAIL 0, defect-fixed 0\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "HFN-MR-LGL-001 | Terms of Use page loads with heading and numbered sections",
+                      "duration": 3282
+                    },
+                    {
+                      "title": "HFN-MR-LGL-002 | गोपनीयता & कुकी धोरण page loads with heading and numbered sections",
+                      "duration": 3199
+                    },
+                    {
+                      "title": "HFN-MR-LGL-003 | परतावा धोरण page loads with heading and numbered sections",
+                      "duration": 2962
+                    },
+                    {
+                      "title": "HFN-MR-LGL-004 | Terms page (footer \"अटी\") is in Marathi like the other legal pages [DEF-MR-CP-1]",
+                      "duration": 18346
+                    }
+                  ],
+                  "startTime": "2026-11-20T06:18:38.439Z",
+                  "annotations": [
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LGL-001\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-001 | Terms of Use page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LGL-002\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-002 | गोपनीयता & कुकी धोरण page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LGL-003\",\"status\":\"pass\",\"title\":\"HFN-MR-LGL-003 | परतावा धोरण page loads with heading and numbered sections\",\"error\":\"\"}"
+                    },
+                    {
+                      "type": "known-defect",
+                      "description": "DEF-MR-CP-1: /in-mr/terms/ is not translated: heading \"Terms of Use\" and all sections are in English, while /in-mr/privacy-cookie-policy-het/ and /in-mr/refund-policy/ are in Marathi"
+                    },
+                    {
+                      "type": "scenario",
+                      "description": "{\"id\":\"HFN-MR-LGL-004\",\"status\":\"known-defect\",\"title\":\"HFN-MR-LGL-004 | Terms page (footer \\\"अटी\\\") is in Marathi like the other legal pages [DEF-MR-CP-1]\",\"error\":\"DEF-MR-CP-1: /in-mr/terms/ is not translated: heading \\\"Terms of Use\\\" and all sections are in English, while /in-mr/privacy-cookie-policy-het/ and /in-mr/refund-policy/ are in Marathi\"}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "scenario-results.json",
+                      "contentType": "application/json",
+                      "body": "WwogewogICJpZCI6ICJIRk4tTVItTEdMLTAwMSIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxHTC0wMDEgfCBUZXJtcyBvZiBVc2UgcGFnZSBsb2FkcyB3aXRoIGhlYWRpbmcgYW5kIG51bWJlcmVkIHNlY3Rpb25zIiwKICAiZXJyb3IiOiAiIgogfSwKIHsKICAiaWQiOiAiSEZOLU1SLUxHTC0wMDIiLAogICJzdGF0dXMiOiAicGFzcyIsCiAgInRpdGxlIjogIkhGTi1NUi1MR0wtMDAyIHwg4KSX4KWL4KSq4KSo4KWA4KSv4KSk4KS+ICYg4KSV4KWB4KSV4KWAIOCkp+Cli+CksOCkoyBwYWdlIGxvYWRzIHdpdGggaGVhZGluZyBhbmQgbnVtYmVyZWQgc2VjdGlvbnMiLAogICJlcnJvciI6ICIiCiB9LAogewogICJpZCI6ICJIRk4tTVItTEdMLTAwMyIsCiAgInN0YXR1cyI6ICJwYXNzIiwKICAidGl0bGUiOiAiSEZOLU1SLUxHTC0wMDMgfCDgpKrgpLDgpKTgpL7gpLXgpL4g4KSn4KWL4KSw4KSjIHBhZ2UgbG9hZHMgd2l0aCBoZWFkaW5nIGFuZCBudW1iZXJlZCBzZWN0aW9ucyIsCiAgImVycm9yIjogIiIKIH0sCiB7CiAgImlkIjogIkhGTi1NUi1MR0wtMDA0IiwKICAic3RhdHVzIjogImtub3duLWRlZmVjdCIsCiAgInRpdGxlIjogIkhGTi1NUi1MR0wtMDA0IHwgVGVybXMgcGFnZSAoZm9vdGVyIFwi4KSF4KSf4KWAXCIpIGlzIGluIE1hcmF0aGkgbGlrZSB0aGUgb3RoZXIgbGVnYWwgcGFnZXMgW0RFRi1NUi1DUC0xXSIsCiAgImVycm9yIjogIkRFRi1NUi1DUC0xOiAvaW4tbXIvdGVybXMvIGlzIG5vdCB0cmFuc2xhdGVkOiBoZWFkaW5nIFwiVGVybXMgb2YgVXNlXCIgYW5kIGFsbCBzZWN0aW9ucyBhcmUgaW4gRW5nbGlzaCwgd2hpbGUgL2luLW1yL3ByaXZhY3ktY29va2llLXBvbGljeS1oZXQvIGFuZCAvaW4tbXIvcmVmdW5kLXBvbGljeS8gYXJlIGluIE1hcmF0aGkiCiB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "00e499651dd093fc8a87-c02dfffe29fb5356ccad",
+          "file": "Heartfulness.org/in-mr/14_ContentPages.spec.js",
+          "line": 205,
+          "column": 37
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-20T06:17:26.804Z",
+    "duration": 220714.157,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

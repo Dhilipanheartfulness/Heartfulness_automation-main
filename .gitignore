@@ -1,0 +1,44 @@
+node_modules/
+.env
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+trace.zip
+Custom-playwright-report/
+Screenshots/
+.DS_Store
+
+# Playwright
+/playwright/.auth/
+.hfn-run.lock
+
+# --- GitHub Actions setup (23-Nov-2026) ---
+# BAA test contains a hard-coded password: keep it out of the repository until it reads an environment variable
+tests/BAA.org/
+# local run outputs (CI builds its own and attaches them to the run)
+allure-results/
+allure-report/
+allure-reports/
+playwright-report/
+data/Heartfulness.org/*/results*.json
+data/Heartfulness.org/*/suite-results/
+scripts/Heartfulness.org/__pycache__/
+.env*
+
+# --- Repository scope: Heartfulness.org automation ONLY (23-Nov-2026) ---
+# Other projects' tests (and archive/) contain hard-coded credentials: they stay on the local PC.
+archive/
+assets/
+GetContent.js
+emailTemplate.json
+tests/*
+!tests/Heartfulness.org/
+scripts/*
+!scripts/Heartfulness.org/
+docs/*
+!docs/Heartfulness.org/
+data/*
+!data/Heartfulness.org/
+# old template workflow (runs every test in 3 browsers on every push) - replaced by hfn-regression.yml
+.github/workflows/playwright.yml
