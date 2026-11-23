@@ -12,7 +12,7 @@ const LOCALES = [
     { code: 'in-tl', name: 'Telugu', label: 'తెలుగు', url: 'https://heartfulness.org/in-tl/', status: 'automated' },
     { code: 'jp', name: 'Japan', label: 'JP', url: 'https://heartfulness.org/jp/', status: 'automated' },
     { code: 'sg', name: 'Singapore', label: 'SG', url: 'https://heartfulness.org/sg/', status: 'automated' },
-    { code: 'uk', name: 'United Kingdom', label: 'UK', url: 'https://heartfulness.uk/', status: 'pending' }, // separate domain
+    { code: 'uk', name: 'United Kingdom', label: 'UK', url: 'https://www.heartfulness.uk/', status: 'automated' }, // separate Wix site - own uk-specific suite (not the shared heartfulness.org layout)
     { code: 'lv', name: 'Latvia', label: 'LV', url: 'https://heartfulness.org/lv/', status: 'pending' },
     { code: 'ua', name: 'Ukraine', label: 'UA', url: 'https://heartfulness.org/ua/', status: 'pending' },
     { code: 'si', name: 'Slovenia', label: 'SI', url: 'https://heartfulness.org/si/', status: 'pending' },
