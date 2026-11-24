@@ -44,6 +44,9 @@
     "test:hfn-uk": "playwright test tests/Heartfulness.org/uk --project=chromium --workers=2 --retries=0",
     "test:hfn-uk:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale uk",
     "report:hfn-uk": "python scripts/Heartfulness.org/build_hfn_uk_scenarios.py data/Heartfulness.org/uk/results.json data/Heartfulness.org/uk/crawl.json && python scripts/Heartfulness.org/build_hfn_uk_issue_log.py",
-    "hfn:new-locale": "node scripts/Heartfulness.org/new-locale.js"
+    "hfn:new-locale": "node scripts/Heartfulness.org/new-locale.js",
+    "schedule:hfn:run": "node scripts/Heartfulness.org/scheduled-run.js",
+    "schedule:hfn:register": "powershell -ExecutionPolicy Bypass -File scripts/Heartfulness.org/register-scheduled-task.ps1",
+    "schedule:hfn:remove": "powershell -ExecutionPolicy Bypass -File scripts/Heartfulness.org/register-scheduled-task.ps1 -Remove"
   }
 }

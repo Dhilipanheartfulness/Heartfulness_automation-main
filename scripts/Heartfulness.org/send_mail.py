@@ -1,0 +1,39 @@
+"""Send the scheduled-run status e-mail through Gmail (used by scheduled-run.js).
+
+Environment: GMAIL_USER, GMAIL_APP_PASSWORD (a Gmail App Password, not the normal password),
+MAIL_TO (comma-separated), MAIL_SUBJECT, MAIL_HTML (path of the HTML body), MAIL_ATTACH (paths separated by |).
+Secrets are never printed.
+"""
+import os
+import smtplib
+import ssl
+import sys
+from email.message import EmailMessage
+
+user = os.environ.get("GMAIL_USER", "").strip()
+password = os.environ.get("GMAIL_APP_PASSWORD", "").strip().replace(" ", "")
+to = [a.strip() for a in os.environ.get("MAIL_TO", user).split(",") if a.strip()]
+if not (user and password and to):
+    sys.exit("send_mail: GMAIL_USER / GMAIL_APP_PASSWORD / MAIL_TO not set - nothing sent")
+
+msg = EmailMessage()
+msg["Subject"] = os.environ.get("MAIL_SUBJECT", "HFN regression")
+msg["From"] = f"HFN Automation <{user}>"
+msg["To"] = ", ".join(to)
+msg.set_content("This e-mail is HTML - open it in a mail client that shows HTML.")
+with open(os.environ["MAIL_HTML"], encoding="utf-8") as f:
+    msg.add_alternative(f.read(), subtype="html")
+
+for path in filter(None, os.environ.get("MAIL_ATTACH", "").split("|")):
+    with open(path, "rb") as f:
+        msg.add_attachment(f.read(), maintype="application",
+                           subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                           filename=os.path.basename(path))
+
+with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=120) as s:
+    # AUTH LOGIN (two steps): Gmail drops the connection on the one-line AUTH PLAIN smtplib.login() picks first
+    s.ehlo()
+    s.user, s.password = user, password
+    s.auth("LOGIN", s.auth_login, initial_response_ok=False)
+    s.send_message(msg)
+print(f"send_mail: sent to {len(to)} recipient(s), {sum(1 for _ in msg.iter_attachments())} attachment(s)")

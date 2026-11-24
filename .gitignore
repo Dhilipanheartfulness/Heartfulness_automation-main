@@ -42,3 +42,7 @@ data/*
 !data/Heartfulness.org/
 # old template workflow (runs every test in 3 browsers on every push) - replaced by hfn-regression.yml
 .github/workflows/playwright.yml
+
+# --- Local scheduled run (Windows Task Scheduler) ---
+logs/
+.hfn-scheduled.lock

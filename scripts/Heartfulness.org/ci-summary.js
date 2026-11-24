@@ -4,7 +4,7 @@
  *
  *   node scripts/Heartfulness.org/ci-summary.js locale <code> <results.json> <out-dir>
  *       -> <out-dir>/summary-<code>.json : scenario counts + failing / known-defect ids of ONE locale
- *   node scripts/Heartfulness.org/ci-summary.js email <dir-with-summaries> <run-url> <out.html>
+ *   node scripts/Heartfulness.org/ci-summary.js email <dir-with-summaries> <run-url|note> <out.html>
  *       -> one HTML e-mail body for all locales of the run; prints the overall status (PASSED / FAILED)
  *
  * Scenario results come from the 'scenario' annotations written by tests/Heartfulness.org/_shared/flow.js.
@@ -24,7 +24,7 @@ function scenarios(resultsPath) {
                 const res = (t.results || []).slice(-1)[0] || {};
                 for (const a of [...(res.annotations || []), ...(t.annotations || [])]) {
                     if (a.type !== 'scenario') continue;
-                    try { const x = JSON.parse(a.description); out[x.id] = x; } catch (e) { /* not a scenario record */ }
+                    try { const x = JSON.parse(a.description); out[x.title || x.id] = x; /* ids repeat per page, titles do not */ } catch (e) { /* not a scenario record */ }
                 }
             }
         }
@@ -73,7 +73,9 @@ function email(dir, runUrl, outHtml) {
         ${s.fixed.length ? `<p><b>Known defects that now PASS (looks fixed - remove the knownDefect)</b></p><ul>${s.fixed.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}`).join('');
     const html = `<div style="font-family:Segoe UI,Arial,sans-serif;font-size:14px">
         <h2 style="color:${colour(overall)}">Heartfulness regression: ${overall}</h2>
-        <p>Run: <a href="${runUrl}">${runUrl}</a> (reports, Excel files and screenshots are attached to the run as artifacts)</p>
+        ${/^https?:/.test(runUrl)
+            ? `<p>Run: <a href="${runUrl}">${runUrl}</a> (reports, Excel files and screenshots are attached to the run as artifacts)</p>`
+            : `<p>${esc(runUrl)}</p>`}
         <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse">
             <tr style="background:#f6f8fa"><th>Locale</th><th>Status</th><th>Scenarios</th><th>Pass</th><th>Known defect</th><th>FAIL</th><th>Defect fixed</th><th>Skipped</th></tr>
             ${rows || '<tr><td colspan="8">No locale produced a summary - see the workflow log.</td></tr>'}
