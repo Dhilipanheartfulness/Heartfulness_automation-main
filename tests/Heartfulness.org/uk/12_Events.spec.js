@@ -70,11 +70,18 @@ test.describe('Events page', () => {
 
     test('HFN-UK-EVT-007 | Location search + Search keeps a list or shows an empty state; Clear resets the field', async ({ page }) => {
         const loc = page.locator('input[name="location"]');
-        await loc.fill('London');
-        await page.getByRole('button', { name: 'Search', exact: true }).filter({ visible: true }).first().click();
-        await expect.poll(async () => (await bookNow(page).count()) > 0 || (await page.getByText(/no (events|results)/i).count()) > 0, { timeout: 30000 }).toBe(true);
-        await page.getByRole('button', { name: 'Clear', exact: true }).filter({ visible: true }).first().click();
-        await expect(loc).toHaveValue('');
+        const button = (name) => page.getByRole('button', { name, exact: true }).filter({ visible: true }).first();
+        // Wix ignores typing / clicks until the page has hydrated: retry each action until it takes effect
+        await expect(async () => {
+            await loc.fill('London');
+            await expect(loc).toHaveValue('London', { timeout: 2000 });
+            await button('Search').click({ timeout: 10000 });
+            await expect.poll(async () => (await bookNow(page).count()) > 0 || (await page.getByText(/no (events|results)/i).count()) > 0, { timeout: 10000 }).toBe(true);
+        }, 'Search should keep a list or show an empty state').toPass({ timeout: 60000 });
+        await expect(async () => {
+            await button('Clear').click({ timeout: 10000 });
+            await expect(loc).toHaveValue('', { timeout: 3000 });
+        }, 'Clear should empty the location field').toPass({ timeout: 45000 });
     });
 });
 

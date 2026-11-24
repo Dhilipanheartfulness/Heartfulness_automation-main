@@ -58,8 +58,9 @@ test.describe('Donate', () => {
     });
 
     test('HFN-UK-DON-002 | The donation form (Zeffy) is embedded and loads', async ({ page }) => {
-        const frames = await page.locator('iframe').evaluateAll((fs) => fs.map((f) => f.src));
-        expect(frames.some((s) => /filesusr\.com|zeffy/i.test(s)), `donation frame in: ${frames.join(', ')}`).toBe(true);
+        // the Wix embeds are added lazily (slow under load): wait for the donation frame instead of reading once
+        const frames = () => page.locator('iframe').evaluateAll((fs) => fs.map((f) => f.src));
+        await expect.poll(async () => (await frames()).some((s) => /filesusr\.com|zeffy/i.test(s)), { message: 'donation frame on the page', timeout: 30000 }).toBe(true);
         // the Wix HTML embed holds the Zeffy widget, which loads its own frame from zeffy.com
         const embed = page.frameLocator('iframe[src*="filesusr.com"]').first();
         await expect(embed.locator('[data-zeffy-embed]').first()).toBeAttached({ timeout: 30000 });

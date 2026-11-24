@@ -66,13 +66,17 @@ test.describe('Home page', () => {
     test('HFN-UK-HOME-013 | Heartfulness stories: videos play and Next / Previous change the story', async ({ page }) => {
         const sec = section(page, /Heartfulness stories/);
         await H.scrollTo(sec);
-        expect(await sec.locator('video').count(), 'story videos').toBeGreaterThan(1);
-        const shown = () => sec.locator('video').evaluateAll((vs) => vs.filter((v) => { const r = v.getBoundingClientRect(); return r.width > 0 && r.left >= 0 && r.right <= window.innerWidth; }).map((v) => v.currentSrc || v.src || v.poster).join('|'));
-        const start = await shown();
-        await sec.getByRole('button', { name: 'Next' }).filter({ visible: true }).first().click({ force: true });
-        await expect.poll(shown, { message: 'Next shows another story' }).not.toBe(start);
-        await sec.getByRole('button', { name: 'Previous' }).filter({ visible: true }).first().click({ force: true });
-        await expect.poll(shown, { message: 'Previous returns to the first story' }).toBe(start);
+        // the slider loads its videos lazily (slow under load): wait for them instead of counting at once
+        await expect.poll(() => sec.locator('video').count(), { message: 'story videos', timeout: 30000 }).toBeGreaterThan(1);
+        // the story on screen = its quote + name (the video sources are lazy and not reliable to compare)
+        const story = async () => (await sec.innerText()).replace(/\s+/g, ' ').trim();
+        const start = await story();
+        const go = async (name, check, msg) => expect(async () => { // a click before Wix has hydrated is ignored: click again
+            await sec.getByRole('button', { name, exact: true }).filter({ visible: true }).first().click({ force: true, timeout: 10000 });
+            await expect.poll(async () => check(await story()), { timeout: 4000 }).toBe(true);
+        }, msg).toPass({ timeout: 45000 });
+        await go('Next', (t) => t !== start, 'Next shows another story');
+        await go('Previous', (t) => t === start, 'Previous returns to the first story');
     });
 
     test('HFN-UK-HOME-014 | Heartfulness stories: the shown video PLAYS (time advances)', async ({ page }) => {

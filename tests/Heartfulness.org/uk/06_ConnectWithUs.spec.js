@@ -83,10 +83,19 @@ test.describe('Connect With Us - form', () => {
         const defect = email === '@domain.com';
         test(`HFN-UK-CWU-0${10 + i} | Email "${email}" is rejected${defect ? ' [DEF-UK-CWU-4]' : ''}`, async ({ page }) => {
             if (defect) H.knownDefect(test, 'DEF-UK-CWU-4', 'Connect With Us: the email "@domain.com" (no name before the @) is accepted as valid - no email error and the field is not flagged');
-            await field(page, 'Email').fill(email);
-            await emptySubmit(page);
-            expect((await errors(page)).some((t) => /email address/i.test(t)), 'email message shown').toBe(true);
-            await expect(field(page, 'Email')).toHaveAttribute('aria-invalid', 'true');
+            const input = field(page, 'Email');
+            await H.scrollTo(submit(page));
+            // The form can redraw just after loading and wipe the typed value - an EMPTY email also shows "Enter an email
+            // address." So: re-type when lost, and judge only while the typed value is still in the field.
+            let verdict;
+            await expect(async () => {
+                if ((await input.inputValue()) !== email) await input.fill(email);
+                await submit(page).click({ timeout: 10000 });
+                await expect.poll(async () => (await errors(page)).length, { timeout: 4000 }).toBeGreaterThan(0); // the submit was handled
+                expect(await input.inputValue(), 'typed email still in the field').toBe(email);
+                verdict = { invalid: (await input.getAttribute('aria-invalid')) === 'true', msgs: await errors(page) };
+            }, 'submit with the typed email').toPass({ timeout: 60000 });
+            expect(verdict.invalid && verdict.msgs.some((t) => /email address/i.test(t)), `"${email}" rejected (flagged: ${verdict.invalid}; messages: ${verdict.msgs.join(' | ')})`).toBe(true);
         });
     });
 
@@ -99,9 +108,10 @@ test.describe('Connect With Us - form', () => {
 
     test('HFN-UK-CWU-017 | Phone with letters ("abc") is rejected with "Enter a valid phone number."', async ({ page }) => {
         const phone = field(page, 'Phone');
-        await phone.fill('abc');
         await H.scrollTo(submit(page));
         await expect(async () => {
+            // the form can redraw just after loading and drop the typed value: re-type it on every try
+            if ((await phone.inputValue()) !== 'abc') await phone.fill('abc');
             await submit(page).click({ timeout: 10000 });
             await expect.poll(async () => (await errors(page)).some((t) => /valid phone number/i.test(t)), { timeout: 4000 }).toBe(true);
         }, 'phone error should show').toPass({ timeout: 45000 });
@@ -135,10 +145,9 @@ test.describe('Connect With Us - form', () => {
         expect(n, 'checkboxes').toBeGreaterThanOrEqual(4);
         for (let i = 0; i < n; i++) {
             const b = boxes.nth(i);
-            await b.check({ force: true });
-            await expect(b).toBeChecked();
-            await b.uncheck({ force: true });
-            await expect(b).not.toBeChecked();
+            // a tick can be lost when the form redraws just after loading: retry each toggle
+            await expect(async () => { await b.check({ force: true, timeout: 5000 }); await expect(b).toBeChecked({ timeout: 2000 }); }, `checkbox ${i + 1} ticks`).toPass({ timeout: 30000 });
+            await expect(async () => { await b.uncheck({ force: true, timeout: 5000 }); await expect(b).not.toBeChecked({ timeout: 2000 }); }, `checkbox ${i + 1} unticks`).toPass({ timeout: 30000 });
         }
     });
 
