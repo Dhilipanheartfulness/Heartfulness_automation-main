@@ -53,6 +53,9 @@
     "report:hfn-lv": "python scripts/Heartfulness.org/build_hfn_lv_scenarios.py data/Heartfulness.org/lv/results.json data/Heartfulness.org/lv/crawl.json && python scripts/Heartfulness.org/build_hfn_lv_issue_log.py",
     "test:hfn-si": "playwright test tests/Heartfulness.org/si --project=chromium --workers=4 --retries=1",
     "test:hfn-si:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale si",
-    "report:hfn-si": "python scripts/Heartfulness.org/build_hfn_si_scenarios.py data/Heartfulness.org/si/results.json data/Heartfulness.org/si/crawl.json && python scripts/Heartfulness.org/build_hfn_si_issue_log.py"
+    "report:hfn-si": "python scripts/Heartfulness.org/build_hfn_si_scenarios.py data/Heartfulness.org/si/results.json data/Heartfulness.org/si/crawl.json && python scripts/Heartfulness.org/build_hfn_si_issue_log.py",
+    "test:hfn-ru": "playwright test tests/Heartfulness.org/ru --project=chromium --workers=4 --retries=1",
+    "test:hfn-ru:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale ru",
+    "report:hfn-ru": "python scripts/Heartfulness.org/build_hfn_ru_scenarios.py data/Heartfulness.org/ru/results.json data/Heartfulness.org/ru/crawl.json && python scripts/Heartfulness.org/build_hfn_ru_issue_log.py"
   }
 }

@@ -51,7 +51,8 @@ function convert(text) {
     t = t.replace(idRe, newId);
     if (from !== 'in-en') t = t.split(`DEF-${idPrefix(from)}-`).join(`DEF-${idPrefix(code)}-`); // the source's known-defect ids
     // the locale itself: paths, regexes (\/in-en\/), suite titles, comments
-    t = t.split(from).join(code);
+    // whole-code matches only: a short code like "si" must not touch "visible", "site", "insights"...
+    t = t.replace(new RegExp(`(?<![A-Za-z])${esc(from)}(?![A-Za-z])`, 'g'), code);
     return t;
 }
 

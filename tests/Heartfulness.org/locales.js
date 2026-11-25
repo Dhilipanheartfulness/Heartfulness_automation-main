@@ -16,7 +16,7 @@ const LOCALES = [
     { code: 'lv', name: 'Latvia', label: 'LV', url: 'https://heartfulness.org/lv/', status: 'automated' },
     { code: 'ua', name: 'Ukraine', label: 'UA', url: 'https://heartfulness.org/ua/', status: 'pending' },
     { code: 'si', name: 'Slovenia', label: 'SI', url: 'https://heartfulness.org/si/', status: 'automated' },
-    { code: 'ru', name: 'Russia', label: 'RU', url: 'https://heartfulness.org/ru/', status: 'pending' },
+    { code: 'ru', name: 'Russia', label: 'RU', url: 'https://heartfulness.org/ru/', status: 'automated' },
     { code: 'ro', name: 'Romania', label: 'RO', url: 'https://heartfulness.org/ro/', status: 'pending' },
     { code: 'no-en', name: 'Norway (English)', label: 'NO-EN', url: 'https://heartfulness.org/no-en/', status: 'pending' },
     { code: 'no-no', name: 'Norway (Norwegian)', label: 'NO-NO', url: 'https://heartfulness.org/no-no/', status: 'pending' },
