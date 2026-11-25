@@ -18,10 +18,20 @@
 //  * test.skip(condition, reason) skips just that scenario.
 //  * Every scenario result is written as a 'scenario' annotation {id, status, title, error}
 //    (used by scripts/Heartfulness.org/build_hfn_in_en_scenarios.py and scripts/Heartfulness.org/run-hfn-suites.js).
+//  * Worker crash recovery: if the worker process dies mid-part (Windows 0xC0000409 / out of memory, seen on
+//    random pages when the PC is short of RAM), Playwright's retry (--retries=1) runs the part again in a fresh
+//    worker. A part that FINISHED (even with failures) is not run again: its retry replays the stored results.
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
 const base = require('@playwright/test');
 const { takeScreenshot } = require('../../../utils/CommonClass');
 
 const DEFAULT_STEP_TIMEOUT = 90000;
+
+/** Results of a part that ran to the end, kept so a Playwright retry can tell "finished" from "worker crashed". */
+const DONE_DIR = path.join(os.tmpdir(), 'hfn-flow-done');
+const doneFile = (testInfo) => path.join(DONE_DIR, `${testInfo.testId}.json`);
 
 class SkipScenario extends Error {}
 
@@ -69,6 +79,18 @@ function createFlow(suiteName) {
     const makeBody = (list, label) => async ({ page, context, request, browserName }, testInfo) => {
             testInfoRef = testInfo;
             testInfo.setTimeout(0); // the flow controls time per scenario
+            if (testInfo.retry === 0) fs.rmSync(doneFile(testInfo), { force: true });
+            else if (fs.existsSync(doneFile(testInfo))) {
+                // This part already ran to the end on the first attempt (its failures are real, each scenario was
+                // re-run once already): report the same results again instead of running it a third time.
+                const stored = JSON.parse(fs.readFileSync(doneFile(testInfo), 'utf8'));
+                console.log(`${label}: finished on the first attempt - results reported again, not re-run`);
+                for (const rec of stored) {
+                    testInfo.annotations.push({ type: 'scenario', description: JSON.stringify(rec) });
+                    if (rec.status === 'fail' || rec.status === 'defect-fixed') base.expect.soft(rec.status, `${rec.title}: ${rec.error}`).toBe('pass');
+                }
+                return;
+            } else console.log(`${label}: the worker crashed on the first attempt - running this part again in a fresh worker`);
             // Lighter pages: block analytics / ad trackers (not under test; they cost CPU and bandwidth when
             // many browsers run in parallel). reCAPTCHA, Google Maps and YouTube are NOT blocked.
             await context.route(TRACKERS, (route) => route.abort()).catch(() => {});
@@ -174,6 +196,7 @@ function createFlow(suiteName) {
             for (const r of reruns) console.log(`   ~ ${r.title} -> passed on re-run (first attempt: ${r.passedOnRerun.slice(0, 160)})`);
             for (const r of results.filter((x) => x.status === 'fail' || x.status === 'defect-fixed')) console.log(`   x ${r.title} -> ${r.error.slice(0, 200)}`);
             await testInfo.attach('scenario-results.json', { body: JSON.stringify(results, null, 1), contentType: 'application/json' });
+            try { fs.mkdirSync(DONE_DIR, { recursive: true }); fs.writeFileSync(doneFile(testInfo), JSON.stringify(results)); } catch (e) { /* crash recovery only */ }
     };
     // Whole screen as ONE test (kept for compatibility: base.test(test.title, test.body)).
     flow.body = (fixtures, testInfo) => makeBody(scenarios, suiteName)(fixtures, testInfo);

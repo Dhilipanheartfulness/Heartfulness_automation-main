@@ -313,14 +313,15 @@ function addMobileScenarios(test, H, C) {
             await emptySubmit(page, context, page.locator('form').filter({ has: page.locator('input[name="department"]') }).first(), C.forms.volunteer);
         });
 
-        test(`${id('032')} | Masterclass registration form validates on empty submit (fits the screen, nothing is sent)`, async ({ page, context }) => {
+        // C.forms.mcRegister / mcQuestion === null: the locale has no Masterclass page (e.g. lv) - nothing to check
+        if (C.forms.mcRegister !== null) test(`${id('032')} | Masterclass registration form validates on empty submit (fits the screen, nothing is sent)`, async ({ page, context }) => {
             await openMobile(page, 'masterclass/');
             const f = page.locator('form').filter({ hasNot: page.locator('textarea[name="question"]') }).filter({ has: page.locator('input[name="email"]') }).first();
             await emptySubmit(page, context, f, C.forms.mcRegister);
         });
 
         const qDefect = C.forms.mcQuestionDefect;
-        test(`${id('033')} | Masterclass question form validates on empty submit (fits the screen, nothing is sent)${qDefect ? ` [${qDefect[0]}]` : ''}`, async ({ page, context }) => {
+        if (C.forms.mcQuestion !== null) test(`${id('033')} | Masterclass question form validates on empty submit (fits the screen, nothing is sent)${qDefect ? ` [${qDefect[0]}]` : ''}`, async ({ page, context }) => {
             if (qDefect) H.knownDefect(test, ...qDefect);
             await openMobile(page, 'masterclass/');
             await emptySubmit(page, context, page.locator('form').filter({ has: page.locator('textarea[name="question"]') }).first(), C.forms.mcQuestion);
@@ -391,8 +392,9 @@ function addMobileScenarios(test, H, C) {
             expect(aria === null || aria.trim() === (await btn.innerText()).trim(), `accessible name "${aria}" should be "${C.events.filters}"`).toBe(true);
         });
 
-        const mcDefect = C.masterclass.defect;
-        test(`${id('037')} | Masterclass: "${C.masterclass.chooseLanguage}" opens the language list, which fits the screen${mcDefect ? ` [${mcDefect[0]}]` : ''}`, async ({ page }) => {
+        // C.masterclass === null: the locale has no Masterclass page (e.g. lv)
+        const mcDefect = C.masterclass && C.masterclass.defect;
+        if (C.masterclass) test(`${id('037')} | Masterclass: "${C.masterclass.chooseLanguage}" opens the language list, which fits the screen${mcDefect ? ` [${mcDefect[0]}]` : ''}`, async ({ page }) => {
             if (mcDefect) H.knownDefect(test, ...mcDefect);
             await openMobile(page, 'masterclass/');
             const btn = page.getByRole('button', { name: C.masterclass.chooseLanguage }).first();

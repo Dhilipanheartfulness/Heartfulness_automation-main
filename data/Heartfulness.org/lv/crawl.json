@@ -1,0 +1,2259 @@
+{
+ "crawledAt": "2026-11-24T06:13:25.406Z",
+ "start": "https://heartfulness.org/lv/",
+ "pages": {
+  "https://heartfulness.org/lv/": {
+   "status": 200,
+   "title": "EXPERIENCE MEDITATION | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "IZMĒĢINĀT",
+    "Jaunumi",
+    "Open video player",
+    "VISI PASĀKUMI",
+    "Open video player",
+    "SĀKT MEDITĀCIJU",
+    "JOIN OUR TEAM"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/one-beautiful-thought-archive/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/events/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/masterclass/",
+     "tgt": ""
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/volunteer/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/about-heartfulness/": {
+   "status": 200,
+   "title": "Heartfulness: About Heartfulness | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/en/lalaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/lalaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/lalaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/lalaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/connect-with-us/": {
+   "status": 200,
+   "title": "Heartfulness: Connect with us | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "SŪTĪT"
+   ],
+   "forms": [
+    "https://heartfulness.org/lv/connect-with-us/"
+   ],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "tel:1 800 121 3492",
+     "tgt": ""
+    },
+    {
+     "href": "mailto: meditation@heartfulness.lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/heartfulness-center/": {
+   "status": 200,
+   "title": "Heartfulness centri | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/heartfulness-practices/": {
+   "status": 200,
+   "title": "Heartfulness: Practice | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "KLAUSĪTIES AUDIO",
+    "Open video player",
+    "Open video player",
+    "KLAUSĪTIES AUDIO",
+    "KLAUSĪTIES AUDIO",
+    "Open video player",
+    "Open video player",
+    "KLAUSĪTIES AUDIO",
+    "LISTEN AUDIO",
+    "Open video player",
+    "KLAUSĪTIES AUDIO",
+    "SAZINĀTIES"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/universal-prayer/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/meditate-online/": {
+   "status": 200,
+   "title": "Meditate Online | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "PIESAKIETIES MEDITĀCIJAI TIEŠSAISTĒ"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/heartspots/": {
+   "status": 200,
+   "title": "Sirds punktiņi | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "KM",
+    "MEKLĒT",
+    "Treneri(0)",
+    "Meditācijas centri(0)",
+    "KM",
+    "Meklēt",
+    "Treneri(0)",
+    "Meditācijas centri(0)"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/heartfulness-joga/": {
+   "status": 200,
+   "title": "Hatha Joga | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/heartfulness-initiatives/": {
+   "status": 200,
+   "title": "Heartfulness Initiatives | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": ""
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/en/masterclass/",
+     "tgt": "_self"
+    },
+    {
+     "href": "http://www.daaji.org/udemy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/hfnwebsite",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/hfnwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://education.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/education/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/en/kaushalam/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://www.heartfulnessinstitute.org/medical",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/heartfulness-at-work/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/heartfulness-at-work/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/en/wellness-retreats/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": ""
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.greenkanharun.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/events/": {
+   "status": 200,
+   "title": "Events | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "KM",
+    "MEKLĒT",
+    "NOTĪRĪT FILTRUS",
+    "All",
+    "All",
+    "Active"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/ziedojumi/": {
+   "status": 200,
+   "title": "Heartfulness: Ziedojumi | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/one-beautiful-thought-archive/": {
+   "status": 200,
+   "title": "One beautiful thought - Archive | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "November",
+    "2026",
+    "English",
+    "ABONĒT"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/volunteer/": {
+   "status": 404,
+   "title": "Heartfulness - Page not found | Heartfulness",
+   "buttons": [],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/en/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/terms/": {
+   "status": 200,
+   "title": "Heartfulness: Terms and Condition | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/lv/universal-prayer/": {
+   "status": 200,
+   "title": "Heartfulness: Prayer | Heartfulness",
+   "buttons": [
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "LV",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "Par Mums",
+    "Izmēģini",
+    "Ieskaties",
+    "KLAUSĪTIES AUDIO",
+    "SKATĪT PDF"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/lv",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/lv/about-heartfulness/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-center/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-joga/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/lv/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/ziedojumi/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://primary-assets.heartfulness.org/strapi-assets/Heartfulness_Universal_Prayer_new_d498d8edac_9cdbccab35.pdf",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/HeartfulnessLatvija/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://chat.whatsapp.com/KlXWphehUMYLV5tyb92QGx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/lv/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/en/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  }
+ }
+}

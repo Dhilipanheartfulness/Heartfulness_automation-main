@@ -95,12 +95,20 @@ async function verifyNewTab(page, clickable, expectedUrl, { timeout = 30000, for
     };
     context.on('request', onRequest);
     context.on('response', onResponse);
-    const popupPromise = context.waitForEvent('page', { timeout });
+    // First try a normal (mouse) click. If no tab opens within half the time - the click landed on something lying over
+    // the link (sticky bar, chat bubble, a different window size in --headed runs) or before the page was ready - click
+    // the link element itself once more. A link that really opens nothing still fails here (no tab after both clicks).
+    let popupPromise = context.waitForEvent('page', { timeout: Math.round(timeout / 2) });
     await clickable.click({ force }).catch(async (e) => {
         if (!/outside of the viewport/.test(e.message)) throw e;
         await clickable.evaluate((el) => el.click()); // still a real link click (opens the new tab)
     });
-    const popup = await popupPromise;
+    let popup = await popupPromise.catch(() => null);
+    if (!popup) {
+        popupPromise = context.waitForEvent('page', { timeout: Math.round(timeout / 2) });
+        await clickable.evaluate((el) => { el.scrollIntoView({ block: 'center' }); el.click(); });
+        popup = await popupPromise;
+    }
     try {
         await popup.waitForLoadState('domcontentloaded', { timeout }).catch(() => {});
         // A new tab can briefly report about:blank before the navigation commits.

@@ -83,7 +83,7 @@ const ask = (q) => new Promise((res) => { const rl = readline.createInterface({ 
         const jsonFile = path.join(OUT_DIR, suite.replace('.spec.js', '.json'));
         const started = Date.now();
         // Forward slashes: Playwright treats the file argument as a regex, so Windows backslashes would not match.
-        const cli = ['playwright', 'test', `tests/Heartfulness.org/${LOCALE}/${suite}`, '--project=chromium', '--workers=1', '--retries=0', '--reporter=list,json'];
+        const cli = ['playwright', 'test', `tests/Heartfulness.org/${LOCALE}/${suite}`, '--project=chromium', '--workers=1', '--retries=1', '--reporter=list,json'];
         if (fs.existsSync(jsonFile)) fs.unlinkSync(jsonFile); // never read a stale report
         if (headed) cli.push('--headed');
         const env = { ...process.env, PLAYWRIGHT_JSON_OUTPUT_NAME: jsonFile };

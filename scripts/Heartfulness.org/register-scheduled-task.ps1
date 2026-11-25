@@ -5,7 +5,7 @@
 #   powershell -ExecutionPolicy Bypass -File scripts\Heartfulness.org\register-scheduled-task.ps1 -Remove
 #
 # Every day at -Time (default 10:00) it runs scripts/Heartfulness.org/scheduled-run.js --plan auto:
-#   in-en every day, plus in-hi in-mr in-tl jp sg uk on Mondays, then one status e-mail.
+#   in-en every day, plus in-hi in-mr in-tl jp sg uk lv si on Mondays, then one status e-mail.
 # The task runs as the current user while that user is signed in (no password is stored), wakes the PC from sleep,
 # and starts as soon as possible if the PC was off at the scheduled time. No administrator rights are needed.
 param(
