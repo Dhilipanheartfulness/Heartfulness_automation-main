@@ -29,7 +29,7 @@ async function wordFromLatestThought(page, dateRe) {
     const date = page.getByText(dateRe).first();
     const card = date.locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]');
     const text = (await card.innerText()).replace((await date.innerText()).trim(), ' ');
-    const words = text.split(/[\s\u00a0]+/).map((w) => w.replace(/[^\p{L}\p{M}]/gu, '')).filter((w) => w.length >= 4);
+    const words = text.split(/[^\p{L}\p{M}]+/u).filter((w) => w.length >= 4);
     expect(words.length, 'the newest thought should contain words to search for').toBeGreaterThan(0);
     return words.sort((a, b) => b.length - a.length)[0];
 }

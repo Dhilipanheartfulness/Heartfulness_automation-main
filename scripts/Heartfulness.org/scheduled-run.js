@@ -4,11 +4,11 @@
  * Registered by scripts/Heartfulness.org/register-scheduled-task.ps1 to run every day at 10:00.
  *
  *   node scripts/Heartfulness.org/scheduled-run.js                 # --plan auto (default)
- *   node scripts/Heartfulness.org/scheduled-run.js --plan weekly   # in-hi in-mr in-tl jp sg uk lv si ru ro
+ *   node scripts/Heartfulness.org/scheduled-run.js --plan weekly   # in-hi in-mr in-tl jp sg uk lv si ru ro no-en
  *   node scripts/Heartfulness.org/scheduled-run.js --plan uk,sg    # any list of locales
  *   node scripts/Heartfulness.org/scheduled-run.js --plan uk --no-mail
  *
- * Plans: auto = in-en every day + the weekly locales (in-hi in-mr in-tl jp sg uk lv si ru ro) on Mondays | daily = in-en | weekly | everything | a,b,c
+ * Plans: auto = in-en every day + the weekly locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en) on Mondays | daily = in-en | weekly | everything | a,b,c
  *
  * For each locale (one after another): Playwright suites -> Excel sheets -> summary.
  * Then ONE status e-mail (scripts/Heartfulness.org/send_mail.py) with the scenario sheets attached.
@@ -16,6 +16,8 @@
  * .env keys used: GMAIL_USER, GMAIL_APP_PASSWORD (sender), MAIL_TO (comma-separated; default GMAIL_USER),
  *                 HFN_EMAIL, HFN_PASSWORD (in-en sign-in suite), HFN_WORKERS (browser workers, default 4).
  * Log of every run: logs/scheduled/<date>_<time>.log  (the last 60 logs are kept)
+ * Allure report per locale: allure-reports/latest-<locale>  (open: allure open allure-reports/latest-in-hi)
+ *                           allure-reports/report-<date_time>_<locale>  (kept for every run)
  */
 const fs = require('fs');
 const path = require('path');
@@ -26,7 +28,7 @@ process.chdir(ROOT);
 require('dotenv').config({ path: path.join(ROOT, '.env') });
 
 const DAILY = ['in-en'];
-const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro'];
+const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en'];
 const MAX_WORKERS = {}; // per-locale cap, e.g. { uk: 2 } if a locale runs out of memory (uk passed at 4 on 23-Nov-2026)
 
 const args = process.argv.slice(2);
@@ -92,7 +94,10 @@ for (const loc of list) {
     const w = Math.min(workers, MAX_WORKERS[loc] || workers);
     log(`===== ${loc} (${w} workers) =====`);
     // the suites re-run a failing scenario once themselves (flow.js); --retries=1 only re-runs a part whose worker crashed
-    run(`npx playwright test tests/Heartfulness.org/${loc} --project=chromium --workers=${w} --retries=1 --reporter=line,json`, { PLAYWRIGHT_JSON_OUTPUT_NAME: results });
+    // --reporter replaces the config's reporters, so Allure + the summary reporter are named here too: every locale gets
+    // its own Allure report (allure-reports/report-<date_time>_<locale> and allure-reports/latest-<locale>)
+    run(`npx playwright test tests/Heartfulness.org/${loc} --project=chromium --workers=${w} --retries=1 --reporter=line,json,allure-playwright,./reporters/hfn-summary-reporter.js`,
+        { PLAYWRIGHT_JSON_OUTPUT_NAME: results, HFN_ALLURE_NAME: loc });
     run(`npm run report:hfn-${loc}`, {}, 30);
     if (loc === 'in-en') run('python scripts/Heartfulness.org/build_hfn_issue_log.py', {}, 30);
     run(`node scripts/Heartfulness.org/ci-summary.js locale ${loc} ${results} "${SUMMARY_DIR}"`, {}, 5);

@@ -9,6 +9,8 @@
  *       allure-report/                       the latest execution (with the trend of the previous runs)
  *    Open with:  allure open allure-report        (or allure open allure-reports/report-<date_time>)
  *    Set HFN_ALLURE=0 to skip the Allure step.
+ *    HFN_ALLURE_NAME=<locale> (set by scripts/Heartfulness.org/scheduled-run.js): report-<date_time>_<locale> and
+ *    allure-reports/latest-<locale>/ (that locale's latest report, with its own trend).
  *
  * Scenario results come from the 'scenario' annotations written by tests/Heartfulness.org/_shared/flow.js.
  */
@@ -145,11 +147,16 @@ class HfnSummaryReporter {
         // ---- Allure report for this execution ----
         if (process.env.HFN_ALLURE === '0' || !fs.existsSync(RESULTS) || !fs.readdirSync(RESULTS).length) return;
         try {
-            // trend: carry the history of the previous report into this one
-            const hist = path.join(LATEST, 'history');
+            // HFN_ALLURE_NAME (set by scheduled-run.js per locale, e.g. "in-hi"): the report is named after the locale and
+            // keeps that locale's own trend in allure-reports/latest-<locale> (open: allure open allure-reports/latest-in-hi)
+            const label = (process.env.HFN_ALLURE_NAME || '').replace(/[^\w-]/g, '');
+            const latestOfLabel = label && path.join(ARCHIVE, `latest-${label}`);
+            // trend: carry the history of the previous report (of the same locale) into this one
+            const hist = path.join(latestOfLabel || LATEST, 'history');
             if (fs.existsSync(hist)) fs.cpSync(hist, path.join(RESULTS, 'history'), { recursive: true });
-            const name = `report-${stamp()}`;
-            fs.writeFileSync(path.join(RESULTS, 'executor.json'), JSON.stringify({ name: 'Playwright', type: 'playwright', buildName: `HFN run ${name.slice(7)}`, reportName: `HFN ${name.slice(7)}` }));
+            const name = `report-${stamp()}${label ? '_' + label : ''}`;
+            const title = `${label ? label + ' ' : ''}${name.slice(7)}`;
+            fs.writeFileSync(path.join(RESULTS, 'executor.json'), JSON.stringify({ name: 'Playwright', type: 'playwright', buildName: `HFN run ${title}`, reportName: `HFN ${title}` }));
             const gen = spawnSync(`allure generate "${RESULTS}" --clean -o "${LATEST}"`, { shell: true, encoding: 'utf8' });
             if (gen.status !== 0) {
                 console.log(`Allure report not generated (${(gen.stderr || gen.stdout || 'allure command not found').trim().split('\n')[0]}).`);
@@ -158,6 +165,11 @@ class HfnSummaryReporter {
             }
             fs.mkdirSync(ARCHIVE, { recursive: true });
             fs.cpSync(LATEST, path.join(ARCHIVE, name), { recursive: true });
+            if (latestOfLabel) {
+                fs.rmSync(latestOfLabel, { recursive: true, force: true });
+                fs.cpSync(LATEST, latestOfLabel, { recursive: true });
+                console.log(`Allure report (latest ${label}):  ${latestOfLabel}`);
+            }
             console.log(`Allure report (this run):  ${path.join(ARCHIVE, name)}`);
             console.log(`Open it:  allure open "${LATEST}"`);
         } catch (e) {
