@@ -52,19 +52,19 @@ test.describe('Header navigation', () => {
         await expect(page).toHaveURL(HOME_RE);
     });
 
-    test('HFN-RU-HDR-003 | O Nas (About) menu lists Kdo Smo and Povežite Se Z Nami', async ({ page }) => {
+    test('HFN-RU-HDR-003 | О Нас (About) menu lists Кто Мы? and Свяжитесь С Нами', async ({ page }) => {
         await H.openHeaderMenu(page, L.about);
         await expect(H.visible(page.getByRole('link', { name: T.whoWeAre }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: T.connect }))).toBeVisible();
     });
 
-    test('HFN-RU-HDR-004 | About > Kdo Smo (Who We Are) opens About Heartfulness page', async ({ page }) => {
+    test('HFN-RU-HDR-004 | About > Кто Мы? (Who We Are) opens About Heartfulness page', async ({ page }) => {
         await H.openHeaderMenu(page, L.about);
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: T.whoWeAre })), /\/ru\/about-heartfulness\/?$/, { goBack: false });
         await expect(page.locator('main h1, main h2').filter({ visible: true }).first()).toBeVisible({ timeout: 30000 });
     });
 
-    test('HFN-RU-HDR-005 | About > Povežite Se Z Nami (Connect With Us) opens contact page', async ({ page }) => {
+    test('HFN-RU-HDR-005 | About > Свяжитесь С Нами (Connect With Us) opens contact page', async ({ page }) => {
         await H.openHeaderMenu(page, L.about);
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: T.connect })), /\/ru\/connect-with-us\/?$/, { goBack: false });
         await expect(page.locator('form input[name="first_name"]').first()).toBeVisible({ timeout: 30000 }); // the contact form
@@ -76,7 +76,7 @@ test.describe('Header navigation', () => {
         ['HFN-RU-HDR-010', T.initiatives, 'Heartfulness Initiatives', /\/ru\/heartfulness-initiatives\/?$/],
     ];
 
-    test('HFN-RU-HDR-006 | Razišči (Explore) menu lists all 4 options', async ({ page }) => {
+    test('HFN-RU-HDR-006 | Исследовать (Explore) menu lists all 4 options', async ({ page }) => {
         await H.openHeaderMenu(page, L.explore);
         for (const l of [T.practice, T.trainer, T.group, T.initiatives]) {
             await expect(H.visible(page.getByRole('link', { name: l }))).toBeVisible();
@@ -90,13 +90,13 @@ test.describe('Header navigation', () => {
         });
     }
 
-    test('HFN-RU-HDR-009 | Explore > Skupinske Aktivnosti (Group Sessions) opens the Heartspots (find a trainer) page', async ({ page }) => {
+    test('HFN-RU-HDR-009 | Explore > Групповые Занятия (Group Sessions) opens the Heartspots (find a trainer) page', async ({ page }) => {
         await H.openHeaderMenu(page, L.explore);
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: T.group })), /\/ru\/heartspots\/?$/, { goBack: false });
         await expect(page.locator('main h1, main h2').filter({ visible: true }).first()).toBeVisible({ timeout: 30000 });
     });
 
-    test('HFN-RU-HDR-014 | Dogodki (Events) link opens the Events page', async ({ page }) => {
+    test('HFN-RU-HDR-014 | События (Events) link opens the Events page', async ({ page }) => {
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: L.events, exact: true })), /\/ru\/events\/?$/, { goBack: false });
         await expect(page.getByRole('heading', { name: L.events, exact: true }).first()).toBeVisible({ timeout: 45000 });
     });

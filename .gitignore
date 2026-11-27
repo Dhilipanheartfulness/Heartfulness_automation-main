@@ -46,3 +46,7 @@ data/*
 # --- Local scheduled run (Windows Task Scheduler) ---
 logs/
 .hfn-scheduled.lock
+
+# old-project status runs (scripts/legacy): artifacts and raw logs stay local
+/test-results-legacy/
+data/legacy/*.log
