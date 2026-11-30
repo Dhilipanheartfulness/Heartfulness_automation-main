@@ -50,3 +50,6 @@ logs/
 # old-project status runs (scripts/legacy): artifacts and raw logs stay local
 /test-results-legacy/
 data/legacy/*.log
+
+# per-locale run logs written during suite builds
+data/Heartfulness.org/*/*.log
