@@ -362,7 +362,7 @@ function addMobileScenarios(test, H, C) {
     // ------------------------------------------------------------------ dropdowns / lists
     test.describe('Mobile - filters and lists', () => {
         // the FILTERS toggle (not the "Clear filters" button next to it)
-        const filtersToggle = (page) => page.locator('main button').filter({ hasText: C.events.filters }).filter({ hasNotText: /clear|साफ|క్లియర్|クリア/i }).filter({ visible: true }).first();
+        const filtersToggle = (page) => page.locator('main button').filter({ hasText: C.events.filters }).filter({ hasNotText: /clear|tøm|साफ|క్లియర్|クリア/i }).filter({ visible: true }).first();
 
         test(`${id('035')} | Events: "${C.events.filters}" opens the filters; language dropdown filters the list`, async ({ page }) => {
             await openMobile(page, 'events/');
