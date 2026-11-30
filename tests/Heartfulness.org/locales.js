@@ -1,4 +1,4 @@
-// Heartfulness.org language sites - the single list of all 16 locales offered by the site's language selector.
+// Heartfulness.org language sites - the single list of all 17 locales offered by the site's language selector.
 //
 //   status 'automated' = a full regression suite exists in tests/Heartfulness.org/<folder>/
 //   status 'pending'   = not automated yet (create it with: npm run hfn:new-locale -- <code>)
@@ -22,6 +22,7 @@ const LOCALES = [
     { code: 'no-no', name: 'Norway (Norwegian)', label: 'NO-NO', url: 'https://heartfulness.org/no-no/', status: 'automated' },
     { code: 'ke', name: 'Kenya', label: 'KE', url: 'https://heartfulness.org/ke/', status: 'automated' },
     { code: 'us', name: 'United States', label: 'US', url: 'https://heartfulness.org/us/', status: 'pending' },
+    { code: 'global', name: 'Global', label: 'GLOBAL', url: 'https://heartfulness.org/global/', status: 'automated' },
 ];
 
 const byCode = (code) => LOCALES.find((l) => l.code === code);
