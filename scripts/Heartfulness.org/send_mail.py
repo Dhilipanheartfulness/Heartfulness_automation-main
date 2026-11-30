@@ -8,6 +8,7 @@ import os
 import smtplib
 import ssl
 import sys
+import time
 from email.message import EmailMessage
 
 user = os.environ.get("GMAIL_USER", "").strip()
@@ -30,10 +31,42 @@ for path in filter(None, os.environ.get("MAIL_ATTACH", "").split("|")):
                            subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                            filename=os.path.basename(path))
 
-with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=120) as s:
-    # AUTH LOGIN (two steps): Gmail drops the connection on the one-line AUTH PLAIN smtplib.login() picks first
-    s.ehlo()
-    s.user, s.password = user, password
-    s.auth("LOGIN", s.auth_login, initial_response_ok=False)
-    s.send_message(msg)
-print(f"send_mail: sent to {len(to)} recipient(s), {sum(1 for _ in msg.iter_attachments())} attachment(s)")
+def send(m):
+    # long timeout: ~18 MB of attachments on a slow upload can take several minutes
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=600) as s:
+        # AUTH LOGIN (two steps): Gmail drops the connection on the one-line AUTH PLAIN smtplib.login() picks first
+        s.ehlo()
+        s.user, s.password = user, password
+        s.auth("LOGIN", s.auth_login, initial_response_ok=False)
+        s.send_message(m)
+
+
+def without_issue_logs(m):
+    # fallback: keep the body and the small scenario sheets, drop the large issue logs (they stay on disk under docs/)
+    lite = EmailMessage()
+    for h in ("Subject", "From", "To"):
+        lite[h] = m[h]
+    lite.set_content("This e-mail is HTML - open it in a mail client that shows HTML.")
+    with open(os.environ["MAIL_HTML"], encoding="utf-8") as f:
+        lite.add_alternative(f.read() + "<p><i>Issue-log Excel files were too large to send this time - "
+                             "open them from docs\\Heartfulness.org\\&lt;locale&gt;\\ on the test PC.</i></p>", subtype="html")
+    for part in m.iter_attachments():
+        if "Issue_Log" not in (part.get_filename() or ""):
+            lite.add_attachment(part.get_content(), maintype="application",
+                                subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                                filename=part.get_filename())
+    return lite
+
+
+attempts = [msg, msg, without_issue_logs(msg)]
+for i, m in enumerate(attempts, 1):
+    try:
+        send(m)
+        print(f"send_mail: sent to {len(to)} recipient(s), {sum(1 for _ in m.iter_attachments())} attachment(s)"
+              + (" (issue logs left out - too large/slow)" if i == len(attempts) else ""))
+        break
+    except (smtplib.SMTPException, OSError) as e:
+        print(f"send_mail: attempt {i} failed ({type(e).__name__}: {e})" + (" - retrying" if i < len(attempts) else ""))
+        if i == len(attempts):
+            sys.exit(1)
+        time.sleep(30)

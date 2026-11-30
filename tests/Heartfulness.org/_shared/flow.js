@@ -106,6 +106,7 @@ function createFlow(suiteName) {
                 let error = '';
                 let timedOut = false;
                 let rerunError = ''; // error of the first attempt when the scenario was re-run once
+                let actual = ''; // the real assertion message behind a known defect (to re-verify inherited defects)
 
                 await base.test.step(sc.title, async () => {
                     const chain = [];
@@ -136,6 +137,7 @@ function createFlow(suiteName) {
                         } else if (state.knownDefect) {
                             status = 'known-defect';
                             error = state.knownDefect;
+                            actual = clean(e.message);
                             testInfo.errors.splice(errorsBefore); // a known defect is not a suite failure
                             await saveDefectEvidence(current, testInfo, state.knownDefect);
                         } else { status = 'fail'; error = clean(e.message); }
@@ -185,6 +187,7 @@ function createFlow(suiteName) {
                 }
                 const rec = { id, status, title: sc.title, error };
                 if (rerunError && status === 'pass') rec.passedOnRerun = rerunError; // flaky once, passed on the re-run
+                if (actual) rec.actual = actual.slice(0, 600);
                 results.push(rec);
                 testInfo.annotations.push({ type: 'scenario', description: JSON.stringify(rec) });
             }
