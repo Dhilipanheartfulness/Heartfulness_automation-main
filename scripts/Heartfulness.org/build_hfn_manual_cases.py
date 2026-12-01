@@ -1,0 +1,388 @@
+#!/usr/bin/env python
+"""
+Manual test cases for every Heartfulness locale, built from each locale's Test Scenario Catalogue.
+
+    python scripts/Heartfulness.org/build_hfn_manual_cases.py            # all locales
+    python scripts/Heartfulness.org/build_hfn_manual_cases.py ke global  # only these
+
+Reads   docs/Heartfulness.org/<locale>/HFN_<locale>_Test_Scenarios.xlsx  (sheet "Test Scenarios")
+Writes  docs/Heartfulness.org/<locale>/HFN_<locale>_Manual_Test_Cases.xlsx
+        docs/Heartfulness.org/HFN_Manual_Test_Cases_All_Locales.xlsx      (Summary + one sheet per locale)
+
+Each case gets execution columns (Actual Result, Status drop-down, Tested By, Test Date, Remarks).
+Rows whose catalogue steps / expected result only repeat the scenario title get explicit steps and an
+expected result from rules per scenario type (new-tab links, mandatory fields, invalid input, language
+switch, videos, pop-ups, ...). Re-run after `npm run report:hfn-<locale>` to pick up new scenarios.
+"""
+import datetime
+import glob
+import os
+import re
+import sys
+
+from openpyxl import Workbook, load_workbook
+from openpyxl.formatting.rule import CellIsRule
+from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+DOCS = os.path.join(ROOT, 'docs', 'Heartfulness.org')
+LOCALES_JS = os.path.join(ROOT, 'tests', 'Heartfulness.org', 'locales.js')
+
+STATUSES = ['Not Run', 'Pass', 'Fail', 'Blocked', 'N/A']
+COLUMNS = [  # (header, width)
+    ('S.No', 6), ('TC ID', 20), ('Module', 15), ('Page URL', 34), ('Feature / Element', 24), ('Scenario', 44),
+    ('Pre-conditions', 28), ('Test Steps', 52), ('Test Data', 22), ('Expected Result', 48), ('Test Type', 12),
+    ('Priority', 8), ('Known Defect', 26), ('Actual Result', 34), ('Status', 11), ('Tested By', 14),
+    ('Test Date', 12), ('Remarks', 30),
+]
+HEAD_FILL = PatternFill('solid', fgColor='1F4E78')
+HEAD_FONT = Font(bold=True, color='FFFFFF')
+THIN = Side(style='thin', color='BFBFBF')
+BORDER = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
+WRAP = Alignment(wrap_text=True, vertical='top')
+STATUS_FILLS = {'Pass': 'C6EFCE', 'Fail': 'FFC7CE', 'Blocked': 'FFEB9C', 'N/A': 'D9D9D9'}
+
+
+def locale_list():
+    """[(code, name, url)] in the order of tests/Heartfulness.org/locales.js."""
+    out = []
+    with open(LOCALES_JS, encoding='utf-8') as f:
+        for m in re.finditer(r"code: '([^']+)', name: '([^']+)'.*?url: '([^']+)'", f.read()):
+            out.append(m.groups())
+    return out
+
+
+# ---------------------------------------------------------------------------------------------------
+# Steps / expected result for rows whose catalogue text only repeats the scenario title
+# ---------------------------------------------------------------------------------------------------
+NOISE = re.compile(r'\s*\((?:[^()]*\b(?:verified|closed|page loads?|URL \+|tab closed)\b[^()]*)\)\s*', re.I)
+
+
+DEF_TAG = re.compile(r'\s*\[DEF-[^\]]*\]')
+NO_NAV = {'Home', 'Header', 'Footer', 'Language', 'Responsive', 'Page health', 'Mobile', 'Site health'}
+
+
+def clean(s):
+    return DEF_TAG.sub('', NOISE.sub(' ', s)).strip().rstrip('.')
+
+
+def is_generic(steps, expected, scen):
+    s, e, t = str(steps or '').strip(), str(expected or '').strip(), str(scen or '').strip()
+    return not s or s == '-' or s == '1. ' + t or not e or e == t
+
+
+def numbered(steps):
+    return '\n'.join(f'{i}. {s}' for i, s in enumerate(steps, 1))
+
+
+def form_name(prefix, module):
+    p = (prefix or '').strip()
+    if module == 'Masterclass':
+        return f'Masterclass {p} form' if p else 'Masterclass form'
+    if module == 'Connect With Us':
+        return f'Connect With Us > {p} form' if p else 'Connect With Us form'
+    if module == 'Heartspots':
+        return 'trainer / centre contact pop-up form'
+    if module == 'Volunteer':
+        return 'Volunteer form'
+    return f'{p} form' if p else f'{module} form'
+
+
+def open_form_step(module, prefix):
+    if module == 'Connect With Us' and prefix:
+        return f'Select the "{prefix}" tab'
+    if module == 'Masterclass' and prefix:
+        return f'Scroll to the {prefix} form'
+    if module == 'Heartspots':
+        return 'Search a location and click a trainer / centre "Contact" button to open the pop-up form'
+    return f'Scroll to the {form_name(prefix, module)}'
+
+
+def derive(module, url, feature, scen):
+    """-> (steps list, test data, expected) for one scenario title."""
+    s = DEF_TAG.sub('', scen).strip()
+    head, sep, rest = s.partition(': ')
+    prefix = head if sep and len(head) <= 40 and '"' not in head else ''
+    body = rest if prefix else s
+    first = [f'Open {url}']
+    if re.fullmatch(r'https?://[^/]+/(?:[a-z]{2,6}(?:-[a-z]{2})?/)?', str(url)) and module not in NO_NAV:
+        first.append(f'Go to the {module} page (header menu)')
+
+    # language / region switch
+    m = re.match(r'Selecting "(.+?)" loads the matching site', s)
+    if m:
+        x = m.group(1)
+        return first + ['Click the language / region button in the header', f'Select "{x}"'], x, \
+            f'The "{x}" site opens (its own home page and language); no error page'
+
+    # mandatory field
+    m = re.match(r'"(.+?)" is mandatory and its error clears once filled', body)
+    if m:
+        f = m.group(1)
+        return first + [open_form_step(module, prefix), f'Leave "{f}" empty and click SUBMIT', f'Enter a valid value in "{f}"'], '-', \
+            f'A "required" error appears for "{f}" after SUBMIT and disappears as soon as the field is filled'
+
+    # invalid input with a message / rejected
+    m = re.match(r'[Ii]nvalid (.+?) "(.*?)" (?:shows "(.+?)"|is rejected)(.*)', body)
+    if m:
+        field, value, msg = m.group(1), m.group(2), m.group(3)
+        exp = f'Error "{msg}" is shown for {field}' if msg else f'{field} shows a validation error'
+        return first + [open_form_step(module, prefix), f'Enter "{value}" in {field}', 'Click SUBMIT (or move to the next field)'], value, \
+            exp + '; the form is not submitted'
+    m = re.match(r'invalid (.+?) \((.+?)\) is rejected', body)
+    if m:
+        return first + [open_form_step(module, prefix), f'Enter {m.group(2)} in {m.group(1)}', 'Click SUBMIT'], m.group(2), \
+            f'{m.group(1)} shows a validation error; the form is not submitted'
+
+    # only spaces
+    m = re.match(r'(?:"(.+?)"|(.+?)) (?:of|containing) only spaces is treated as empty', body)
+    if m:
+        f = m.group(1) or m.group(2)
+        return first + [open_form_step(module, prefix), f'Enter only spaces in "{f}"', 'Click SUBMIT'], '(spaces)', \
+            f'"{f}" shows the "required" error (spaces count as empty); the form is not submitted'
+
+    # reCAPTCHA / valid-form checks (never submit real data)
+    if re.search(r'all fields filled except reCAPTCHA', body, re.I):
+        return first + [open_form_step(module, prefix), 'Fill every field with valid test data and tick consent', 'Do NOT tick reCAPTCHA; click SUBMIT'], \
+            'Valid test data', 'Only the reCAPTCHA error remains; no other field errors; the form is not submitted'
+    if re.search(r'(fully )?valid form.*(without reCAPTCHA).*not submitted', body, re.I):
+        return first + [open_form_step(module, prefix), 'Fill every field with valid test data (tick consent if present)', 'Do NOT tick reCAPTCHA; click SUBMIT'], \
+            'Valid test data', 'The form is NOT submitted (no success message) - reCAPTCHA is required'
+    if re.search(r'empty submit|empty SUBMIT', body, re.I):
+        return first + [open_form_step(module, prefix), 'Click SUBMIT without filling anything'], '-', clean(body)
+    m = re.search(r'consent (?:checkbox )?(?:can be checked and unchecked|toggles)', body, re.I)
+    if m:
+        steps = first + [open_form_step(module, prefix), 'Tick the consent checkbox', 'Untick it again']
+        q = re.findall(r'"(.+?)"', body)
+        if q:
+            steps.append(f'Click the "{q[0]}" link in the consent text')
+            return steps, '-', f'Checkbox toggles on / off; "{q[0]}" opens in a new tab and loads'
+        return steps, '-', 'The checkbox toggles between ticked and unticked'
+    if re.search(r'phone.*(ignores|letters are ignored)', s, re.I):
+        return first + [open_form_step(module, prefix), 'Type letters (e.g. "abcd") in the phone field', 'Type an invalid short number and click SUBMIT'], 'abcd / 123', clean(body)
+    if re.search(r'country-code picker', body, re.I):
+        return first + [open_form_step(module, prefix), 'Click the country flag / code in the phone field', 'Choose another country'], '-', \
+            'The country list opens and the dial code changes to the chosen country'
+    if re.search(r'Country dropdown', body):
+        return first + [open_form_step(module, prefix), 'Open the Country drop-down', 'Select a country'], '-', 'Countries are listed and the selected one is shown'
+
+    # pop-up close
+    m = re.search(r'[Pp]op-up closes with (?:the )?(X button|Escape)', s)
+    if m:
+        how = 'Click the X (close) button' if m.group(1) == 'X button' else 'Press the Escape key'
+        return first + ['Open the pop-up (see feature)', how], '-', 'The pop-up closes and the page underneath is usable'
+
+    # video
+    if re.search(r'video', s, re.I) and re.search(r'PLAYS|plays|right video', s):
+        q = re.findall(r'"(.+?)"', s)
+        target = f'"{q[0]}"' if q else (feature or 'the video')
+        steps = first + [f'Scroll to {target}', 'Click it / its play button']
+        exp = 'The video opens and PLAYS (time advances); it is the video that belongs to this card / day / language, not "Video unavailable"'
+        if re.search(r'PAUSES', s):
+            steps.append('Click pause')
+            exp += '; it pauses when paused'
+        if re.search(r'pop-up closes', s):
+            steps.append('Close the pop-up')
+            exp += '; the pop-up closes'
+        if re.search(r'new tab', s):
+            exp = 'A new tab opens with the right video and it is available; close the tab'
+        return steps, '-', exp
+
+    # mail / tel links
+    if re.search(r'mailto:|tel:', s):
+        return first + [f'Locate {feature or "the contact details"}', 'Hover / inspect each phone number and e-mail address', 'Click one e-mail and one phone link'], '-', \
+            'Phone numbers are tel: links and e-mails are mailto: links (mail / dialler app opens with the shown value)'
+
+    # card title / image links that must match the card button
+    m = re.match(r"(?:(.+?): )?[Ee]very card (title|image) link opens in the same tab and goes where (?:its|the card's)(?: (.+?))? button goes", s)
+    if m:
+        sec = f' in "{m.group(1)}"' if m.group(1) else ''
+        btn = f'{m.group(3)} button' if m.group(3) else 'button'
+        return first + [f'For each card{sec}: note where its {btn} goes', f'Click the card {m.group(2)} link',
+                        'Use Back and repeat for the next card'], '-', \
+            f"Each card {m.group(2)} link opens in the SAME tab and goes to the same page as the card's {btn}"
+
+    # new tab / same tab links
+    newtab = re.search(r'new tab', s, re.I)
+    sametab = re.search(r'same tab', s, re.I)
+    m = re.match(r'(.+?)\s+(?:opens\b|open\b|->|links to\b|goes to\b)\s*(.*)', clean(s))
+    if newtab or sametab or m:
+        subj = (m.group(1) if m else clean(s)).strip()
+        dest = (m.group(2) if m else '').strip()
+        dest = re.sub(r'\b(?:in )?(?:a |the )?(?:new|same) tab\b', '', dest, flags=re.I).strip(' ,-()')
+        path = [p.strip() for p in subj.split(' > ')]
+        steps = list(first)
+        if len(path) > 1:
+            steps.append(f'Go to "{path[0]}"' if not path[0].startswith('"') else f'Go to {path[0]}')
+            for p in path[1:-1]:
+                steps.append(f'Open {p}')
+            steps.append(f'Click {path[-1]}')
+        else:
+            steps.append(f'Click {subj}')
+        where = f' ({dest})' if dest else ''
+        if newtab:
+            exp = f'A NEW tab opens the correct page{where} and it loads without errors; close the tab - the original page is still open'
+        elif sametab:
+            exp = f'The page{where} opens in the SAME tab and loads without errors'
+        else:
+            exp = f'{subj} opens {dest}'.strip() if dest else clean(s)
+        return steps, '-', exp
+
+    # fallback: the scenario sentence is the expected behaviour
+    steps = list(first)
+    form_prefix = prefix and module in ('Connect With Us', 'Masterclass', 'Volunteer')
+    if form_prefix:
+        steps.append(open_form_step(module, re.sub(r'\s+form$', '', prefix)))
+    elif feature and feature not in ('-', module):
+        steps.append(f'Go to the "{feature}" section')
+    what = clean(body if form_prefix else s)
+    steps.append(f'Check that: {what}')
+    return steps, '-', what
+
+
+# ---------------------------------------------------------------------------------------------------
+def read_catalogue(path):
+    ws = load_workbook(path, read_only=True)['Test Scenarios']
+    rows = list(ws.iter_rows(values_only=True))
+    hi = next(i for i, r in enumerate(rows) if r and r[0] == 'TC ID')
+    h = [str(c) if c is not None else '' for c in rows[hi]]
+    col = lambda r, name: r[h.index(name)] if name in h and h.index(name) < len(r) else None
+    out = []
+    for r in rows[hi + 1:]:
+        if not r or not r[0]:
+            continue
+        scen = str(col(r, 'Scenario') or '')
+        module, url, feature = col(r, 'Module') or '', col(r, 'Page URL') or '', col(r, 'Feature / Element') or ''
+        steps, data, exp = col(r, 'Test Steps'), col(r, 'Test Data'), col(r, 'Expected Result')
+        derived = is_generic(steps, exp, scen)
+        if derived:
+            st, d, e = derive(module, url, feature, scen)
+            steps, exp = numbered(st), (e[:1].upper() + e[1:]) if e else e
+            data = data if data not in (None, '', '-') else d
+        auto = str(col(r, 'Automation Status') or '')
+        remark = str(col(r, 'Defect / Remarks') or '')
+        known = ''
+        if 'Known defect' in auto:
+            ids = re.findall(r'DEF-[A-Z0-9-]+\d', remark)
+            known = (', '.join(dict.fromkeys(ids)) or 'Known defect') + (' - ' + remark[:160] if remark and not ids else '')
+        out.append({
+            'TC ID': r[0], 'Module': module, 'Page URL': url, 'Feature / Element': feature, 'Scenario': scen,
+            'Pre-conditions': col(r, 'Pre-conditions') or '', 'Test Steps': steps or '', 'Test Data': data or '-',
+            'Expected Result': exp or '', 'Test Type': col(r, 'Test Type') or '', 'Priority': col(r, 'Priority') or '',
+            'Known Defect': known, '_derived': derived,
+        })
+    return out
+
+
+def write_sheet(ws, title, cases):
+    ws.append([title])
+    ws['A1'].font = Font(bold=True, size=13)
+    ws.append(['Status values: Not Run / Pass / Fail / Blocked / N/A.  "Known Defect" = logged site bug - '
+               'expect the case to fail until it is fixed.  Use test data only; never complete reCAPTCHA or submit real forms.'])
+    ws['A2'].font = Font(italic=True, color='595959')
+    ws.append([c for c, _ in COLUMNS])
+    for i, (_, w) in enumerate(COLUMNS, 1):
+        cell = ws.cell(row=3, column=i)
+        cell.fill, cell.font, cell.border = HEAD_FILL, HEAD_FONT, BORDER
+        cell.alignment = Alignment(wrap_text=True, vertical='center')
+        ws.column_dimensions[get_column_letter(i)].width = w
+    for n, c in enumerate(cases, 1):
+        ws.append([n] + [c.get(h, '') for h, _ in COLUMNS[1:13]] + ['', 'Not Run', '', '', ''])
+    last = ws.max_row
+    for row in ws.iter_rows(min_row=4, max_row=last, max_col=len(COLUMNS)):
+        for cell in row:
+            cell.alignment, cell.border = WRAP, BORDER
+    status_col = get_column_letter(COLUMNS.index(('Status', 11)) + 1)
+    dv = DataValidation(type='list', formula1='"' + ','.join(STATUSES) + '"', allow_blank=True)
+    ws.add_data_validation(dv)
+    dv.add(f'{status_col}4:{status_col}{max(last, 4)}')
+    for st, color in STATUS_FILLS.items():
+        ws.conditional_formatting.add(f'{status_col}4:{status_col}{max(last, 4)}',
+                                      CellIsRule(operator='equal', formula=[f'"{st}"'], fill=PatternFill('solid', fgColor=color)))
+    kd_col = get_column_letter([h for h, _ in COLUMNS].index('Known Defect') + 1)
+    for r in range(4, last + 1):
+        if ws[f'{kd_col}{r}'].value:
+            ws[f'{kd_col}{r}'].fill = PatternFill('solid', fgColor='FCE4D6')
+    ws.freeze_panes = 'C4'
+    ws.auto_filter.ref = f'A3:{get_column_letter(len(COLUMNS))}{last}'
+    return status_col
+
+
+def summary_rows(ws, sheet, cases, status_col):
+    """Module rows with live COUNTIF progress formulas pointing at the case sheet."""
+    ref = f"'{sheet}'!"
+    mods = list(dict.fromkeys(c['Module'] for c in cases))
+    mod_col = 'C'
+    rng = lambda col: f'{ref}${col}$4:${col}$100000'
+    first = ws.max_row + 1
+    for m in mods:
+        r = ws.max_row + 1
+        ws.append([sheet, m, f'=COUNTIF({rng(mod_col)},"{m}")'] +
+                  [f'=COUNTIFS({rng(mod_col)},"{m}",{rng(status_col)},"{st}")' for st in STATUSES] +
+                  [f'=IFERROR((E{r}+F{r}+G{r}+H{r})/C{r},0)'])  # executed = Pass + Fail + Blocked + N/A
+        ws[f'I{r}'].number_format = '0%'
+    last = ws.max_row
+    r = last + 1
+    ws.append([sheet, 'TOTAL'] + [f'=SUM({c}{first}:{c}{last})' for c in 'CDEFGH'] + [f'=IFERROR((E{r}+F{r}+G{r}+H{r})/C{r},0)'])
+    ws[f'I{r}'].number_format = '0%'
+    for c in range(1, 10):
+        ws.cell(row=r, column=c).font = Font(bold=True)
+        ws.cell(row=r, column=c).fill = PatternFill('solid', fgColor='DDEBF7')
+
+
+def summary_header(ws, title, subtitle):
+    ws.append([title]); ws['A1'].font = Font(bold=True, size=14)
+    ws.append([subtitle]); ws['A2'].font = Font(italic=True, color='595959')
+    ws.append([])
+    ws.append(['Sheet / Locale', 'Module', 'Total cases'] + STATUSES + ['Executed %'])
+    for i in range(1, 10):
+        c = ws.cell(row=4, column=i)
+        c.fill, c.font, c.border = HEAD_FILL, HEAD_FONT, BORDER
+    for col, w in zip('ABCDEFGHI', [16, 22, 12, 10, 8, 8, 10, 8, 12]):
+        ws.column_dimensions[col].width = w
+    ws.freeze_panes = 'A5'
+
+
+def main(codes):
+    today = datetime.date.today().isoformat()
+    locales = [l for l in locale_list() if not codes or l[0] in codes]
+    combined = Workbook()
+    summ = combined.active
+    summ.title = 'Summary'
+    summary_header(summ, 'Heartfulness - Manual Test Cases (all locales)',
+                   f'Generated {today} from each locale\'s Test Scenario Catalogue. Status counts update as testers fill the locale sheets.')
+    totals = []
+    for code, name, url in locales:
+        src = os.path.join(DOCS, code, f'HFN_{code}_Test_Scenarios.xlsx')
+        if not os.path.exists(src):
+            print(f'{code}: no catalogue ({src}) - skipped')
+            continue
+        cases = read_catalogue(src)
+        title = f'Heartfulness {name} ({code}) - Manual Test Cases - {url} - generated {today}'
+        # per-locale workbook
+        wb = Workbook()
+        ls = wb.active
+        ls.title = 'Summary'
+        summary_header(ls, f'Heartfulness {name} ({code}) - Manual Test Cases', f'{url} - generated {today} - {len(cases)} cases')
+        ws = wb.create_sheet('Manual Test Cases')
+        st_col = write_sheet(ws, title, cases)
+        summary_rows(ls, 'Manual Test Cases', cases, st_col)
+        out = os.path.join(DOCS, code, f'HFN_{code}_Manual_Test_Cases.xlsx')
+        wb.save(out)
+        # combined workbook
+        cws = combined.create_sheet(code[:31])
+        write_sheet(cws, title, cases)
+        summary_rows(summ, code[:31], cases, st_col)
+        derived = sum(c['_derived'] for c in cases)
+        known = sum(bool(c['Known Defect']) for c in cases)
+        totals.append(len(cases))
+        print(f'{code:7} {len(cases):4} cases ({derived} steps written from rules, {known} known-defect) -> {os.path.relpath(out, ROOT)}')
+    out = os.path.join(DOCS, 'HFN_Manual_Test_Cases_All_Locales.xlsx')
+    combined.save(out)
+    print(f'ALL     {sum(totals):4} cases in {len(totals)} locale sheets -> {os.path.relpath(out, ROOT)}')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
