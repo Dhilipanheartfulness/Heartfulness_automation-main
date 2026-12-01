@@ -182,7 +182,7 @@ const KNOWN_BROKEN = {
 };
 
 /** Hosts that block automated requests (return 400/403/999) - not treated as broken. */
-const BOT_PROTECTED = /(facebook|linkedin|instagram|twitter|x)\.com|sciencedirect\.com|huffpost\.com|heartfulnessinstitute\.org/i;
+const BOT_PROTECTED = /(facebook|linkedin|instagram|twitter|x)\.com|sciencedirect\.com|huffpost\.com|heartfulnessinstitute\.org|udemy\.com/i;
 
 /** HTTP status of a URL (one retry on network error). Returns 0 when unreachable. */
 async function linkStatus(request, url) {

@@ -1,0 +1,15 @@
+{
+  "locale": "ua",
+  "total": 388,
+  "pass": 359,
+  "knownDefect": 29,
+  "skipped": 0,
+  "fail": 0,
+  "defectFixed": 0,
+  "unexpected": 0,
+  "crashed": 0,
+  "failures": [],
+  "fixed": [],
+  "noReport": false,
+  "status": "PASSED"
+}

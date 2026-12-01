@@ -14,7 +14,7 @@ const LOCALES = [
     { code: 'sg', name: 'Singapore', label: 'SG', url: 'https://heartfulness.org/sg/', status: 'automated' },
     { code: 'uk', name: 'United Kingdom', label: 'UK', url: 'https://www.heartfulness.uk/', status: 'automated' }, // separate Wix site - own uk-specific suite (not the shared heartfulness.org layout)
     { code: 'lv', name: 'Latvia', label: 'LV', url: 'https://heartfulness.org/lv/', status: 'automated' },
-    { code: 'ua', name: 'Ukraine', label: 'UA', url: 'https://heartfulness.org/ua/', status: 'pending' },
+    { code: 'ua', name: 'Ukraine', label: 'UA', url: 'https://heartfulness.org/ua/', status: 'automated' },
     { code: 'si', name: 'Slovenia', label: 'SI', url: 'https://heartfulness.org/si/', status: 'automated' },
     { code: 'ru', name: 'Russia', label: 'RU', url: 'https://heartfulness.org/ru/', status: 'automated' },
     { code: 'ro', name: 'Romania', label: 'RO', url: 'https://heartfulness.org/ro/', status: 'automated' },

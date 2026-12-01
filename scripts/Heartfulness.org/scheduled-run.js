@@ -4,11 +4,11 @@
  * Registered by scripts/Heartfulness.org/register-scheduled-task.ps1 to run every day at 10:00.
  *
  *   node scripts/Heartfulness.org/scheduled-run.js                 # --plan auto (default)
- *   node scripts/Heartfulness.org/scheduled-run.js --plan weekly   # in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us
+ *   node scripts/Heartfulness.org/scheduled-run.js --plan weekly   # in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us ua
  *   node scripts/Heartfulness.org/scheduled-run.js --plan uk,sg    # any list of locales
  *   node scripts/Heartfulness.org/scheduled-run.js --plan uk --no-mail
  *
- * Plans: auto = in-en every day + the weekly locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us) on Mondays | daily = in-en | weekly | everything | a,b,c
+ * Plans: auto = in-en every day + the weekly locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us ua) on Mondays | daily = in-en | weekly | everything | a,b,c
  *
  * For each locale (one after another): Playwright suites -> Excel sheets -> summary.
  * Then ONE status e-mail (scripts/Heartfulness.org/send_mail.py) with the scenario sheets attached.
@@ -28,7 +28,7 @@ process.chdir(ROOT);
 require('dotenv').config({ path: path.join(ROOT, '.env') });
 
 const DAILY = ['in-en'];
-const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en', 'ke', 'no-no', 'global', 'us'];
+const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en', 'ke', 'no-no', 'global', 'us', 'ua'];
 const MAX_WORKERS = {}; // per-locale cap, e.g. { uk: 2 } if a locale runs out of memory (uk passed at 4 on 23-Nov-2026)
 
 const args = process.argv.slice(2);
