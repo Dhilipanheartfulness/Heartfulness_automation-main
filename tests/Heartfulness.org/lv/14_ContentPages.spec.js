@@ -6,6 +6,7 @@
 //npx playwright test tests/Heartfulness.org/lv/14_ContentPages.spec.js --project=chromium --headed
 const { expect } = require('@playwright/test');
 const H = require('./helpers/hfn');
+const { showThoughts } = require('../_shared/obt');
 const test = require('./helpers/flow').createFlow('HFN lv | 14 Content pages - OBT, Ziedojumi, Centri, Joga, Legal');
 
 // Latvian thought dates, e.g. "Otr, novembris 24, 2026" / "Pkt., novembris 20, 2026"
@@ -28,7 +29,7 @@ async function wordFromLatestThought(page) {
 }
 
 test.describe('One Beautiful Thought archive', () => {
-    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); });
+    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); await showThoughts(page, OBT_DATE); });
 
     test('HFN-LV-OBT-001 | Archive shows "Viena skaista doma", month/year/language filters, search and daily thoughts', async ({ page }) => {
         await expect(page.getByRole('heading', { name: 'Viena skaista doma' })).toBeVisible();

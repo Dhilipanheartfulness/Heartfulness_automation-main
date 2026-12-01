@@ -6,6 +6,7 @@
 //npx playwright test tests/Heartfulness.org/sg/14_ContentPages.spec.js --project=chromium --headed
 const { expect } = require('@playwright/test');
 const H = require('./helpers/hfn');
+const { showThoughts } = require('../_shared/obt');
 const test = require('./helpers/flow').createFlow('HFN sg | 14 Content pages - OBT, Donate, Kaushalam, Legal');
 
 /**
@@ -24,7 +25,7 @@ async function wordFromLatestThought(page, dateRe) {
 const OBT_DATE = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), [A-Z][a-z]+ \d{1,2}, \d{4}$/;
 
 test.describe('One Beautiful Thought archive', () => {
-    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); });
+    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); await showThoughts(page, OBT_DATE); });
 
     test('HFN-SG-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts', async ({ page }) => {
         await expect(page.getByRole('heading', { name: 'One Beautiful Thought' })).toBeVisible();

@@ -4,6 +4,7 @@
 // ONE suite for this screen: every scenario below runs as a step of a single flow (helpers/flow.js).
 const { expect } = require('@playwright/test');
 const H = require('./helpers/hfn');
+const { showThoughts } = require('../_shared/obt');
 const test = require('./helpers/flow').createFlow('HFN no-no | 14 Content pages - OBT, Bhandara, Celebrations, Retreat, Kaushalam, Legal');
 
 /**
@@ -22,7 +23,7 @@ async function wordFromLatestThought(page, dateRe) {
 const OBT_DATE = /^(man|tir|ons|tor|fre|lør|søn), [A-Z][a-z]+ \d{1,2}, \d{4}$/; // e.g. "man, November 30, 2026"
 
 test.describe('One Beautiful Thought archive', () => {
-    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); });
+    test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); await showThoughts(page, OBT_DATE); });
 
     test('HFN-NONO-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts', async ({ page }) => {
         await expect(page.getByRole('heading', { name: 'En vakker tanke' })).toBeVisible();

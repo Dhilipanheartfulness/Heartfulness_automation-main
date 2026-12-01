@@ -19,6 +19,17 @@ reports.forEach((r, i) => {
     for (const s of r.suites || []) byFile.set(s.file, { suite: s, from: inputs[i] });
 });
 base.suites = [...byFile.values()].map((x) => x.suite);
+// Recount the run totals from the merged tests (ci-summary reads stats.unexpected; the full run's
+// totals would still count the tests that the re-run fixed).
+if (base.stats) {
+    const count = { expected: 0, unexpected: 0, flaky: 0, skipped: 0 };
+    const walk = (s) => {
+        (s.suites || []).forEach(walk);
+        (s.specs || []).forEach((sp) => sp.tests.forEach((t) => { if (t.status in count) count[t.status]++; }));
+    };
+    base.suites.forEach(walk);
+    Object.assign(base.stats, count);
+}
 fs.writeFileSync(out, JSON.stringify(base, null, 1));
 for (const [file, { from }] of byFile) console.log(`${file.padEnd(48)} <- ${from}`);
 console.log(`merged ${byFile.size} spec files -> ${out}`);

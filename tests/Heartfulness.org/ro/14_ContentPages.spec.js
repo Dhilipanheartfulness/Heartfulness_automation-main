@@ -9,6 +9,7 @@
 // ONE suite for this screen: every scenario below runs as a step of a single flow (helpers/flow.js).
 const { expect } = require('@playwright/test');
 const H = require('./helpers/hfn');
+const { showThoughts } = require('../_shared/obt');
 const test = require('./helpers/flow').createFlow('HFN ro | 14 Content pages - OBT, Bhandara, Wellness Retreats, Kaushalam, Legal');
 
 // --- One Beautiful Thought: dates render as "Joi, noiembrie 26, 2026" (Romanian weekday abbreviation + month) ---------
@@ -37,7 +38,7 @@ async function wordFromLatestThought(page, dateRe) {
 test.describe('One Beautiful Thought archive', () => {
     test.beforeEach(async ({ page }) => {
         await H.openPage(page, 'one-beautiful-thought-archive/');
-        await expect(page.getByText(OBT_DATE).first()).toBeVisible({ timeout: 30000 }); // thoughts load client-side
+        await showThoughts(page, OBT_DATE); // thoughts load client-side (new month still empty -> previous month)
     });
 
     test('HFN-RO-OBT-001 | Archive shows heading, month/year/language filters, search and daily thoughts', async ({ page }) => {
