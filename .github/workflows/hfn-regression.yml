@@ -1,7 +1,7 @@
 # Heartfulness.org scheduled regression (Playwright) + Excel reports + status e-mail.
 #
 #   in-en ............................. every day     06:00 IST (00:30 UTC)
-#   in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global ... every Monday  06:05 IST (00:35 UTC)   (uk = www.heartfulness.uk, Wix site)
+#   in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global, us ... every Monday  06:05 IST (00:35 UTC)   (uk = www.heartfulness.uk, Wix site)
 #   any locale ........................ on demand: Actions tab > "HFN regression" > Run workflow
 #
 # The TESTS run on our own Windows machine (GitHub self-hosted runner: no monthly minute limit); only the tiny
@@ -21,14 +21,14 @@ name: HFN regression
 on:
   schedule:
     - cron: '30 0 * * *'   # daily  06:00 IST - in-en
-    - cron: '35 0 * * 1'   # Monday 06:05 IST - in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global
+    - cron: '35 0 * * 1'   # Monday 06:05 IST - in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global, us
   workflow_dispatch:
     inputs:
       locales:
         description: 'Which suites to run'
         type: choice
         default: in-en
-        options: [in-en, all-locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global), everything, in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global]
+        options: [in-en, all-locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us), everything, in-hi, in-mr, in-tl, jp, sg, uk, lv, si, ru, ro, no-en, ke, no-no, global, us]
 
 concurrency:
   group: hfn-regression-${{ github.event.schedule || inputs.locales }}
@@ -45,12 +45,12 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           CHOICE: ${{ inputs.locales }}
         run: |
-          LOCALES_ALL='["in-hi","in-mr","in-tl","jp","sg","uk","lv","si","ru","ro","no-en","ke","no-no","global"]'
+          LOCALES_ALL='["in-hi","in-mr","in-tl","jp","sg","uk","lv","si","ru","ro","no-en","ke","no-no","global","us"]'
           if [ "$SCHEDULE" = "30 0 * * *" ]; then L='["in-en"]'
           elif [ "$SCHEDULE" = "35 0 * * 1" ]; then L="$LOCALES_ALL"
           else case "$CHOICE" in
             all-locales*) L="$LOCALES_ALL" ;;
-            everything)   L='["in-en","in-hi","in-mr","in-tl","jp","sg","uk","lv","si","ru","ro","no-en","ke","no-no","global"]' ;;
+            everything)   L='["in-en","in-hi","in-mr","in-tl","jp","sg","uk","lv","si","ru","ro","no-en","ke","no-no","global","us"]' ;;
             *)            L="[\"$CHOICE\"]" ;;
           esac; fi
           echo "locales=$L" >> "$GITHUB_OUTPUT"
