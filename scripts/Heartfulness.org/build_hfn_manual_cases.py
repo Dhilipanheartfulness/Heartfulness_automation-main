@@ -2,14 +2,16 @@
 """
 Manual test cases for every Heartfulness locale, built from each locale's Test Scenario Catalogue.
 
-    python scripts/Heartfulness.org/build_hfn_manual_cases.py            # all locales
-    python scripts/Heartfulness.org/build_hfn_manual_cases.py ke global  # only these
+    python scripts/Heartfulness.org/build_hfn_manual_cases.py     (npm run report:hfn-manual; always all locales)
 
 Reads   docs/Heartfulness.org/<locale>/HFN_<locale>_Test_Scenarios.xlsx  (sheet "Test Scenarios")
 Writes  docs/Heartfulness.org/<locale>/HFN_<locale>_Manual_Test_Cases.xlsx
         docs/Heartfulness.org/HFN_Manual_Test_Cases_All_Locales.xlsx      (Summary + one sheet per locale)
 
 Each case gets execution columns (Actual Result, Status drop-down, Tested By, Test Date, Remarks).
+What testers entered there is KEPT on every regeneration (matched by TC ID + Scenario, from the locale file and
+its sheet in the all-locales file - the newer file wins); results of cases that left the catalogue move to a
+"Retired Cases" sheet. A workbook that is open in Excel is skipped (warning), never half-written.
 Rows whose catalogue steps / expected result only repeat the scenario title get explicit steps and an
 expected result from rules per scenario type (new-tab links, mandatory fields, invalid input, language
 switch, videos, pop-ups, ...). Re-run after `npm run report:hfn-<locale>` to pick up new scenarios.
@@ -37,6 +39,7 @@ COLUMNS = [  # (header, width)
     ('Priority', 8), ('Known Defect', 26), ('Actual Result', 34), ('Status', 11), ('Tested By', 14),
     ('Test Date', 12), ('Remarks', 30),
 ]
+EXEC = ['Actual Result', 'Status', 'Tested By', 'Test Date', 'Remarks']  # filled by testers - kept on regeneration
 HEAD_FILL = PatternFill('solid', fgColor='1F4E78')
 HEAD_FONT = Font(bold=True, color='FFFFFF')
 THIN = Side(style='thin', color='BFBFBF')
@@ -289,7 +292,9 @@ def write_sheet(ws, title, cases):
         cell.alignment = Alignment(wrap_text=True, vertical='center')
         ws.column_dimensions[get_column_letter(i)].width = w
     for n, c in enumerate(cases, 1):
-        ws.append([n] + [c.get(h, '') for h, _ in COLUMNS[1:13]] + ['', 'Not Run', '', '', ''])
+        done = c.get('_exec') or {}
+        ws.append([n] + [c.get(h, '') for h, _ in COLUMNS[1:13]] +
+                  [done.get(h, 'Not Run' if h == 'Status' else '') for h in EXEC])
     last = ws.max_row
     for row in ws.iter_rows(min_row=4, max_row=last, max_col=len(COLUMNS)):
         for cell in row:
@@ -345,21 +350,98 @@ def summary_header(ws, title, subtitle):
     ws.freeze_panes = 'A5'
 
 
-def main(codes):
+def case_key(tc, scen):
+    return (str(tc or '').strip(), str(scen or '').strip())
+
+
+def load_entries(sources):
+    """What testers entered (EXEC columns) in existing workbooks: {(TC ID, Scenario): {col: value, '_scenario', '_module'}}.
+    sources = [(xlsx path, sheet name)]; older files are read first, so a newer file's non-empty value wins."""
+    entries = {}
+    for path, sheet in sorted((s for s in sources if os.path.exists(s[0])), key=lambda s: os.path.getmtime(s[0])):
+        try:
+            wb = load_workbook(path, read_only=True)
+        except Exception as e:  # a damaged / foreign file must not stop the run
+            print(f'  ! could not read {os.path.relpath(path, ROOT)}: {e}')
+            continue
+        if sheet not in wb.sheetnames:
+            continue
+        rows = list(wb[sheet].iter_rows(values_only=True))
+        hi = next((i for i, r in enumerate(rows) if r and 'TC ID' in r and 'Status' in r), None)
+        if hi is None:
+            continue
+        h = list(rows[hi])
+        idx = {name: h.index(name) for name in EXEC + ['TC ID', 'Scenario', 'Module'] if name in h}
+        for r in rows[hi + 1:]:
+            if not r or not r[idx['TC ID']]:
+                continue
+            got = {}
+            for name in EXEC:
+                v = r[idx[name]] if name in idx and idx[name] < len(r) else None
+                if v not in (None, '') and not (name == 'Status' and v == 'Not Run'):
+                    got[name] = v
+            if got:
+                e = entries.setdefault(case_key(r[idx['TC ID']], r[idx.get('Scenario', 0)]), {})
+                e.update(got)
+                e['_scenario'] = r[idx['Scenario']] if 'Scenario' in idx else ''
+                e['_module'] = r[idx['Module']] if 'Module' in idx else ''
+    return entries
+
+
+RETIRED_COLS = ['Locale', 'TC ID', 'Module', 'Scenario'] + EXEC
+
+
+def write_retired(wb, rows):
+    """Results of cases whose scenario no longer exists - kept so no tester work is lost."""
+    if 'Retired Cases' in wb.sheetnames:
+        ws = wb['Retired Cases']
+    else:
+        ws = wb.create_sheet('Retired Cases')
+        ws.append(['Cases removed from the scenario catalogue - the results testers entered are kept here.'])
+        ws['A1'].font = Font(italic=True, color='595959')
+        ws.append(RETIRED_COLS)
+        for i, w in enumerate([8, 20, 15, 50, 34, 11, 14, 12, 30], 1):
+            c = ws.cell(row=2, column=i)
+            c.fill, c.font = HEAD_FILL, HEAD_FONT
+            ws.column_dimensions[get_column_letter(i)].width = w
+    for r in rows:
+        ws.append(r)
+
+
+def save(wb, out):
+    try:
+        wb.save(out)
+        return True
+    except PermissionError:
+        print(f'  ! {os.path.relpath(out, ROOT)} is open (e.g. in Excel) - NOT updated; close it and run again')
+        return False
+
+
+def main():
     today = datetime.date.today().isoformat()
-    locales = [l for l in locale_list() if not codes or l[0] in codes]
+    locales = locale_list()
     combined = Workbook()
     summ = combined.active
     summ.title = 'Summary'
     summary_header(summ, 'Heartfulness - Manual Test Cases (all locales)',
                    f'Generated {today} from each locale\'s Test Scenario Catalogue. Status counts update as testers fill the locale sheets.')
     totals = []
+    all_out = os.path.join(DOCS, 'HFN_Manual_Test_Cases_All_Locales.xlsx')
+    all_retired = []
     for code, name, url in locales:
         src = os.path.join(DOCS, code, f'HFN_{code}_Test_Scenarios.xlsx')
         if not os.path.exists(src):
             print(f'{code}: no catalogue ({src}) - skipped')
             continue
         cases = read_catalogue(src)
+        out = os.path.join(DOCS, code, f'HFN_{code}_Manual_Test_Cases.xlsx')
+        # keep what testers entered (in the locale file or in its sheet of the all-locales file)
+        entries = load_entries([(out, 'Manual Test Cases'), (out, 'Retired Cases'), (all_out, code[:31])])
+        for c in cases:
+            c['_exec'] = entries.pop(case_key(c['TC ID'], c['Scenario']), None)
+        retired = [[code, k[0], e.get('_module', ''), e.get('_scenario', '') or k[1]] + [e.get(h, '') for h in EXEC]
+                   for k, e in entries.items()]
+        all_retired += retired
         title = f'Heartfulness {name} ({code}) - Manual Test Cases - {url} - generated {today}'
         # per-locale workbook
         wb = Workbook()
@@ -369,20 +451,24 @@ def main(codes):
         ws = wb.create_sheet('Manual Test Cases')
         st_col = write_sheet(ws, title, cases)
         summary_rows(ls, 'Manual Test Cases', cases, st_col)
-        out = os.path.join(DOCS, code, f'HFN_{code}_Manual_Test_Cases.xlsx')
-        wb.save(out)
+        if retired:
+            write_retired(wb, retired)
+        saved = save(wb, out)
         # combined workbook
         cws = combined.create_sheet(code[:31])
         write_sheet(cws, title, cases)
         summary_rows(summ, code[:31], cases, st_col)
         derived = sum(c['_derived'] for c in cases)
         known = sum(bool(c['Known Defect']) for c in cases)
+        kept = sum(bool(c['_exec']) for c in cases)
         totals.append(len(cases))
-        print(f'{code:7} {len(cases):4} cases ({derived} steps written from rules, {known} known-defect) -> {os.path.relpath(out, ROOT)}')
-    out = os.path.join(DOCS, 'HFN_Manual_Test_Cases_All_Locales.xlsx')
-    combined.save(out)
-    print(f'ALL     {sum(totals):4} cases in {len(totals)} locale sheets -> {os.path.relpath(out, ROOT)}')
+        print(f'{code:7} {len(cases):4} cases ({derived} steps written from rules, {known} known-defect, '
+              f'{kept} with tester results kept, {len(retired)} retired) -> {os.path.relpath(out, ROOT)}{"" if saved else " (NOT saved)"}')
+    if all_retired:
+        write_retired(combined, all_retired)
+    save(combined, all_out)
+    print(f'ALL     {sum(totals):4} cases in {len(totals)} locale sheets -> {os.path.relpath(all_out, ROOT)}')
 
 
 if __name__ == '__main__':
-    main(sys.argv[1:])
+    main()

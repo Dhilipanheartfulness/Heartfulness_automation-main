@@ -102,6 +102,8 @@ for (const loc of list) {
     if (loc === 'in-en') run('python scripts/Heartfulness.org/build_hfn_issue_log.py', {}, 30);
     run(`node scripts/Heartfulness.org/ci-summary.js locale ${loc} ${results} "${SUMMARY_DIR}"`, {}, 5);
 }
+// manual test cases follow the refreshed scenario sheets (what testers entered is kept; see build_hfn_manual_cases.py)
+run('python scripts/Heartfulness.org/build_hfn_manual_cases.py', {}, 15);
 
 // ---------- e-mail ----------
 const mins = Math.round((Date.now() - started) / 60000);
