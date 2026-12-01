@@ -138,8 +138,16 @@ test.describe('Celebrations', () => {
         }
     });
 
-    test('HFN-CEL-005 | "Contribute" opens the Bhandara donation page (new tab)', async ({ page }) => {
-        await H.verifyNewTab(page, page.getByRole('link', { name: 'Contribute' }).first(), /contributions\.heartfulness\.org\/in-en\/(donations-for-bhandara|donate)/, { force: true }); // Dec-2026: dedicated Bhandara donation page
+    test('HFN-CEL-005 | "Contribute" opens the Bhandara donation page (new tab)', async ({ page, request }) => {
+        // Dynamic: the donation page changes with the celebration (Dec-2026: /in-en/donate -> /in-en/donations-for-bhandara),
+        // so read the link from the page. Rule: an in-en contributions page that opens in a new tab and loads.
+        const link = page.getByRole('link', { name: 'Contribute' }).first();
+        const href = new URL(await link.getAttribute('href'), page.url()).href;
+        test.info().annotations.push({ type: 'note', description: `Contribute -> ${href}` });
+        expect(href, 'Contribute should go to the Indian contributions portal').toMatch(/^https:\/\/contributions\.heartfulness\.org\/in-en\/[^?#]+/);
+        const path = new URL(href).pathname.replace(/\/$/, '');
+        const opened = await H.verifyNewTab(page, link, new RegExp(`contributions\\.heartfulness\\.org${H.esc(path)}/?([?#]|$)`), { force: true });
+        expect(await H.loadStatus(request, opened), `${opened} should load`).toBeLessThan(400);
     });
 
     test('HFN-CEL-006 | Venue map links open Google Maps (new tab)', async ({ page }) => {
