@@ -8,9 +8,13 @@ Reads   docs/Heartfulness.org/<locale>/HFN_<locale>_Test_Scenarios.xlsx  (sheet 
 Writes  docs/Heartfulness.org/<locale>/HFN_<locale>_Manual_Test_Cases.xlsx
         docs/Heartfulness.org/HFN_Manual_Test_Cases_All_Locales.xlsx      (Summary + one sheet per locale)
 
-Each case gets execution columns (Actual Result, Status drop-down, Tested By, Test Date, Remarks).
-What testers entered there is KEPT on every regeneration (matched by TC ID + Scenario, from the locale file and
-its sheet in the all-locales file - the newer file wins); results of cases that left the catalogue move to a
+Columns: Test Case ID | Module | User Story Reference | Test Scenario | Pre-conditions | Test Steps | Test Data |
+Expected Result | Type | Priority | Status | Remarks.
+User Story Reference = US-<LOCALE>-<AREA> (from the TC ID) + the feature; Pre-conditions end with the page URL;
+Remarks start with a "Known defect: DEF-..." line when the case covers a logged site bug.
+What testers entered in Status / Remarks is KEPT on every regeneration (matched by Test Case ID + Test Scenario,
+from the locale file and its sheet in the all-locales file - the newer file wins; older workbooks with Actual
+Result / Tested By / Test Date columns are folded into Remarks); results of cases that left the catalogue move to a
 "Retired Cases" sheet. A workbook that is open in Excel is skipped (warning), never half-written.
 Rows whose catalogue steps / expected result only repeat the scenario title get explicit steps and an
 expected result from rules per scenario type (new-tab links, mandatory fields, invalid input, language
@@ -34,12 +38,14 @@ LOCALES_JS = os.path.join(ROOT, 'tests', 'Heartfulness.org', 'locales.js')
 
 STATUSES = ['Not Run', 'Pass', 'Fail', 'Blocked', 'N/A']
 COLUMNS = [  # (header, width)
-    ('S.No', 6), ('TC ID', 20), ('Module', 15), ('Page URL', 34), ('Feature / Element', 24), ('Scenario', 44),
-    ('Pre-conditions', 28), ('Test Steps', 52), ('Test Data', 22), ('Expected Result', 48), ('Test Type', 12),
-    ('Priority', 8), ('Known Defect', 26), ('Actual Result', 34), ('Status', 11), ('Tested By', 14),
-    ('Test Date', 12), ('Remarks', 30),
+    ('Test Case ID', 20), ('Module', 15), ('User Story Reference', 30), ('Test Scenario', 44), ('Pre-conditions', 32),
+    ('Test Steps', 55), ('Test Data', 22), ('Expected Result', 48), ('Type', 12), ('Priority', 9),
+    ('Status', 11), ('Remarks', 42),
 ]
-EXEC = ['Actual Result', 'Status', 'Tested By', 'Test Date', 'Remarks']  # filled by testers - kept on regeneration
+HEADERS = [h for h, _ in COLUMNS]
+EXEC = ['Status', 'Remarks']  # filled by testers - kept on regeneration
+OLD_EXEC = ['Actual Result', 'Tested By', 'Test Date']  # columns of the previous layout - folded into Remarks
+KD_PREFIX = 'Known defect: '
 HEAD_FILL = PatternFill('solid', fgColor='1F4E78')
 HEAD_FONT = Font(bold=True, color='FFFFFF')
 THIN = Side(style='thin', color='BFBFBF')
@@ -270,11 +276,21 @@ def read_catalogue(path):
         if 'Known defect' in auto:
             ids = re.findall(r'DEF-[A-Z0-9-]+\d', remark)
             known = (', '.join(dict.fromkeys(ids)) or 'Known defect') + (' - ' + remark[:160] if remark and not ids else '')
+        tc = str(r[0])
+        area = re.match(r'HFN-([A-Z0-9-]+?)-([A-Z0-9]+)-\d+[a-z]?$', tc)
+        story = f'US-{area.group(1)}-{area.group(2)}' if area else f'US-{tc.rsplit("-", 1)[0]}'
+        if feature and feature not in ('-', module):
+            story += f' - {module}: {feature}'
+        elif module:
+            story += f' - {module}'
+        pre = str(col(r, 'Pre-conditions') or '').strip()
+        if url:
+            pre = (pre.rstrip('.') + '\n' if pre else '') + f'Page: {url}'
         out.append({
-            'TC ID': r[0], 'Module': module, 'Page URL': url, 'Feature / Element': feature, 'Scenario': scen,
-            'Pre-conditions': col(r, 'Pre-conditions') or '', 'Test Steps': steps or '', 'Test Data': data or '-',
-            'Expected Result': exp or '', 'Test Type': col(r, 'Test Type') or '', 'Priority': col(r, 'Priority') or '',
-            'Known Defect': known, '_derived': derived,
+            'Test Case ID': tc, 'Module': module, 'User Story Reference': story, 'Test Scenario': scen,
+            'Pre-conditions': pre, 'Test Steps': steps or '', 'Test Data': data or '-',
+            'Expected Result': exp or '', 'Type': col(r, 'Test Type') or '', 'Priority': col(r, 'Priority') or '',
+            '_known': (KD_PREFIX + known + ' - expect Fail until it is fixed') if known else '', '_derived': derived,
         })
     return out
 
@@ -282,35 +298,35 @@ def read_catalogue(path):
 def write_sheet(ws, title, cases):
     ws.append([title])
     ws['A1'].font = Font(bold=True, size=13)
-    ws.append(['Status values: Not Run / Pass / Fail / Blocked / N/A.  "Known Defect" = logged site bug - '
+    ws.append(['Status values: Not Run / Pass / Fail / Blocked / N/A.  Remarks starting "Known defect:" = logged site bug - '
                'expect the case to fail until it is fixed.  Use test data only; never complete reCAPTCHA or submit real forms.'])
     ws['A2'].font = Font(italic=True, color='595959')
-    ws.append([c for c, _ in COLUMNS])
+    ws.append(HEADERS)
     for i, (_, w) in enumerate(COLUMNS, 1):
         cell = ws.cell(row=3, column=i)
         cell.fill, cell.font, cell.border = HEAD_FILL, HEAD_FONT, BORDER
         cell.alignment = Alignment(wrap_text=True, vertical='center')
         ws.column_dimensions[get_column_letter(i)].width = w
-    for n, c in enumerate(cases, 1):
+    for c in cases:
         done = c.get('_exec') or {}
-        ws.append([n] + [c.get(h, '') for h, _ in COLUMNS[1:13]] +
-                  [done.get(h, 'Not Run' if h == 'Status' else '') for h in EXEC])
+        remarks = '\n'.join(x for x in (c.get('_known', ''), done.get('Remarks', '')) if x)
+        ws.append([c.get(h, '') for h in HEADERS[:-2]] + [done.get('Status', 'Not Run'), remarks])
     last = ws.max_row
     for row in ws.iter_rows(min_row=4, max_row=last, max_col=len(COLUMNS)):
         for cell in row:
             cell.alignment, cell.border = WRAP, BORDER
-    status_col = get_column_letter(COLUMNS.index(('Status', 11)) + 1)
+    status_col = get_column_letter(HEADERS.index('Status') + 1)
     dv = DataValidation(type='list', formula1='"' + ','.join(STATUSES) + '"', allow_blank=True)
     ws.add_data_validation(dv)
     dv.add(f'{status_col}4:{status_col}{max(last, 4)}')
     for st, color in STATUS_FILLS.items():
         ws.conditional_formatting.add(f'{status_col}4:{status_col}{max(last, 4)}',
                                       CellIsRule(operator='equal', formula=[f'"{st}"'], fill=PatternFill('solid', fgColor=color)))
-    kd_col = get_column_letter([h for h, _ in COLUMNS].index('Known Defect') + 1)
+    rm_col = get_column_letter(HEADERS.index('Remarks') + 1)
     for r in range(4, last + 1):
-        if ws[f'{kd_col}{r}'].value:
-            ws[f'{kd_col}{r}'].fill = PatternFill('solid', fgColor='FCE4D6')
-    ws.freeze_panes = 'C4'
+        if str(ws[f'{rm_col}{r}'].value or '').startswith(KD_PREFIX):
+            ws[f'{rm_col}{r}'].fill = PatternFill('solid', fgColor='FCE4D6')
+    ws.freeze_panes = 'B4'
     ws.auto_filter.ref = f'A3:{get_column_letter(len(COLUMNS))}{last}'
     return status_col
 
@@ -319,7 +335,7 @@ def summary_rows(ws, sheet, cases, status_col):
     """Module rows with live COUNTIF progress formulas pointing at the case sheet."""
     ref = f"'{sheet}'!"
     mods = list(dict.fromkeys(c['Module'] for c in cases))
-    mod_col = 'C'
+    mod_col = get_column_letter(HEADERS.index('Module') + 1)
     rng = lambda col: f'{ref}${col}$4:${col}$100000'
     first = ws.max_row + 1
     for m in mods:
@@ -367,28 +383,37 @@ def load_entries(sources):
         if sheet not in wb.sheetnames:
             continue
         rows = list(wb[sheet].iter_rows(values_only=True))
-        hi = next((i for i, r in enumerate(rows) if r and 'TC ID' in r and 'Status' in r), None)
+        hi = next((i for i, r in enumerate(rows) if r and ('TC ID' in r or 'Test Case ID' in r) and 'Status' in r), None)
         if hi is None:
             continue
-        h = list(rows[hi])
-        idx = {name: h.index(name) for name in EXEC + ['TC ID', 'Scenario', 'Module'] if name in h}
+        # accept both the current layout and the previous one (TC ID / Scenario / Actual Result / Tested By / Test Date)
+        h = ['TC ID' if x == 'Test Case ID' else 'Scenario' if x == 'Test Scenario' else x for x in rows[hi]]
+        idx = {name: h.index(name) for name in EXEC + OLD_EXEC + ['TC ID', 'Scenario', 'Module'] if name in h}
+        val = lambda r, name: r[idx[name]] if name in idx and idx[name] < len(r) else None
         for r in rows[hi + 1:]:
-            if not r or not r[idx['TC ID']]:
+            if not r or not val(r, 'TC ID'):
                 continue
             got = {}
-            for name in EXEC:
-                v = r[idx[name]] if name in idx and idx[name] < len(r) else None
-                if v not in (None, '') and not (name == 'Status' and v == 'Not Run'):
-                    got[name] = v
+            st = val(r, 'Status')
+            if st not in (None, '', 'Not Run'):
+                got['Status'] = st
+            notes = [ln for ln in str(val(r, 'Remarks') or '').splitlines() if ln.strip() and not ln.startswith(KD_PREFIX)]
+            for name in OLD_EXEC:  # previous layout: keep the values, now inside Remarks
+                v = val(r, name)
+                if v not in (None, ''):
+                    v = v.date().isoformat() if isinstance(v, datetime.datetime) else v
+                    notes.insert(0, f'{name}: {v}')
+            if notes:
+                got['Remarks'] = '\n'.join(map(str, notes))
             if got:
-                e = entries.setdefault(case_key(r[idx['TC ID']], r[idx.get('Scenario', 0)]), {})
+                e = entries.setdefault(case_key(val(r, 'TC ID'), val(r, 'Scenario')), {})
                 e.update(got)
-                e['_scenario'] = r[idx['Scenario']] if 'Scenario' in idx else ''
-                e['_module'] = r[idx['Module']] if 'Module' in idx else ''
+                e['_scenario'] = val(r, 'Scenario') or ''
+                e['_module'] = val(r, 'Module') or ''
     return entries
 
 
-RETIRED_COLS = ['Locale', 'TC ID', 'Module', 'Scenario'] + EXEC
+RETIRED_COLS = ['Locale', 'Test Case ID', 'Module', 'Test Scenario'] + EXEC
 
 
 def write_retired(wb, rows):
@@ -400,7 +425,7 @@ def write_retired(wb, rows):
         ws.append(['Cases removed from the scenario catalogue - the results testers entered are kept here.'])
         ws['A1'].font = Font(italic=True, color='595959')
         ws.append(RETIRED_COLS)
-        for i, w in enumerate([8, 20, 15, 50, 34, 11, 14, 12, 30], 1):
+        for i, w in enumerate([8, 20, 15, 50, 11, 42], 1):
             c = ws.cell(row=2, column=i)
             c.fill, c.font = HEAD_FILL, HEAD_FONT
             ws.column_dimensions[get_column_letter(i)].width = w
@@ -438,7 +463,7 @@ def main():
         # keep what testers entered (in the locale file or in its sheet of the all-locales file)
         entries = load_entries([(out, 'Manual Test Cases'), (out, 'Retired Cases'), (all_out, code[:31])])
         for c in cases:
-            c['_exec'] = entries.pop(case_key(c['TC ID'], c['Scenario']), None)
+            c['_exec'] = entries.pop(case_key(c['Test Case ID'], c['Test Scenario']), None)
         retired = [[code, k[0], e.get('_module', ''), e.get('_scenario', '') or k[1]] + [e.get(h, '') for h in EXEC]
                    for k, e in entries.items()]
         all_retired += retired
@@ -459,7 +484,7 @@ def main():
         write_sheet(cws, title, cases)
         summary_rows(summ, code[:31], cases, st_col)
         derived = sum(c['_derived'] for c in cases)
-        known = sum(bool(c['Known Defect']) for c in cases)
+        known = sum(bool(c['_known']) for c in cases)
         kept = sum(bool(c['_exec']) for c in cases)
         totals.append(len(cases))
         print(f'{code:7} {len(cases):4} cases ({derived} steps written from rules, {known} known-defect, '
