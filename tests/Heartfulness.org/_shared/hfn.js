@@ -373,6 +373,12 @@ function trackPageErrors(page) {
  * or inside an iframe depending on the load, so both are searched.
  */
 async function signInOption(page, name, { alreadyOn } = {}) {
+    // Since 02-Dec-2026 the auth page reads "Sign in with Email" / "Sign in with phone number" (was "Signin with Email" /
+    // "Signin with Phone") - accept both spellings.
+    if (typeof name === 'string') {
+        const m = name.match(/^Sign ?in with (Email|Phone)/i);
+        if (m) name = m[1].toLowerCase() === 'email' ? /^\s*Sign ?in with Email\s*$/i : /^\s*Sign ?in with Phone( number)?\s*$/i;
+    }
     // The site shows the sign-in options either in a header dropdown, inside an iframe, or (since
     // 17-Nov-2026) on a full "Welcome!" page - as links or buttons. Search all of them.
     const findIn = async () => {

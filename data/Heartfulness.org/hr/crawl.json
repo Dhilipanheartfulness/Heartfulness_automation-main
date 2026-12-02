@@ -1,0 +1,6134 @@
+{
+ "crawledAt": "2026-12-02T06:22:57.477Z",
+ "start": "https://heartfulness.org/hr/",
+ "pages": {
+  "https://heartfulness.org/hr/": {
+   "status": 200,
+   "title": "DOŽIVITE MEDITACIJU | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "DOŽIVITE MEDITACIJU",
+    "Što je novo",
+    "Open video player",
+    "Open video player",
+    "Open video player",
+    "Open video player",
+    "Open video player",
+    "Open video player",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 5",
+    "Go to slide 6",
+    "Open video player",
+    "Istražite sva događanja",
+    "Open video player",
+    "DOŽIVITE MEDITACIJU",
+    "PRIDRUŽITE SE NAŠEM TIMU",
+    "Previous slide",
+    "Next slide",
+    "Što je meditacija srca? Koje su njegove prednosti?",
+    "Zašto i tko treba meditirati?",
+    "Kako trebamo meditirati?",
+    "Jesu li potrebne naknade ili donacije za učenje ili prakticiranje srčanosti?"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://www.daaji.org/wisdom/messages/the-inner-thermostat",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://awsstaging.heartfulness.org/hr/one-beautiful-thought-archive/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/events/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/masterclass/",
+     "tgt": ""
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/volunteer/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/about-heartfulness/": {
+   "status": 200,
+   "title": "Heartfulness: O Heartfulnessu | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/lalaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/babuji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/chariji",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/kamlesh-d-patel",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/connect-with-us/": {
+   "status": 200,
+   "title": "Heartfulness: Povežite se s nama | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "General",
+    "Tehnički",
+    "POŠALJI"
+   ],
+   "forms": [
+    "https://heartfulness.org/hr/connect-with-us/"
+   ],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "mailto:webmaster@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "tel:1 800 121 3492",
+     "tgt": ""
+    },
+    {
+     "href": "tel:1 844 879 4327",
+     "tgt": ""
+    },
+    {
+     "href": "tel:+9178710 77888",
+     "tgt": ""
+    },
+    {
+     "href": "mailto: info@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "mailto: spain@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "mailto: latin@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/heartfulness-practices/": {
+   "status": 200,
+   "title": "Srdačnost: Vježbajte | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "POSLUŠAJTE AUDIO",
+    "Open video player",
+    "Open video player",
+    "POSLUŠAJTE AUDIO",
+    "POSLUŠAJTE AUDIO",
+    "Open video player",
+    "Open video player",
+    "POSLUŠAJTE AUDIO",
+    "POSLUŠAJTE AUDIO",
+    "Open video player",
+    "POSLUŠAJTE AUDIOZAPIS",
+    "KLIKNITE OVDJE"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/universal-prayer/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/meditate-online/": {
+   "status": 200,
+   "title": "Meditate Online | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "PRIJAVITE SE NA MEDITACIJU ONLINE"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/heartspots/": {
+   "status": 200,
+   "title": "Srčane mrlje | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "KM",
+    "PRETRAŽIVANJE",
+    "TRENERICE(0)",
+    "CENTRI ZA MEDITACIJU(0)",
+    "KM",
+    "Pretraživanje",
+    "TRENERICE(0)",
+    "CENTRI ZA MEDITACIJU(0)"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/heartfulness-initiatives/": {
+   "status": 200,
+   "title": "Heartfulness Inicijative | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": ""
+    },
+    {
+     "href": "https://yogaacademy.heartfulness.org/yoga",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/masterclass/",
+     "tgt": "_self"
+    },
+    {
+     "href": "http://www.daaji.org/udemy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/hfnwebsite",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/hfnwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://education.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/education/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/kaushalam/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://www.heartfulnessinstitute.org/medical",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/heartfulness-at-work/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/heartfulness-at-work/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/wellness-retreats/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": ""
+    },
+    {
+     "href": "https://learning.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.greenkanharun.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/bhandara-messages/": {
+   "status": 200,
+   "title": "Bhandara poruke | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "Year",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS",
+    "VIEW DETAILS"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=0689fc49-4323-4b43-bb80-f572e326ae17&batch=1a2ccc9b-30cc-4e5f-9be8-14d0bd5ac988#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=0689fc49-4323-4b43-bb80-f572e326ae17&batch=1a2ccc9b-30cc-4e5f-9be8-14d0bd5ac988#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=d4217873-fe64-47ce-be8a-5843cd6e186a&batch=a734350a-d7ab-489b-8c9a-c48184055003#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=d4217873-fe64-47ce-be8a-5843cd6e186a&batch=a734350a-d7ab-489b-8c9a-c48184055003#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=7af2e79c-c1d4-45bc-8f5e-6f01c6655f47&batch=f6d41348-9082-4bac-9bb3-d543a1b58c66#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=7af2e79c-c1d4-45bc-8f5e-6f01c6655f47&batch=f6d41348-9082-4bac-9bb3-d543a1b58c66#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=9416eca1-5eb0-4114-8a49-f2d0bb1e7ff5&batch=88ecb661-47cc-46e4-978a-af0afab0c34b#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=9416eca1-5eb0-4114-8a49-f2d0bb1e7ff5&batch=88ecb661-47cc-46e4-978a-af0afab0c34b#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=c995a302-3720-439e-9280-f003af39daf7&batch=b050fe18-65df-49c0-ab62-d1a403291c3b#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=c995a302-3720-439e-9280-f003af39daf7&batch=b050fe18-65df-49c0-ab62-d1a403291c3b#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=b3369849-5efe-4edd-af01-09c87dc3c31c&batch=524456b1-cac9-4928-a36f-1a45118a1d85#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=b3369849-5efe-4edd-af01-09c87dc3c31c&batch=524456b1-cac9-4928-a36f-1a45118a1d85#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=979f647a-2c01-4d14-889d-09e84984b3d6&batch=44439681-e2e9-410b-be6d-8c1db75e553f#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=979f647a-2c01-4d14-889d-09e84984b3d6&batch=44439681-e2e9-410b-be6d-8c1db75e553f#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=05e156e9-5f29-46c3-87f5-7c88b978b84d&batch=b472d511-05aa-4989-aab4-9d34c0f21a8c#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=05e156e9-5f29-46c3-87f5-7c88b978b84d&batch=b472d511-05aa-4989-aab4-9d34c0f21a8c#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=3f72c973-2376-4618-98a9-cc5742e26f43&batch=93460675-c784-4e3b-a8ff-4be01e9532e2#daaji",
+     "tgt": ""
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=3f72c973-2376-4618-98a9-cc5742e26f43&batch=93460675-c784-4e3b-a8ff-4be01e9532e2#daaji",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/events/": {
+   "status": 200,
+   "title": "Događaji | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "KM",
+    "PRETRAŽIVANJE",
+    "OBRIŠI FILTRE",
+    "All",
+    "All",
+    "Active"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/becoming-whole/": {
+   "status": 200,
+   "title": "O Heartfulnessu | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "NAZAD",
+    "PRETHODNO",
+    "SLJEDEĆI"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-blogs/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/getting-better-sleep/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/youth-are-future/": {
+   "status": 200,
+   "title": "Osnaživanje mladih: Budućnost srdačnosti | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "NAZAD",
+    "PRETHODNO",
+    "SLJEDEĆI"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-blogs/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/heartful-suggestions/": {
+   "status": 200,
+   "title": "Doživite meditaciju | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "NAZAD",
+    "SLJEDEĆI"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-blogs/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/masterclass/": {
+   "status": 200,
+   "title": "BESPLATNI ONLINE tečajevi meditacije - Prijavite se odmah! | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "ODABERITE SVOJ JEZIK",
+    "Odaberite svoj jezik",
+    "ODABERITE SVOJ JEZIK",
+    "Odaberite svoj jezik",
+    "ODABERITE SVOJ JEZIK",
+    "Odaberite svoj jezik",
+    "POŠALJI",
+    "PODNIJETI"
+   ],
+   "forms": [
+    "https://heartfulness.org/hr/masterclass/",
+    "https://heartfulness.org/hr/masterclass/"
+   ],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/masterclass/#row_one",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/masterclass/#row_one",
+     "tgt": ""
+    },
+    {
+     "href": "https://youtu.be/-bGeWAKKckc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=4t1QgK9jC-4&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/8d5L4W2D8Jo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/UtGDdTBGYcg",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QWccsvxbMh8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/svYstAOSqR4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/KUEdunz5jN8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/8-wzjM1XdLY",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/iGWikLMUyOQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=lfP98XHX9iE",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ukLt6VXjtE0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/saMj8unn-6w",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/IQ3iYiMLC4M",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6d7Xbb9K_Z4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/rYF0tbdNKUo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/AfFWWBYEGoo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=gd4VrCnOD90",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/mYSCwkQouf4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/zL9e5uBwKF8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/4wpwPdNoYZk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/RS720/MC%20Chinese%20Day1%20Jan%202018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6TicgFmdzCo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/4y-Y2xA3fFE",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wJzmNJFkd-A",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/qoWxVbBRp9k",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=AztH_GI2JMA&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/-bGeWAKKckc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=4t1QgK9jC-4&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/8d5L4W2D8Jo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/UtGDdTBGYcg",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QWccsvxbMh8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/svYstAOSqR4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/KUEdunz5jN8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/8-wzjM1XdLY",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/iGWikLMUyOQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=lfP98XHX9iE",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ukLt6VXjtE0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/saMj8unn-6w",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/IQ3iYiMLC4M",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6d7Xbb9K_Z4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/rYF0tbdNKUo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/AfFWWBYEGoo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=gd4VrCnOD90",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/mYSCwkQouf4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/zL9e5uBwKF8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/4wpwPdNoYZk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/RS720/MC%20Chinese%20Day1%20Jan%202018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6TicgFmdzCo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/4y-Y2xA3fFE",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wJzmNJFkd-A",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/qoWxVbBRp9k",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=AztH_GI2JMA&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/b_6-tX9U9xU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=gErZOpjXw1I&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ESIs5lwQ01o",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/GBUCPXlTFhQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/1yqjrFLUDhU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/-uism5Jj9ro",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/hPJoWxrfUzo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/_6Bg-zI_Qnc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wLGiABuJJ3s",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=vhqsX9CBxTQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/fjcbRkI2B-s",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/TkCXY5F1V5c",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QR5Mpw_TDKc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/OwoPK26su68",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/FpoiaHpeMtk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/-qovrMRHLek",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/kTsBwjkv9yM",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ZId3MSXy1U8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6VNg0t0I4LY",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/1VWxKzIEsI0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/SS720/MC%20Chinese%20Day2%20Jan%202018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=rKRIRgo3syY&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/c0cP3Ysv_Ds",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/pMrTy4XjzQI",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=Afz15bUibuU&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=Hg3YntSBuqA&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/b_6-tX9U9xU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=gErZOpjXw1I&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ESIs5lwQ01o",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/GBUCPXlTFhQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/1yqjrFLUDhU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/-uism5Jj9ro",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/hPJoWxrfUzo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/_6Bg-zI_Qnc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wLGiABuJJ3s",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=vhqsX9CBxTQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/fjcbRkI2B-s",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/TkCXY5F1V5c",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QR5Mpw_TDKc",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/OwoPK26su68",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/FpoiaHpeMtk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/-qovrMRHLek",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/kTsBwjkv9yM",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ZId3MSXy1U8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/6VNg0t0I4LY",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/1VWxKzIEsI0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/SS720/MC%20Chinese%20Day2%20Jan%202018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=rKRIRgo3syY&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/c0cP3Ysv_Ds",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/pMrTy4XjzQI",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=Afz15bUibuU&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=Hg3YntSBuqA&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/LE_AI1Vb4C0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=HE0rOXeE4Ck&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/G-aG09iW-yU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Ixh1Oljlnt0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Oa1pfVTXseA",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/XtUkiJhD6EI",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/NItl2EcOW_A",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ypXE2QM-I5E",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/WydAYaEpI5M",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=JbLwDz5OABU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/lJ0eH63gKTs",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/iAnjZTWvIAM",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/YZodMFrwtRk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Vm4MFBFTa6Q",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/51tsMkTTvY0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QfhAa6aWh24",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/JIHNzroF_Fo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Qa0pxOlHIi4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/woE9i73wfcs",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/203DiTc0VI8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/VS720/MC_Chinese_Day3_Jan_2018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/H_HEq1sCIEw",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wv2woRlkHKk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/KqxdADHz-IQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/IGbbMljORl4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=9I0Q_9bPO0U&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/LE_AI1Vb4C0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=HE0rOXeE4Ck&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/G-aG09iW-yU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Ixh1Oljlnt0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Oa1pfVTXseA",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/XtUkiJhD6EI",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/NItl2EcOW_A",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/ypXE2QM-I5E",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/WydAYaEpI5M",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=JbLwDz5OABU",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/lJ0eH63gKTs",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/iAnjZTWvIAM",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/YZodMFrwtRk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Vm4MFBFTa6Q",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/51tsMkTTvY0",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/QfhAa6aWh24",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/JIHNzroF_Fo",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/Qa0pxOlHIi4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/woE9i73wfcs",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/203DiTc0VI8",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/videos/MC2018/VS720/MC_Chinese_Day3_Jan_2018_720P.mp4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/H_HEq1sCIEw",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/wv2woRlkHKk",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/KqxdADHz-IQ",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://youtu.be/IGbbMljORl4",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.youtube.com/watch?v=9I0Q_9bPO0U&feature=youtu.be",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.theheartfulnessway.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://theheartfulnessway.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://theheartfulnessway.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://theheartfulnessway.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://www.heartfulnessmagazine.com/evolution-of-consciousness/",
+     "tgt": ""
+    },
+    {
+     "href": "http://daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "http://www.heartfulnessmagazine.com/evolution-of-consciousness/",
+     "tgt": ""
+    },
+    {
+     "href": "http://daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/hfn/files/hfn-pressrelease-april-masterclasses-2017.pdf",
+     "tgt": ""
+    },
+    {
+     "href": "mailto:masterclass@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/hfn/files/hfn-pressrelease-april-masterclasses-2017.pdf",
+     "tgt": ""
+    },
+    {
+     "href": "mailto:masterclass@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/volunteer/": {
+   "status": 200,
+   "title": "Dobrovoljac | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "POŠALJI"
+   ],
+   "forms": [
+    "https://heartfulness.org/hr/volunteer/"
+   ],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/terms/": {
+   "status": 200,
+   "title": "Srdačnost: Uvjeti i odredbe | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/privacy-policy/": {
+   "status": 200,
+   "title": "Srdačnost: Pravila privatnosti | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/lalaji/": {
+   "status": 200,
+   "title": "lalaji | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "BACK",
+    "PREVIOUS",
+    "NEXT"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/babuji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/babuji/": {
+   "status": 200,
+   "title": "Babuji | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "BACK",
+    "PREVIOUS",
+    "NEXT"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/lalaji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/chariji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/chariji/": {
+   "status": 200,
+   "title": "Chariji | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "BACK",
+    "PREVIOUS",
+    "NEXT"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/babuji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/kamlesh-d-patel/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/kamlesh-d-patel/": {
+   "status": 200,
+   "title": "kamlesh-d-patel | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "BACK",
+    "PREVIOUS",
+    "NEXT"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": ""
+    },
+    {
+     "href": "http://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/chariji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/lalaji/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/universal-prayer/": {
+   "status": 200,
+   "title": "Heartfulness: Prayer | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "POSLUŠAJTE AUDIOZAPIS",
+    "POGLEDAJTE PDF"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://primary-assets.heartfulness.org/strapi-assets/Heartfulness_Universal_Prayer_new_d498d8edac_7187d12109.pdf",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/kaushalam/": {
+   "status": 200,
+   "title": "Kaushalam: Izvrsnost u djelovanju - Heartfulness | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "Go to slide 1",
+    "Go to slide 2",
+    "Go to slide 3",
+    "Go to slide 4",
+    "Go to slide 5",
+    "Go to slide 6",
+    "Go to slide 7",
+    "Go to slide 8",
+    "Go to slide 9",
+    "Go to slide 10",
+    "Go to slide 11",
+    "Go to slide 12",
+    "Go to slide 13",
+    "Go to slide 14",
+    "Previous slide",
+    "Next slide"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/hfn/newsletters/2022/OnlineKaushalam-A4Brochure-11JAN22.pdf",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://cdn-prod.heartfulness.org/hfn/newsletters/2022/OnlineKaushalam-A4Brochure-11JAN22.pdf",
+     "tgt": "_blank"
+    },
+    {
+     "href": "tel:1800121DHYANA3492",
+     "tgt": ""
+    },
+    {
+     "href": "mailto:kaushalam@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/wellness-retreats/": {
+   "status": 200,
+   "title": "Wellness odmori u Indiji | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=16740e79-2c85-4f95-99e9-3ca4208ecb75&batch=4c93680e-aadb-4275-bd5b-51cba6ea7b83",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://uepreg.heartfulness.org/event-detail?eid=eebe3b7f-a653-4e84-af12-0011b5c019b6&batch=564f8433-533a-4fee-8645-3dd2f8b9bde9",
+     "tgt": "_blank"
+    },
+    {
+     "href": "mailto:welcome@heartfulness.org",
+     "tgt": ""
+    },
+    {
+     "href": "http://wa.me/917871077888",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/heartfulness-blogs/": {
+   "status": 200,
+   "title": "Heartfulness Blogs | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/youth-are-future/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartful-suggestions/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/getting-better-sleep/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/getting-better-sleep/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  },
+  "https://heartfulness.org/hr/getting-better-sleep/": {
+   "status": 200,
+   "title": "Doživite meditaciju | Heartfulness",
+   "buttons": [
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "HR",
+    "Sign In",
+    "Open menu",
+    "Type here to search",
+    "O Nama",
+    "Istraži",
+    "Uvidi",
+    "NAZAD",
+    "PRETHODNO"
+   ],
+   "forms": [],
+   "links": [
+    {
+     "href": "https://heartfulness.org/hr",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/about-heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/connect-with-us/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-practices/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/meditate-online/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-initiatives/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/magazine",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/bhandara-messages/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/books/ashtavakra-mahagita",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heart-of-jainism",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/holy-tirthankar",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-power-of-paradox",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/designing-destiny",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-wisdom-bridge",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/spiritual-anatomy",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/global/the-heartfulness-way",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/books/the-heartfulness-way-book",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_self"
+    },
+    {
+     "href": "https://heartfulness.org/hr/events",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartfulness-blogs/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://news.gallup.com/poll/166553/less-recommended-amount-sleep.aspx",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://pubmed.ncbi.nlm.nih.gov/28095978/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://thepolypost.com/opinion/2015/03/10/article_f5353dc8-c73a-11e4-9bb8-0fe126932886/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283615/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.sciencedirect.com/science/article/abs/pii/S0747563213000800?via%3Dihub",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.sleepstation.org.uk/articles/sleep-tips/social-media/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/becoming-whole/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.app.link/appwebsite",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.linkedin.com/company/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.facebook.com/practiceheartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://twitter.com/heartfulness",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.instagram.com/heartfulness/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://whatsapp.com/channel/0029Va4ShzHBA1ez8jLdYf00",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.daaji.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/kanha/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/heartspots/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://donations.heartfulness.org/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/research",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://www.heartfulnessmagazine.com/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/abhyasi-bulletin/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/one-beautiful-thought/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/daily-reflections/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/subscriptions/whispers/",
+     "tgt": "_blank"
+    },
+    {
+     "href": "https://heartfulness.org/hr/terms/",
+     "tgt": ""
+    },
+    {
+     "href": "https://heartfulness.org/hr/privacy-policy/",
+     "tgt": ""
+    }
+   ]
+  }
+ }
+}

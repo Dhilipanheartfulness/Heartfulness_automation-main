@@ -28,7 +28,7 @@ process.chdir(ROOT);
 require('dotenv').config({ path: path.join(ROOT, '.env') });
 
 const DAILY = ['in-en'];
-const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en', 'ke', 'no-no', 'global', 'us', 'ua'];
+const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en', 'ke', 'no-no', 'global', 'us', 'ua', 'hr'];
 const MAX_WORKERS = {}; // per-locale cap, e.g. { uk: 2 } if a locale runs out of memory (uk passed at 4 on 23-Nov-2026)
 
 const args = process.argv.slice(2);

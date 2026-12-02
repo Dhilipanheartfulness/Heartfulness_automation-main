@@ -78,6 +78,9 @@
     "test:hfn-ua": "playwright test tests/Heartfulness.org/ua --project=chromium --workers=4 --retries=1",
     "test:hfn-ua:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale ua",
     "report:hfn-ua": "python scripts/Heartfulness.org/build_hfn_ua_scenarios.py data/Heartfulness.org/ua/results.json data/Heartfulness.org/ua/crawl.json && python scripts/Heartfulness.org/build_hfn_ua_issue_log.py",
+    "test:hfn-hr": "playwright test tests/Heartfulness.org/hr --project=chromium --workers=4 --retries=1",
+    "test:hfn-hr:one-by-one": "node scripts/Heartfulness.org/run-hfn-suites.js --locale hr",
+    "report:hfn-hr": "python scripts/Heartfulness.org/build_hfn_hr_scenarios.py data/Heartfulness.org/hr/results.json data/Heartfulness.org/hr/crawl.json && python scripts/Heartfulness.org/build_hfn_hr_issue_log.py",
     "report:hfn-manual": "python scripts/Heartfulness.org/build_hfn_manual_cases.py"
   }
 }
