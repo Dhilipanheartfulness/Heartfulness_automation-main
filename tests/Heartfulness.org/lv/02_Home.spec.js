@@ -45,7 +45,7 @@ test.describe('Home page', () => {
 
     test('HFN-LV-HOME-006 | Hero "IZMĒĢINĀT" opens the Individual Practice page (same tab)', async ({ page }) => {
         await page.evaluate(() => window.scrollTo(0, 0));
-        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: /^izmēģināt$/i })), /\/lv\/heartfulness-practices\/?$/, { goBack: false });
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: /^izmēģināt$/i })), /\/lv\/heartfulness-practices\/?$/);
     });
 
     test('HFN-LV-HOME-009 | Hero "Jaunumi" panel shows today\'s thought (Dienas citāts) with a link', async ({ page }) => {

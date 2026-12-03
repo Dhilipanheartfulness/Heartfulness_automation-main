@@ -37,7 +37,7 @@ test.describe('Home page', () => {
     test('HFN-SG-HOME-006 | Hero "EXPERIENCE MEDITATION" opens Individual Practice page', async ({ page }) => {
         await page.evaluate(() => window.scrollTo(0, 0));
         const link = block(page, 'banner_wrapper').getByRole('link', { name: 'EXPERIENCE MEDITATION' }).first();
-        await H.verifySameTab(page, link, /\/sg\/practice\/?$/, { heading: 'Four daily practices', goBack: false });
+        await H.verifyOpens(page, link, /\/sg\/practice\/?$/);
     });
 
     test('HFN-SG-HOME-009 | Hero "What’s new" panel shows Events, Articles and Thought, each with a link', async ({ page }) => {

@@ -57,7 +57,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-UA-HOME-006 | Hero "СПРОБУВАТИ МЕДИТАЦІЮ" (TRY MEDITATION) opens the practices page', async ({ page }) => {
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: /^спробувати медитацію$/i })), /\/ua\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: /^спробувати медитацію$/i })), /\/ua\/heartfulness-practices\/?$/);
     });
 
     test('HFN-UA-HOME-014 | Hero "Що нового" (What\'s new) panel lists current items, each opening in a new tab', async ({ page }) => {

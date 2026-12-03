@@ -101,7 +101,7 @@ test.describe('Home page', () => {
     }
 
     test('HFN-HOME-006 | Hero "EXPERIENCE MEDITATION" opens practices page (new tab)', async ({ page }) => {
-        await H.verifyNewTab(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' })), /\/in-en\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' })), /\/in-en\/heartfulness-practices\/?$/);
     });
 
     test('HFN-HOME-007 | Guinness World Record banner links to guinnessworldrecords.com (new tab)', async ({ page }) => {

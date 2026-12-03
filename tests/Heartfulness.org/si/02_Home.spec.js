@@ -81,7 +81,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-SI-HOME-006 | Hero "Izkusite meditacijo" (EXPERIENCE MEDITATION) opens the practices page', async ({ page }) => {
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: /^izkusite meditacijo$/i })), /\/si\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: /^izkusite meditacijo$/i })), /\/si\/heartfulness-practices\/?$/);
     });
 
     // ---------------- Explore meditation / story cards ----------------

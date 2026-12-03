@@ -86,9 +86,9 @@ test.describe('Home page', () => {
     });
 
     test(`HFN-JP-HOME-006 | Hero "${EXPERIENCE}" (EXPERIENCE MEDITATION) opens practices page`, async ({ page }) => {
-        // in-en opens it in a new tab; on jp the hero CTA is target=_self - verifyLink handles both.
+        // Where it opens (same tab / new tab) changes on the site - verifyOpens accepts either.
         await page.evaluate(() => window.scrollTo(0, 0));
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: EXPERIENCE })), /\/jp\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: EXPERIENCE })), /\/jp\/heartfulness-practices\/?$/);
     });
 
     test('HFN-JP-HOME-009 | Hero "最新の搭載" (What’s new) panel shows the thought entry [DEF-JP-HOM-3]', async ({ page }) => {

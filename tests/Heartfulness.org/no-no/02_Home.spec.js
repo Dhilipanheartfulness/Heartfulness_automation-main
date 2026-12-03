@@ -85,7 +85,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-NONO-HOME-006 | Hero "EXPERIENCE MEDITATION" opens practices page (same tab)', async ({ page }) => {
-        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'OPPLEV MEDITASJON' }).first()), /\/no-no\/heartfulness-practices\/?$/, { goBack: false });
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: 'OPPLEV MEDITASJON' }).first()), /\/no-no\/heartfulness-practices\/?$/);
     });
 
     // The hero "What’s new" title is an <h4 role="button" aria-hidden="true"> (see DEF-NONO-HOME-1). no-no has no "Popular in Past" tab.

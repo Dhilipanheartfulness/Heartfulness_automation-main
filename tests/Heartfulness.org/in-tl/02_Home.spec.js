@@ -101,7 +101,7 @@ test.describe('Home page', () => {
     test(`HFN-TL-HOME-006 | Hero "${EXPERIENCE}" (EXPERIENCE MEDITATION) opens practices page`, async ({ page }) => {
         // in-en opens it in a new tab; on in-tl the hero CTA is target=_self - verifyLink handles both.
         await page.evaluate(() => window.scrollTo(0, 0));
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: EXPERIENCE })), /\/in-tl\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: EXPERIENCE })), /\/in-tl\/heartfulness-practices\/?$/);
     });
 
     test('HFN-TL-HOME-009 | Hero "కొత్తగా ఏముంది" (What’s new) panel shows the Thought (ఆలోచన) entry', async ({ page }) => {

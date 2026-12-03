@@ -54,7 +54,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-RU-HOME-006 | Hero "ПОПРОБОВАТЬ МЕДИТАЦИЮ" (TRY MEDITATION) opens the practices page', async ({ page }) => {
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: TRY })), /\/ru\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: TRY })), /\/ru\/heartfulness-practices\/?$/);
     });
 
     test('HFN-RU-HOME-014 | Hero "Новости" (news) panel lists current items, each opening in a new tab', async ({ page }) => {

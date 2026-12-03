@@ -41,26 +41,7 @@ async function verifyFileLink(request, link, expectedUrl) {
     expect(await EN.linkStatus(request, new URL(href, BASE_URL).href)).toBe(200);
 }
 
-/**
- * Click a link that may open in a new tab OR in the same tab (sg wraps <button>s in <a target=_blank>; the button
- * routes in the same tab). A new tab is validated and closed (flow continues); a same-tab navigation is verified.
- */
-async function verifyOpens(page, clickable, expectedUrl, { timeout = 30000 } = {}) {
-    const popupPromise = page.context().waitForEvent('page', { timeout: 8000 }).catch(() => null);
-    const before = page.url();
-    await clickable.click();
-    const popup = await popupPromise;
-    if (popup) {
-        await expect.poll(() => popup.url(), { timeout }).toMatch(expectedUrl);
-        const url = popup.url();
-        await popup.close();
-        return url;
-    }
-    await expect(page, `same-tab navigation from ${before}`).toHaveURL(expectedUrl, { timeout });
-    return page.url();
-}
-
 /** Known broken URLs on sg (already logged as defects) - reported, but they do not fail the audit. */
 const KNOWN_BROKEN = { ...EN.KNOWN_BROKEN };
 
-module.exports = { ...EN, BASE_URL, L, MSG, openPage, verifyFileLink, verifyOpens, KNOWN_BROKEN };
+module.exports = { ...EN, BASE_URL, L, MSG, openPage, verifyFileLink, KNOWN_BROKEN };

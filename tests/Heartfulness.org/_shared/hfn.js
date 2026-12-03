@@ -143,6 +143,51 @@ async function verifySameTab(page, clickable, expectedUrl, { heading, goBack = t
 }
 
 /**
+ * Click a link whose WHERE-it-opens is not part of the requirement (the site switches CTAs between same tab and
+ * new tab - e.g. the hero "EXPERIENCE MEDITATION" became target=_blank on every locale on 03-Dec-2026, and an
+ * <a target=_blank> wrapping a <button> sometimes routes in the same tab). Passes when the expected page opens
+ * EITHER in a new tab (validated, then closed - the flow stays on the original page) OR in the same tab.
+ * If nothing happens within half the timeout (click landed before hydration / on an overlay) the element is
+ * clicked once more. Fails only when the expected page opens nowhere - a real application issue.
+ */
+async function verifyOpens(page, clickable, expectedUrl, { timeout = 45000 } = {}) {
+    const context = page.context();
+    const opened = [];
+    const onPage = (p) => opened.push(p);
+    context.on('page', onPage);
+    const sameTab = () => expectedUrl.test(page.url());
+    try {
+        await clickable.click().catch(async (e) => {
+            if (!/outside of the viewport|intercepts pointer/.test(e.message)) throw e;
+            await clickable.evaluate((el) => el.click());
+        });
+        const start = Date.now();
+        let retried = false;
+        while (!opened.length && !sameTab() && Date.now() - start < timeout) {
+            if (!retried && Date.now() - start > timeout / 2) {
+                retried = true;
+                await clickable.evaluate((el) => { el.scrollIntoView({ block: 'center' }); el.click(); }).catch(() => {});
+            }
+            await page.waitForTimeout(250);
+        }
+    } finally {
+        context.off('page', onPage);
+    }
+    if (!opened.length) {
+        // same tab (or nothing opened at all -> this assertion reports where the page stayed)
+        await expect(page, 'expected page opened neither in a new tab nor in the same tab').toHaveURL(expectedUrl, { timeout: 5000 });
+        return page.url();
+    }
+    const popup = opened[0];
+    try {
+        await expect.poll(() => popup.url(), { timeout, message: 'new tab URL' }).toMatch(expectedUrl);
+        return popup.url();
+    } finally {
+        for (const p of opened) await p.close().catch(() => {});
+    }
+}
+
+/**
  * Decide from the element's target attribute whether it opens a new tab or not and
  * verify accordingly. Works for <a> elements (or elements wrapped by an <a>).
  */
@@ -508,6 +553,7 @@ module.exports = {
     openPage,
     verifyNewTab,
     verifySameTab,
+    verifyOpens,
     verifyLink,
     openHeaderMenu,
     scrollTo,

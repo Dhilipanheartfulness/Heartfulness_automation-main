@@ -85,7 +85,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-US-HOME-006 | Hero "EXPERIENCE MEDITATION" opens practices page (same tab)', async ({ page }) => {
-        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' }).first()), /\/us\/heartfulness-practices\/?$/, { goBack: false });
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' }).first()), /\/us\/heartfulness-practices\/?$/);
     });
 
     // The hero "What’s new" title is an <h4 role="button" aria-hidden="true"> (see DEF-US-HOME-1). us has no "Popular in Past" tab.

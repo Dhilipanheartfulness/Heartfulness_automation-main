@@ -81,7 +81,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-RO-HOME-006 | Hero "EXPERIMENTEAZĂ MEDITAȚIA" (EXPERIENCE MEDITATION) opens the practices page', async ({ page }) => {
-        await H.verifyLink(page, H.visible(page.getByRole('link', { name: /^experimentează meditația$/i })), /\/ro\/heartfulness-practices\/?$/);
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: /^experimentează meditația$/i })), /\/ro\/heartfulness-practices\/?$/);
     });
 
     // ---------------- Explore meditation / story cards ----------------

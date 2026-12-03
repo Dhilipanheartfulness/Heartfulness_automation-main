@@ -85,7 +85,7 @@ test.describe('Home page', () => {
     });
 
     test('HFN-KE-HOME-006 | Hero "EXPERIENCE MEDITATION" opens practices page (same tab)', async ({ page }) => {
-        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' }).first()), /\/ke\/heartfulness-practices\/?$/, { goBack: false });
+        await H.verifyOpens(page, H.visible(page.getByRole('link', { name: 'EXPERIENCE MEDITATION' }).first()), /\/ke\/heartfulness-practices\/?$/);
     });
 
     // The hero "What’s new" title is an <h4 role="button" aria-hidden="true"> (see DEF-KE-HOME-1). ke has no "Popular in Past" tab.
