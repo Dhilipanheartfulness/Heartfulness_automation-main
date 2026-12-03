@@ -25,6 +25,19 @@ async function openPhoneSignIn(page) {
     await expect(page).toHaveURL(/hfnauth\.heartfulness\.org/, { timeout: 30000 });
 }
 
+// Auth page labels (hfnauth.heartfulness.org). Re-worded on 02/03-Dec-2026 ("Signin with Google" -> "Sign in with Google",
+// "Sign Up" -> "Sign up", "Email ID *" -> "Email ID", "Forgot Password?" -> "Forgot password?") - accept both spellings,
+// so a wording change alone does not fail the run; a control that is really gone still does.
+const LABEL = {
+    email: /^\s*Email ID\s*\*?\s*$/i,
+    forgot: /^\s*Forgot password\?\s*$/i,
+    google: /^\s*Sign ?in with Google\s*$/i,
+    apple: /^\s*Sign ?in with Apple\s*$/i,
+    phone: /^\s*Sign ?in with Phone( number)?\s*$/i,
+    signUp: /^\s*Sign ?up\s*$/i,
+};
+const control = (page, re) => page.getByText(re).filter({ visible: true }).first();
+
 const loginError = (page) => page.locator('#input-error, .kc-feedback-text, [id*="error"], .alert-error').filter({ visible: true }).first();
 
 test.describe('Sign In - e-mail', () => {
@@ -35,11 +48,12 @@ test.describe('Sign In - e-mail', () => {
 
     test('HFN-AUTH-002 | E-mail sign-in page shows all controls', async ({ page }) => {
         await openEmailSignIn(page);
-        await expect(page.getByText('Email ID *')).toBeVisible();
+        await expect(control(page, LABEL.email), 'Email ID label').toBeVisible();
+        await expect(page.locator('#username')).toBeVisible();
         await expect(page.locator('#password')).toBeVisible();
-        await expect(page.getByRole('link', { name: 'Forgot Password?' })).toBeVisible();
-        for (const l of ['Signin with Google', 'Signin with Phone', 'Signin with Apple', 'Sign Up']) {
-            await expect(page.getByText(l, { exact: true }).first()).toBeVisible();
+        await expect(page.getByRole('link', { name: LABEL.forgot })).toBeVisible();
+        for (const k of ['google', 'phone', 'apple', 'signUp']) {
+            await expect(control(page, LABEL[k]), `"${k}" option`).toBeVisible();
         }
     });
 
@@ -90,26 +104,26 @@ test.describe('Sign In - e-mail', () => {
 
     test('HFN-AUTH-009 | "Forgot Password?" opens the reset-password page', async ({ page }) => {
         await openEmailSignIn(page);
-        await page.getByRole('link', { name: 'Forgot Password?' }).click();
+        await page.getByRole('link', { name: LABEL.forgot }).click();
         await expect(page).toHaveURL(/hfnauth\.heartfulness\.org.*(reset|forgot)/i);
         await expect(page.locator('input[name="username"], #username, input[type="email"]').first()).toBeVisible();
     });
 
     test('HFN-AUTH-010 | "Sign Up" opens the registration page', async ({ page }) => {
         await openEmailSignIn(page);
-        await page.getByText('Sign Up', { exact: true }).first().click();
+        await control(page, LABEL.signUp).click();
         await expect(page).toHaveURL(/hfnauth\.heartfulness\.org.*(registration|register|signup)/i);
     });
 
     test('HFN-AUTH-011 | "Signin with Google" redirects to accounts.google.com', async ({ page }) => {
         await openEmailSignIn(page);
-        await page.getByText('Signin with Google', { exact: true }).first().click();
+        await control(page, LABEL.google).click();
         await expect(page).toHaveURL(/accounts\.google\.com/, { timeout: 30000 });
     });
 
     test('HFN-AUTH-012 | "Signin with Apple" redirects to appleid.apple.com', async ({ page }) => {
         await openEmailSignIn(page);
-        await page.getByText('Signin with Apple', { exact: true }).first().click();
+        await control(page, LABEL.apple).click();
         await expect(page).toHaveURL(/appleid\.apple\.com/, { timeout: 30000 });
     });
 });
@@ -119,7 +133,10 @@ test.describe('Sign In - phone', () => {
         await openPhoneSignIn(page);
         await expect(page.getByText('Phone number').first()).toBeVisible();
         await expect(page.getByText(/India \+91|\+91/).first()).toBeVisible();
-        await expect(page.getByText('Verification code').first()).toBeVisible();
+        await expect(page.locator('input[type="tel"]').first()).toBeVisible();
+        // Since 03-Dec-2026 the OTP is requested first ("Send OTP", sent via WhatsApp / SMS); older layout showed a
+        // "Verification code" field straight away - either one is the OTP step.
+        await expect(page.getByRole('button', { name: /Send OTP/i }).or(page.getByText('Verification code')).filter({ visible: true }).first()).toBeVisible();
     });
 
     test('HFN-AUTH-014 | Switching from phone back to e-mail sign-in works', async ({ page }) => {
