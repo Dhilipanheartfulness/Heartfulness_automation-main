@@ -22,6 +22,14 @@ async function showThoughts(page, dateRe, timeout = 30000) {
         await expect(first).toBeVisible({ timeout });
         return;
     } catch {
+        // Only the first days of a month can really be empty. Later in the month a missing list means the page
+        // loaded slowly (07-Dec-2026: ru fell back to November under load and the "defaults to current month"
+        // check failed), so reload once and wait again instead of switching to the previous month.
+        if (new Date().getDate() > 2) {
+            await page.reload({ waitUntil: 'domcontentloaded' });
+            await expect(first, 'the current month should list daily thoughts').toBeVisible({ timeout: timeout * 2 });
+            return;
+        }
         /* current month has no thoughts yet - use the previous month */
     }
     const combos = page.getByRole('combobox').filter({ visible: true });

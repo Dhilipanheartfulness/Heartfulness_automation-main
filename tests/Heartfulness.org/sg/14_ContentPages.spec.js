@@ -60,7 +60,8 @@ test.describe('One Beautiful Thought archive', () => {
             await box.press('Enter');
             await expect(page.getByText(OBT_DATE).first()).toBeVisible({ timeout: 5000 });
         }, 'search should list the matching thoughts').toPass({ timeout: 45000 });
-        await expect(page.getByText(word).first()).toBeVisible();
+        // the first listed thought must contain the word (a bare getByText(word) can hit a hidden header/menu copy first)
+        await expect(page.getByText(OBT_DATE).first().locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]')).toContainText(word);
     });
 
     test('HFN-SG-OBT-005 | SUBSCRIBE opens the One Beautiful Thought subscription (new tab)', async ({ page }) => {

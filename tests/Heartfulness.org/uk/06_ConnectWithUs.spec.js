@@ -15,7 +15,10 @@ const field = (page, name) => form(page).getByRole('textbox', { name: new RegExp
 const errors = async (page) => [...new Set((await form(page).locator('[id*="error"], [role="alert"]').filter({ visible: true }).allInnerTexts()).map((t) => t.trim()).filter(Boolean))];
 
 const REQUIRED = ['First name', 'Last name', 'Email', 'Phone', 'City', 'Postcode'];
-const INTERESTS = [/attended a Heartfulness workshop/, /attend a Heartfulness introductory session/, /contact a trainer and experience meditation/];
+const INTERESTS = [/attended a Heartfulness workshop/, /attend a Heartfulness introductory session/];
+// Removed from the live form on 07-Dec-2026 (the form now has 2 interests + over-18). Still checked when present;
+// when missing, the report carries a note instead of a failure.
+const OPTIONAL_INTERESTS = [/contact a trainer and experience meditation/];
 
 /** Block every request that could submit the form (the suite must never send data to production). */
 async function blockSubmissions(context, sent) {
@@ -46,6 +49,10 @@ test.describe('Connect With Us - form', () => {
         const f = form(page);
         for (const name of [...REQUIRED, 'Message']) await expect(f.getByText(new RegExp(`^${name}\\*?$`)).first(), name).toBeVisible();
         for (const i of INTERESTS) await expect(f.getByText(i).first()).toBeVisible();
+        for (const i of OPTIONAL_INTERESTS) {
+            if (await f.getByText(i).count()) await expect(f.getByText(i).first()).toBeVisible();
+            else test.info().annotations.push({ type: 'note', description: `Connect with us: interest option ${i.source} is no longer on the form (removed 07-Dec-2026)` });
+        }
         await expect(f.getByText(/I confirm I am over 18 years old/)).toBeVisible();
         await expect(page.getByRole('button', { name: /Select a country code/ }).first()).toBeVisible();
         await expect(submit(page)).toBeVisible();
@@ -142,7 +149,8 @@ test.describe('Connect With Us - form', () => {
     test('HFN-UK-CWU-019 | Interest checkboxes and the over-18 confirmation can be ticked and unticked', async ({ page }) => {
         const boxes = form(page).getByRole('checkbox');
         const n = await boxes.count();
-        expect(n, 'checkboxes').toBeGreaterThanOrEqual(4);
+        // one per interest option + the over-18 confirmation (the number of interests can change - see OPTIONAL_INTERESTS)
+        expect(n, 'checkboxes').toBeGreaterThanOrEqual(INTERESTS.length + 1);
         for (let i = 0; i < n; i++) {
             const b = boxes.nth(i);
             // a tick can be lost when the form redraws just after loading: retry each toggle

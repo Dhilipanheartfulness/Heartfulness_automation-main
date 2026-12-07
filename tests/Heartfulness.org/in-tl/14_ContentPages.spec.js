@@ -104,7 +104,8 @@ test.describe('One Beautiful Thought archive', () => {
             await expect.poll(() => page.getByText(OBT_DATE).count(), { timeout: 5000 }).toBeGreaterThan(0);
             expect(await page.getByText(OBT_DATE).count(), 'matching thoughts').toBeLessThanOrEqual(all);
         });
-        await expect(page.getByText(word).first()).toBeVisible();
+        // the first listed thought must contain the word (a bare getByText(word) can hit a hidden header/menu copy first)
+        await expect(page.getByText(OBT_DATE).first().locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]')).toContainText(word);
         await search('zzqqxx', async () => {
             await expect(page.getByText('రికార్డులు కనబడలేదు')).toBeVisible({ timeout: 5000 }); // "No records found"
         });

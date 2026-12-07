@@ -114,7 +114,9 @@ async function verifyNewTab(page, clickable, expectedUrl, { timeout = 30000, for
         // A new tab can briefly report about:blank before the navigation commits.
         const current = () => {
             const u = popup.url();
-            if (u && u !== 'about:blank') return u;
+            // chrome-error:// = the external site could not be reached from this network (e.g. vk.com is blocked here):
+            // the link still opened a tab to the right address, so judge it by the URL the tab was sent to.
+            if (u && u !== 'about:blank' && !u.startsWith('chrome-error://')) return u;
             return navUrls.find((n) => expectedUrl.test ? expectedUrl.test(n) : n.includes(expectedUrl)) || u;
         };
         await expect.poll(current, { timeout, message: 'new tab URL' }).toMatch(expectedUrl);

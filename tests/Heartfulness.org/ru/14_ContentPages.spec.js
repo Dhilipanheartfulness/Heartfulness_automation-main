@@ -16,12 +16,12 @@ const test = require('./helpers/flow').createFlow('HFN ru | 14 Content pages - O
 // The weekday word is machine-translated from the English abbreviation (Wed -> "Обвенчались", Sun -> "Солнце") -
 // DEF-RU-OBT-2 - so the date pattern accepts any Cyrillic word before the comma.
 const RU_MONTHS = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
-const OBT_DATE = new RegExp(`^[А-Яа-яЁё]{2,14}\\.?, (${RU_MONTHS.join('|')}) \\d{1,2}, \\d{4}$`, 'u');
-/** "Вт, Ноябрь 24, 2026" -> timestamp. */
+const OBT_DATE = new RegExp(`^[А-Яа-яЁё]{2,14}\\.?, (${RU_MONTHS.join('|')}) \\d{1,2}, \\d{4}$`, 'iu'); // case-insensitive: "Ноябрь" in Nov but "декабрь" in Dec-2026
+/** "Вт, Ноябрь 24, 2026" / "Пн, декабрь 7, 2026" -> timestamp. */
 function parseRuDate(s) {
     const m = s.trim().match(/^\S+, (\S+) (\d{1,2}), (\d{4})$/u);
     expect(m, `Russian OBT date "${s}"`).not.toBeNull();
-    return Date.UTC(+m[3], RU_MONTHS.indexOf(m[1]), +m[2]);
+    return Date.UTC(+m[3], RU_MONTHS.map((x) => x.toLowerCase()).indexOf(m[1].toLowerCase()), +m[2]);
 }
 /**
  * A search word taken from the newest thought on the page (the thoughts change daily, so the search must not
@@ -112,7 +112,8 @@ test.describe('One Beautiful Thought archive', () => {
             await expect.poll(() => page.getByText(OBT_DATE).count(), { timeout: 5000 }).toBeGreaterThan(0);
             expect(await page.getByText(OBT_DATE).count(), 'matching thoughts').toBeLessThanOrEqual(all);
         });
-        await expect(page.getByText(word).first()).toBeVisible();
+        // the first listed thought must contain the word (a bare getByText(word) can hit a hidden header/menu copy first)
+        await expect(page.getByText(OBT_DATE).first().locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]')).toContainText(word);
         await search('zzqqxx', async () => {
             await expect(page.getByText('Записи не найдены')).toBeVisible({ timeout: 5000 }); // "no records found"
         });

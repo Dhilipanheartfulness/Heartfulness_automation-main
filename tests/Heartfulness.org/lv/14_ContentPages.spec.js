@@ -10,12 +10,12 @@ const { showThoughts } = require('../_shared/obt');
 const test = require('./helpers/flow').createFlow('HFN lv | 14 Content pages - OBT, Ziedojumi, Centri, Joga, Legal');
 
 // Latvian thought dates, e.g. "Otr, novembris 24, 2026" / "Pkt., novembris 20, 2026"
-const OBT_DATE = /^[A-ZĀČĒĢĪĶĻŅŠŪŽ][a-zāčēģīķļņšūž]{1,4}\.?, [a-zāčēģīķļņšūž]+ \d{1,2}, \d{4}$/;
+const OBT_DATE = /^[a-zāčēģīķļņšūž]{2,5}\.?, [a-zāčēģīķļņšūž]+ \d{1,2}, \d{4}$/iu; // case-insensitive: the site changes capitalisation
 const LV_MONTHS = ['janvāris', 'februāris', 'marts', 'aprīlis', 'maijs', 'jūnijs', 'jūlijs', 'augusts', 'septembris', 'oktobris', 'novembris', 'decembris'];
 /** "Otr, novembris 24, 2026" -> timestamp */
 const parseLvDate = (s) => {
-    const m = s.match(/, ([a-zāčēģīķļņšūž]+) (\d{1,2}), (\d{4})$/);
-    return m ? new Date(Number(m[3]), LV_MONTHS.indexOf(m[1]), Number(m[2])).getTime() : NaN;
+    const m = s.match(/, ([a-zāčēģīķļņšūž]+) (\d{1,2}), (\d{4})$/iu);
+    return m ? new Date(Number(m[3]), LV_MONTHS.indexOf(m[1].toLowerCase()), Number(m[2])).getTime() : NaN;
 };
 
 /** A search word taken from the newest thought on the page (thoughts change daily): its longest real word. */
@@ -69,7 +69,8 @@ test.describe('One Beautiful Thought archive', () => {
             await box.press('Enter');
             await expect(page.getByText(OBT_DATE).first()).toBeVisible({ timeout: 5000 });
         }, 'search should list the matching thoughts').toPass({ timeout: 45000 });
-        await expect(page.getByText(word).first()).toBeVisible();
+        // the first listed thought must contain the word (a bare getByText(word) can hit a hidden header/menu copy first)
+        await expect(page.getByText(OBT_DATE).first().locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]')).toContainText(word);
     });
 
     test('HFN-LV-OBT-005 | "Abonēt" (subscribe) opens the One Beautiful Thought subscription (new tab)', async ({ page }) => {

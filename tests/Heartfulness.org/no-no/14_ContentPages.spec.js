@@ -20,7 +20,7 @@ async function wordFromLatestThought(page, dateRe) {
     return words.sort((a, b) => b.length - a.length)[0];
 }
 
-const OBT_DATE = /^(man|tir|ons|tor|fre|lør|søn), [A-Z][a-z]+ \d{1,2}, \d{4}$/; // e.g. "man, November 30, 2026"
+const OBT_DATE = /^(man|tir|ons|tor|fre|lør|søn), [A-ZÆØÅ][a-zæøå]+ \d{1,2}, \d{4}$/; // e.g. "man, November 30, 2026"
 
 test.describe('One Beautiful Thought archive', () => {
     test.beforeEach(async ({ page }) => { await H.openPage(page, 'one-beautiful-thought-archive/'); await showThoughts(page, OBT_DATE); });
@@ -33,7 +33,17 @@ test.describe('One Beautiful Thought archive', () => {
 
     test('HFN-NONO-OBT-002 | Today\'s thought is shown first (latest date at top)', async ({ page }) => {
         const dates = await page.getByText(OBT_DATE).allTextContents();
-        const parsed = dates.slice(0, 5).map((d) => Date.parse(d));
+        // month names can be Norwegian ("Desember", "Mai", "Oktober") or English: map the first 3 letters to a month number
+        const MON = ['jan', 'feb', 'mar', 'apr', 'mai', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'des'];
+        const EN = { may: 4, oct: 9, dec: 11 };
+        const parsed = dates.slice(0, 5).map((d) => {
+            const m = d.trim().match(/^\S+, (\S+) (\d{1,2}), (\d{4})$/u);
+            if (!m) return NaN;
+            const k = m[1].slice(0, 3).toLowerCase();
+            const mi = MON.includes(k) ? MON.indexOf(k) : (EN[k] ?? NaN);
+            return Date.UTC(+m[3], mi, +m[2]);
+        });
+        expect(parsed.every((t) => !Number.isNaN(t)), `dates parse: ${dates.slice(0, 5).join(' | ')}`).toBe(true);
         for (let i = 1; i < parsed.length; i++) expect(parsed[i - 1]).toBeGreaterThanOrEqual(parsed[i]);
     });
 
@@ -58,7 +68,8 @@ test.describe('One Beautiful Thought archive', () => {
             await box.press('Enter');
             await expect(page.getByText(OBT_DATE).first()).toBeVisible({ timeout: 5000 });
         }, 'search should list the matching thoughts').toPass({ timeout: 45000 });
-        await expect(page.getByText(word).first()).toBeVisible();
+        // the first listed thought must contain the word (a bare getByText(word) can hit a hidden header/menu copy first)
+        await expect(page.getByText(OBT_DATE).first().locator('xpath=ancestor::*[string-length(normalize-space(.)) > 60][1]')).toContainText(word);
     });
 
     test('HFN-NONO-OBT-005 | SUBSCRIBE opens the One Beautiful Thought subscription (new tab)', async ({ page }) => {

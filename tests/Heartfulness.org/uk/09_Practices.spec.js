@@ -77,7 +77,8 @@ test.describe('Personal Trainer', () => {
             inspect: async (tab) => {
                 // the sign-in page must render a login form - not a Keycloak error page
                 await expect(tab).toHaveTitle(/Sign in/i, { timeout: 30000 });
-                await expect(tab.getByText(/Signin with Email/i).first()).toBeVisible({ timeout: 30000 });
+                // the sign-in page wording changed from "Signin with Email" to "Sign in with Email" (since 02-Dec-2026; both spellings accepted)
+                await expect(tab.getByText(/Sign\s?in with Email/i).first()).toBeVisible({ timeout: 30000 });
                 await expect(tab.getByText(/invalid|expired|error/i).filter({ visible: true })).toHaveCount(0);
             },
         });
