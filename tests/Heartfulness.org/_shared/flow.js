@@ -259,9 +259,14 @@ async function saveDefectEvidence(page, testInfo, knownDefect) {
         const fs = require('fs');
         const path = require('path');
         const id = (String(knownDefect).match(/^DEF-[A-Z0-9-]+/) || [])[0];
-        const locale = (testInfo.file.replace(/\\/g, '/').match(/Heartfulness\.org\/([^/]+)\//) || [])[1];
-        if (!id || !locale || !page || page.isClosed()) return;
-        const dir = path.join(__dirname, '..', '..', '..', 'docs', 'Heartfulness.org', locale, 'Defect_Evidence');
+        const file_ = testInfo.file.replace(/\\/g, '/');
+        const locale = (file_.match(/Heartfulness\.org\/([^/]+)\//) || [])[1];
+        // other application suites that use this flow (tests/HFN_Books, tests/HFN_Schools, ...) -> docs/<project>/Defect_Evidence
+        const project = locale ? null : (file_.match(/\/tests\/([^/]+)\//) || [])[1];
+        if (!id || !(locale || project) || !page || page.isClosed()) return;
+        const dir = locale
+            ? path.join(__dirname, '..', '..', '..', 'docs', 'Heartfulness.org', locale, 'Defect_Evidence')
+            : path.join(__dirname, '..', '..', '..', 'docs', project, 'Defect_Evidence');
         const file = path.join(dir, `${id}.png`);
         if (fs.existsSync(file)) return;
         fs.mkdirSync(dir, { recursive: true });
