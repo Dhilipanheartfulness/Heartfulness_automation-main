@@ -138,6 +138,11 @@ test.describe('Header navigation', () => {
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'Events', exact: true })), /\/in-en\/events\/?$/, { heading: 'Events', goBack: false });
     });
 
+    // 360° icon (added to the header Dec 2026): only the redirection is checked - the tour itself is not tested
+    test('HFN-HDR-035 | 360° virtual tour icon opens the Virtual Tour page', async ({ page }) => {
+        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'Open 360° virtual tour' })), /\/in-en\/virtual-tour\/?$/, { heading: '360° Virtual Tour', goBack: false });
+    });
+
     test('HFN-HDR-015 | Donate link points to contributions portal (in-en)', async ({ page }) => {
         await H.verifyLink(page, H.visible(page.getByRole('link', { name: 'Donate', exact: true })), /contributions\.heartfulness\.org\/in-en/);
     });

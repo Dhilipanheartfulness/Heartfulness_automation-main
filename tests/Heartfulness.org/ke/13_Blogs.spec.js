@@ -5,7 +5,8 @@ const { expect } = require('@playwright/test');
 const H = require('./helpers/hfn');
 const test = require('./helpers/flow').createFlow('HFN ke | 13 Blogs - listing, search, pagination, post detail');
 
-const postLinks = (page) => page.locator('a[href*="/ke/"]').filter({ has: page.locator('img') }).filter({ visible: true });
+// blog cards only - not header links such as the 360 virtual-tour icon (added to the header Dec 2026)
+const postLinks = (page) => page.locator('a[href*="/ke/"]:not(header a):not([href*="virtual-tour"])').filter({ has: page.locator('img') }).filter({ visible: true });
 
 test.describe('Blogs listing', () => {
     test.beforeEach(async ({ page }) => { await H.openPage(page, 'heartfulness-blogs/'); });

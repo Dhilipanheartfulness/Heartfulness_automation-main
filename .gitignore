@@ -34,10 +34,16 @@ GetContent.js
 emailTemplate.json
 tests/*
 !tests/Heartfulness.org/
+!tests/HFN_Books/
+!tests/HFN_Schools/
+!tests/HFN_Gitopadesh/
 scripts/*
 !scripts/Heartfulness.org/
 docs/*
 !docs/Heartfulness.org/
+!docs/HFN_Books/
+!docs/HFN_Schools/
+!docs/HFN_Gitopadesh/
 data/*
 !data/Heartfulness.org/
 # old template workflow (runs every test in 3 browsers on every push) - replaced by hfn-regression.yml
@@ -57,3 +63,5 @@ data/Heartfulness.org/*/*.log
 # HFN chunked-run outputs and locale text-map scratch files
 data/Heartfulness.org/*/parts/
 data/Heartfulness.org/*/text-map*
+
+# HFN app suites (Books, Schools, Gitopadesh - 08-Dec-2026): tests + workbooks are pushed; run outputs (data/HFN_*) stay local

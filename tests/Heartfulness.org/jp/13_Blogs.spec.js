@@ -21,7 +21,8 @@ const T = {
 const exactText = (s) => new RegExp(`^\\s*${s}\\s*$`);
 const JP_POST = /\/jp\/[^/?#]+\/?$/i;
 
-const postLinks = (page) => page.locator('a[href*="/jp/"]').filter({ has: page.locator('img') }).filter({ visible: true });
+// blog cards only - not header links such as the 360 virtual-tour icon (added to the header Dec 2026)
+const postLinks = (page) => page.locator('a[href*="/jp/"]:not(header a):not([href*="virtual-tour"])').filter({ has: page.locator('img') }).filter({ visible: true });
 
 /** Search the listing; retried because the box only filters once the page has hydrated. */
 async function searchListing(page, text, assertion) {

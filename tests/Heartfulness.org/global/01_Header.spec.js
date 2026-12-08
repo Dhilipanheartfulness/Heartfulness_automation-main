@@ -138,6 +138,11 @@ test.describe('Header navigation', () => {
         await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'Events', exact: true })), /\/global\/events\/?$/, { heading: 'Events', goBack: false });
     });
 
+    // 360° icon (added to the header Dec 2026): only the redirection is checked - the tour itself is not tested
+    test('HFN-GLOBAL-HDR-035 | 360° virtual tour icon opens the Virtual Tour page', async ({ page }) => {
+        await H.verifySameTab(page, H.visible(page.getByRole('link', { name: 'Open 360° virtual tour' })), /\/global\/virtual-tour\/?$/, { heading: '360° Virtual Tour', goBack: false });
+    });
+
     test('HFN-GLOBAL-HDR-015 | Donate opens a global donation page (not the Indian in-en portal) [DEF-GLOBAL-HDR-1]', async ({ page }) => {
         H.knownDefect(test, 'DEF-GLOBAL-HDR-1', 'Donate (header + footer) goes to donations.heartfulness.org, which lands on the Indian English contributions portal contributions.heartfulness.org/in-en - global visitors get the India donation page');
         await H.verifyLink(page, H.visible(page.getByRole('link', { name: 'Donate', exact: true })), /contributions\.heartfulness\.org\/(?!in-en)/);
