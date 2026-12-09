@@ -69,7 +69,7 @@ test.describe('Registration (real, staging)', () => {
     test(T('WMD-REG-006'), async ({ page }) => {
         const email = W.testEmail('upper').toUpperCase();
         await W.openHome(page);
-        H.knownDefect(test, ...KD('DEF-WMD-EMAIL-1'));
+        // DEF-WMD-EMAIL-1 fixed 2026-12-09
         const r = await W.register(page, W.mainForm(page), { name: W.testName(), email });
         expect(r.text, 'no technical error').not.toMatch(C.MSG.serverError);
         expect(r.status, `HTTP status (${r.body.slice(0, 150)})`).toBe(201);

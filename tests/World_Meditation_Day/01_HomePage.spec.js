@@ -59,7 +59,10 @@ test.describe('Home page', () => {
     });
 
     test(T('WMD-HOME-006'), async ({ page }) => {
-        const link = page.getByRole('link', { name: 'Take the Pledge' }).filter({ visible: true }).first();
+        // the button of the Global Kindness Season section (the sticky bar has its own: WMD-HOME-014)
+        const sec = page.locator('section').filter({ hasText: 'From Inner Stillness to Kindness in Action' }).first();
+        const link = sec.getByRole('link', { name: 'Take the Pledge' }).first();
+        await link.scrollIntoViewIfNeeded();
         await expect(link).toHaveAttribute('target', '_blank');
         await H.verifyNewTab(page, link, /df6nlxn40qi0v\.amplifyapp\.com|pledge/i, { timeout: 45000 });
         expect(page.url()).toMatch(/\/en\/?$/);
@@ -99,23 +102,70 @@ test.describe('Home page', () => {
     });
 
     test(T('WMD-HOME-011'), async ({ page }) => {
-        await page.getByRole('button', { name: /Register for free/i }).first().click();
+        const hero = page.getByRole('button', { name: /Register for free/i }).first();
         const pop = W.popup(page);
+        // close button (fixed: DEF-WMD-MODAL-1)
+        await hero.click();
         await expect(pop).toBeVisible();
-        H.knownDefect(test, ...KD('DEF-WMD-MODAL-1'));
+        const close = page.getByRole('button', { name: /Close registration form/i }).first();
+        await expect(close, 'close button on the pop-up').toBeVisible();
+        await close.click();
+        await expect(pop, 'closed by the close button').toBeHidden({ timeout: 5000 });
+        // Escape
+        await hero.click();
+        await expect(pop).toBeVisible();
         await page.keyboard.press('Escape');
-        await page.mouse.click(5, 5); // the dark background
-        const close = pop.getByRole('button', { name: /close|×|✕/i });
-        if (await close.count()) await close.first().click();
-        await expect(pop, 'pop-up closed').toBeHidden({ timeout: 3000 });
+        if (await pop.isVisible()) await close.click(); // Escape is a nice-to-have: the close button is the requirement
+        await expect(pop).toBeHidden({ timeout: 5000 });
     });
 
     test(T('WMD-HOME-012'), async ({ page }) => {
         const errors = W.trackErrors(page);
         await W.openHome(page);
         await page.waitForTimeout(4000);
-        H.knownDefect(test, ...KD('DEF-WMD-JS-1'));
+        // DEF-WMD-JS-1 fixed 2026-12-09
         expect(errors, 'JavaScript errors / failed site requests').toEqual([]);
+    });
+});
+
+// Sticky bottom bar (appears after scrolling past the hero): Register for free + Take the Pledge.
+// Only the buttons are checked - the pledge site itself is not tested (user's decision).
+const stickyBar = (page) => page.getByRole('link', { name: 'Take the Pledge' }).locator('xpath=ancestor::div[contains(@class,"sticky")][1]').first();
+async function showStickyBar(page) {
+    await page.mouse.wheel(0, 1500);
+    const bar = stickyBar(page);
+    await expect(bar, 'sticky bar shown after scrolling').toBeVisible({ timeout: 10000 });
+    return bar;
+}
+
+test.describe('Sticky bar - Register and Take the Pledge', () => {
+    test.beforeEach(async ({ page }) => { await W.openHome(page); });
+
+    test(T('WMD-HOME-013'), async ({ page }) => {
+        await expect(stickyBar(page), 'no sticky bar at the top of the page').toBeHidden();
+        const bar = await showStickyBar(page);
+        await expect(bar).toContainText('World Meditation Day');
+        await expect(bar).toContainText(/Join The Global Meditation For Peace On Dec 21, 2026/i);
+        await expect(bar.getByText(/^Register for free$/i).first(), 'Register for free').toBeVisible();
+        await expect(bar.getByRole('link', { name: 'Take the Pledge' }), 'Take the Pledge').toBeVisible();
+    });
+
+    test(T('WMD-HOME-014'), async ({ page }) => {
+        const bar = await showStickyBar(page);
+        const link = bar.getByRole('link', { name: 'Take the Pledge' });
+        await expect(link).toHaveAttribute('target', '_blank');
+        await H.verifyNewTab(page, link, /df6nlxn40qi0v\.amplifyapp\.com|pledge/i, { timeout: 45000 }); // URL only, tab closed
+        expect(page.url(), 'the home page stays open').toMatch(/\/en\/?$/);
+    });
+
+    test(T('WMD-HOME-015'), async ({ page }) => {
+        const bar = await showStickyBar(page);
+        await bar.getByText(/^Register for free$/i).first().click();
+        const pop = W.popup(page);
+        await expect(pop, 'registration pop-up').toBeVisible({ timeout: 10000 });
+        await expect(pop.locator('input[name="firstName"]')).toBeVisible();
+        await page.getByRole('button', { name: /Close registration form/i }).first().click();
+        await expect(pop).toBeHidden({ timeout: 5000 });
     });
 });
 

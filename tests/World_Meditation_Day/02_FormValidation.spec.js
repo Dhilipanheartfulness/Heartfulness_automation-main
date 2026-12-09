@@ -91,11 +91,16 @@ test.describe('Registration form - fields and the Email or WhatsApp rule', () =>
     });
 
     test(T('WMD-FRM-008'), async ({ page }) => {
-        const { form } = await openBlocked(page);
+        const { form, sent } = await openBlocked(page);
         await W.fill(form, { name: 'Qa Tester', phone: PHONE });
-        await W.submit(form);
+        await page.waitForTimeout(500);
         expect(await W.formMessage(form), 'WhatsApp alone satisfies the rule').not.toContain(C.MSG.emailOrPhone);
         expect(await W.formMessage(form)).not.toContain(C.MSG.badPhone);
+        // a WhatsApp number must be verified first: Register waits for the OTP (Get OTP -> OTP box + Verify OTP)
+        await expect(W.registerBtn(form), 'Register waits for the OTP verification').toBeDisabled();
+        await W.getOtpBtn(form).click();
+        await expect(form.getByRole('button', { name: /Verify OTP/i }), 'OTP box with Verify OTP').toBeVisible({ timeout: 15000 });
+        expect(W.registrations(sent), 'nothing registered before the OTP is verified').toEqual([]);
     });
 
     test(T('WMD-FRM-009'), async ({ page }) => {
@@ -159,10 +164,10 @@ test.describe('Registration form - WhatsApp number and OTP', () => {
     test(T('WMD-OTP-002'), async ({ page }) => {
         const { form, sent } = await openBlocked(page);
         await W.fill(form, { name: 'Qa Tester', phone: '123' });
+        await expect(W.registerBtn(form), 'Register disabled for an incomplete number').toBeDisabled();
         await W.getOtpBtn(form).click();
         await expect(form).toContainText(C.MSG.phone10);
-        await W.submit(form);
-        await expect(form).toContainText(C.MSG.badPhone);
+        await expect(form.getByRole('button', { name: /Verify OTP/i }), 'no OTP box for a short number').toHaveCount(0);
         expect(sent, 'nothing sent').toEqual([]);
     });
 
@@ -188,9 +193,12 @@ test.describe('Registration form - WhatsApp number and OTP', () => {
     test(T('WMD-OTP-005'), async ({ page }) => {
         const { form, sent } = await openBlocked(page);
         await W.fill(form, { name: 'Qa Tester', phone: PHONE });
-        H.knownDefect(test, ...KD('DEF-WMD-OTP-1'));
-        await W.submit(form);
-        expect(W.registrations(sent).map((r) => r.mobile), 'registration sent with an UNVERIFIED number (intercepted)').toEqual([]);
+        await expect(W.registerBtn(form), 'Register blocked for an UNVERIFIED WhatsApp number').toBeDisabled();
+        await W.fill(form, { email: W.testEmail('otp5') });
+        await expect(W.registerBtn(form), 'still blocked when an e-mail is added (the number must be verified or removed)').toBeDisabled();
+        await W.registerBtn(form).click({ force: true, timeout: 5000 }).catch(() => {});
+        await page.waitForTimeout(1500);
+        expect(W.registrations(sent).map((r) => r.mobile), 'no registration with an unverified number (intercepted)').toEqual([]);
     });
 
     test(T('WMD-OTP-006'), async ({ page }) => {
@@ -204,7 +212,8 @@ test.describe('Registration form - WhatsApp number and OTP', () => {
         await W.typePhone(form, '2015550123');
         expect((await W.tel(form).inputValue()).replace(/\D/g, '')).toBe('12015550123');
         await W.fill(form, { name: 'Qa Tester' });
-        await W.submit(form);
+        await W.getOtpBtn(form).click(); // send-OTP call intercepted: no message is sent
+        await expect(form.getByRole('button', { name: /Verify OTP/i }), 'US number accepted - OTP box shown').toBeVisible({ timeout: 15000 });
         expect(await W.formMessage(form)).not.toMatch(/invalid|10 Digit/i);
     });
 });
