@@ -90,6 +90,8 @@
     "report:hfn-gitopadesh": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Gitopadesh data/HFN_Gitopadesh/parts",
     "test:wmd": "playwright test tests/World_Meditation_Day --project=chromium --workers=2 --retries=1",
     "report:wmd": "python scripts/Heartfulness.org/build_app_reports.py tests/World_Meditation_Day data/World_Meditation_Day/results.json",
+    "test:hfn-heartspot": "playwright test tests/HFN_Heartspot --project=chromium --workers=4 --retries=1",
+    "report:hfn-heartspot": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Heartspot data/HFN_Heartspot/results.json",
     "test:hfn-magazine": "playwright test tests/HFN_Magazine --project=chromium --workers=4 --retries=1",
     "report:hfn-magazine": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Magazine data/HFN_Magazine/parts"
   }
