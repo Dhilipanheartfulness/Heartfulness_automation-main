@@ -92,6 +92,14 @@
     "report:wmd": "python scripts/Heartfulness.org/build_app_reports.py tests/World_Meditation_Day data/World_Meditation_Day/results.json",
     "test:hfn-heartspot": "playwright test tests/HFN_Heartspot --project=chromium --workers=4 --retries=1",
     "report:hfn-heartspot": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Heartspot data/HFN_Heartspot/results.json",
+    "test:hfn-thw": "playwright test tests/HFN_The_Heartfulness_Way --project=chromium --workers=4 --retries=1",
+    "report:hfn-thw": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_The_Heartfulness_Way data/HFN_The_Heartfulness_Way/results.json",
+    "test:his-kanha": "playwright test tests/HIS_Kanha --project=chromium --workers=4 --retries=1",
+    "report:his-kanha": "python scripts/Heartfulness.org/build_app_reports.py tests/HIS_Kanha data/HIS_Kanha/results.json",
+    "test:his-tiruppur": "playwright test tests/HIS_Tiruppur --project=chromium --workers=4 --retries=1",
+    "report:his-tiruppur": "python scripts/Heartfulness.org/build_app_reports.py tests/HIS_Tiruppur data/HIS_Tiruppur/results.json",
+    "test:his-thumkunta": "playwright test tests/HIS_Thumkunta --project=chromium --workers=4 --retries=1",
+    "report:his-thumkunta": "python scripts/Heartfulness.org/build_app_reports.py tests/HIS_Thumkunta data/HIS_Thumkunta/results.json",
     "test:hfn-magazine": "playwright test tests/HFN_Magazine --project=chromium --workers=4 --retries=1",
     "report:hfn-magazine": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Magazine data/HFN_Magazine/parts"
   }

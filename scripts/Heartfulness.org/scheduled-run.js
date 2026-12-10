@@ -9,7 +9,7 @@
  *   node scripts/Heartfulness.org/scheduled-run.js --plan uk --no-mail
  *
  * Plans: auto = in-en every day + the weekly locales (in-hi in-mr in-tl jp sg uk lv si ru ro no-en ke no-no global us ua hr)
- *        and the weekly application suites (HFN_Books, HFN_Schools, HFN_Gitopadesh, World_Meditation_Day) on Mondays | daily = in-en | weekly | everything | a,b,c
+ *        and the weekly application suites (HFN_Books, HFN_Schools, HFN_Gitopadesh, World_Meditation_Day, HIS_Kanha, HIS_Tiruppur, HIS_Thumkunta) on Mondays | daily = in-en | weekly | everything | a,b,c
  *        (a list can mix locales and application suites, e.g. --plan HFN_Books,HFN_Schools)
  * Application suites live in tests/<Project>/ (not under tests/Heartfulness.org): results data/<Project>/results.json,
  * workbooks docs/<Project>/<Project>_Test_Scenarios|Manual_Test_Cases|Issue_Log.xlsx (scripts/Heartfulness.org/build_app_reports.py).
@@ -34,7 +34,8 @@ require('dotenv').config({ path: path.join(ROOT, '.env') });
 const DAILY = ['in-en'];
 const WEEKLY = ['in-hi', 'in-mr', 'in-tl', 'jp', 'sg', 'uk', 'lv', 'si', 'ru', 'ro', 'no-en', 'ke', 'no-no', 'global', 'us', 'ua', 'hr'];
 // application suites in tests/<Project>/ - run weekly with the locales; workers as in their npm scripts (test:hfn-books / test:hfn-schools)
-const APPS = { HFN_Books: { workers: 2 }, HFN_Schools: { workers: 2 }, HFN_Gitopadesh: { workers: 4 }, World_Meditation_Day: { workers: 2 } };
+const APPS = { HFN_Books: { workers: 2 }, HFN_Schools: { workers: 2 }, HFN_Gitopadesh: { workers: 4 }, World_Meditation_Day: { workers: 2 },
+    HIS_Kanha: { workers: 3 }, HIS_Tiruppur: { workers: 3 }, HIS_Thumkunta: { workers: 3 } };
 const WEEKLY_APPS = Object.keys(APPS);
 const MAX_WORKERS = {}; // per-locale cap, e.g. { uk: 2 } if a locale runs out of memory (uk passed at 4 on 23-Nov-2026)
 
@@ -127,7 +128,7 @@ run('python scripts/Heartfulness.org/build_hfn_manual_cases.py', {}, 15);
 
 // ---------- e-mail ----------
 const mins = Math.round((Date.now() - started) / 60000);
-const note = `Local scheduled run on ${process.env.COMPUTERNAME || 'this PC'} - ${mins} min. Excel sheets: ${path.join(ROOT, 'docs', 'Heartfulness.org')}\\<locale>\\${list.some(isApp) ? ` and ${path.join(ROOT, 'docs')}\\<HFN_Books|HFN_Schools|HFN_Gitopadesh|World_Meditation_Day>\\` : ''} | log: ${LOG}`;
+const note = `Local scheduled run on ${process.env.COMPUTERNAME || 'this PC'} - ${mins} min. Excel sheets: ${path.join(ROOT, 'docs', 'Heartfulness.org')}\\<locale>\\${list.some(isApp) ? ` and ${path.join(ROOT, 'docs')}\\<HFN_Books|HFN_Schools|HFN_Gitopadesh|World_Meditation_Day|HIS_Kanha|HIS_Tiruppur|HIS_Thumkunta>\\` : ''} | log: ${LOG}`;
 const html = path.join(SUMMARY_DIR, 'mail.html');
 fs.mkdirSync(SUMMARY_DIR, { recursive: true });
 const r = spawnSync('node', ['scripts/Heartfulness.org/ci-summary.js', 'email', SUMMARY_DIR, note, html], { cwd: ROOT, encoding: 'utf8' });

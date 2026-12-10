@@ -40,6 +40,10 @@ tests/*
 !tests/World_Meditation_Day/
 !tests/HFN_Magazine/
 !tests/HFN_Heartspot/
+!tests/HFN_The_Heartfulness_Way/
+!tests/HIS_Kanha/
+!tests/HIS_Tiruppur/
+!tests/HIS_Thumkunta/
 scripts/*
 !scripts/Heartfulness.org/
 docs/*
@@ -50,6 +54,10 @@ docs/*
 !docs/World_Meditation_Day/
 !docs/HFN_Magazine/
 !docs/HFN_Heartspot/
+!docs/HFN_The_Heartfulness_Way/
+!docs/HIS_Kanha/
+!docs/HIS_Tiruppur/
+!docs/HIS_Thumkunta/
 data/*
 !data/Heartfulness.org/
 # old template workflow (runs every test in 3 browsers on every push) - replaced by hfn-regression.yml
