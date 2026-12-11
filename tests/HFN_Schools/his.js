@@ -1,8 +1,8 @@
 // Helpers for the HFN Schools / Heartfulness International School suite (https://staging.his.edu.in).
-// Re-uses the shared Heartfulness.org helpers and the HFN_Books link / PDF helpers.
+// Re-uses the shared Heartfulness.org helpers and the shared link / PDF helpers (_shared/link_helpers.js).
 const { expect } = require('@playwright/test');
 const H = require('../Heartfulness.org/_shared/hfn');
-const BK = require('../HFN_Books/books');
+const BK = require('../Heartfulness.org/_shared/link_helpers');
 const C = require('./catalogue');
 
 /** Close the admission pop-up (shown on the home page) if it is open. Never throws. */

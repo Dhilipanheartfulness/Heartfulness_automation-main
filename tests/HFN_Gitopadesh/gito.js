@@ -2,7 +2,7 @@
 // Probed on awsstaging 07-Dec-2026 - see catalogue.js for the agreed scope.
 const { expect } = require('@playwright/test');
 const H = require('../Heartfulness.org/_shared/hfn');
-const BK = require('../HFN_Books/books');
+const BK = require('../Heartfulness.org/_shared/link_helpers');
 const C = require('./catalogue');
 
 // ------------------------------------------------------------------ test data

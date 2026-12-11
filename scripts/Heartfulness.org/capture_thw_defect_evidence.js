@@ -1,14 +1,14 @@
-// Screenshots for the "The Heartfulness Way" Issue Log: docs/HFN_The_Heartfulness_Way/Defect_Evidence/<DEF-id>.png
+// Screenshots for the "The Heartfulness Way" Issue Log: docs/Books/Defect_Evidence/<DEF-id>.png
 // Nothing is bought or shared (navigator.share is recorded). Each screenshot carries a red banner with the defect;
 // facts that are not visible on screen (links, network, meta tags) are shown in a box drawn on the page.
 // Run: node scripts/Heartfulness.org/capture_thw_defect_evidence.js
 const path = require('path');
 const fs = require('fs');
 const { chromium } = require('@playwright/test');
-const B = require('../../tests/HFN_The_Heartfulness_Way/thw');
+const B = require('../../tests/Books/the-heartfulness-way/thw');
 const { C } = B;
 
-const OUT = path.join(__dirname, '..', '..', 'docs', 'HFN_The_Heartfulness_Way', 'Defect_Evidence');
+const OUT = path.join(__dirname, '..', '..', 'docs', 'Books', 'Defect_Evidence');
 fs.mkdirSync(OUT, { recursive: true });
 const title = (id) => C.defects.find((d) => d.id === id).title;
 

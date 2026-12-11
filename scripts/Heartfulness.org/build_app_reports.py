@@ -8,7 +8,7 @@ as the Heartfulness.org locale suites:
 
 Usage:
     python scripts/Heartfulness.org/build_app_reports.py <suite dir> <results.json>[,more.json ...]
-    e.g. python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Books data/HFN_Books/results.json
+    e.g. python scripts/Heartfulness.org/build_app_reports.py tests/Books data/Books/results.json
 
 The catalogue (scenario details, defects, observations, field validations) lives in <suite dir>/catalogue.js -
 the SAME file the specs read their titles and known-defect texts from, so code and workbooks never drift.
