@@ -90,6 +90,8 @@ DEFECTS = [
      '1. Open /global/masterclass/\n2. Run HFN-GLOBAL-MC-018 (or check by hand as described)', 'Correct behaviour (see summary)', 'Garbled invalid-name message ("valid Enter your Name")', 'HFN-GLOBAL-MC-018'),
     ('DEF-GLOBAL-MC-3', 'Low', 'Masterclass', BASE + 'masterclass/', 'Label typo "Enter you Email" on Masterclass forms',
      '1. Open /global/masterclass/\n2. Run HFN-GLOBAL-MC-019 (or check by hand as described)', 'Correct behaviour (see summary)', 'Label typo "Enter you Email"', 'HFN-GLOBAL-MC-019'),
+    ('DEF-GLOBAL-HOM-1', 'Medium', 'Home / Heartfulness stories', BASE, 'Heartfulness stories: the Guy Shahar and Akshay Nagpal videos are uncompressed ~52 MB .mov files (Guy_Shaher_23cb98806a.mov, Akshay_623ed98f11.mov, served as binary/octet-stream) - very slow to start and keep buffering (Guy: 1.6 s played after 6 s; Akshay: 6.6 s in 20 s). The other 4 story videos are 3-13 MB MP4s and play smoothly. Fix: convert both to compressed MP4 (H.264) in the CMS.',
+     '1. Open the home page\n2. Heartfulness stories: go to Guy Shahar (slide 5) / Akshay Nagpal (slide 6)\n3. Play the video', 'The video starts within a few seconds and plays smoothly', 'Long wait before it starts, then keeps buffering', 'HFN-GLOBAL-HOME-033 HFN-GLOBAL-HOME-034'),
 ]
 
 # Issue-log tracker fields per defect: ID -> (title, priority, category, suggested fix).

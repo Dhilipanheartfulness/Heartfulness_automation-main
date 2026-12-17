@@ -438,6 +438,8 @@ DEFECTS = [
     ('OBS-04', 'Info', 'Broken links', '-', 'Some partner sites block bots (LinkedIn 999/403, Facebook 400, heartfulnessinstitute.org 403, sciencedirect 403) - excluded from link audit; check manually', '-', '-', '-', 'HFN-BRK-001'),
     ('OBS-05', 'Low', 'Events', BASE + 'events/', '"Clear Filters" button accessible name is "FILTER" (does not match visible label - WCAG 2.5.3)', 'Inspect accessibility tree', 'Name contains "Clear Filters"', '"FILTER"', 'HFN-EVT-009'),
     ('OBS-06', 'Info', 'Amazon links', '-', 'Two Amazon book links in blogs return 404 (Heartfulness Way, Designing Destiny listings)', '-', '-', '404', 'crawl'),
+    ('DEF-026', 'Medium', 'Home / Heartfulness stories', BASE, 'Heartfulness stories: the Guy Shahar and Akshay Nagpal videos are uncompressed ~52 MB .mov files (Guy_Shaher_23cb98806a.mov, Akshay_623ed98f11.mov, served as binary/octet-stream) - very slow to start and keep buffering (Guy: 1.6 s played after 6 s; Akshay: 6.6 s in 20 s). The other 4 story videos are 3-13 MB MP4s and play smoothly. Fix: convert both to compressed MP4 (H.264) in the CMS.',
+     '1. Open the home page\n2. Heartfulness stories: go to Guy Shahar (slide 5) / Akshay Nagpal (slide 6)\n3. Play the video', 'The video starts within a few seconds and plays smoothly', 'Long wait before it starts, then keeps buffering', 'HFN-HOME-033 HFN-HOME-034'),
 ]
 
 EXISTING = [

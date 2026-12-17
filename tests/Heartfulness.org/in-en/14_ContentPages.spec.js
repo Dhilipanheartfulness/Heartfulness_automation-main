@@ -133,6 +133,10 @@ test.describe('Celebrations', () => {
     });
 
     test('HFN-CEL-004 | "How to reach" accordions expand (Road, Car, Bus, Train, Air)', async ({ page }) => {
+        test.setTimeout(240000); // /celebrations hydrates only ~25-30 s after it appears (more on a busy PC)
+        // The page loads many large images before its scripts: the accordions only respond ~25-30 s after the
+        // page appears (2026-12-15). Wait for them to be live (React hydrated) before clicking.
+        await H.waitForHydration(page, 'button[aria-expanded]', 70000);
         for (const t of ['By Road', 'By Car', 'By Bus', 'By Train', 'By Air']) {
             const b = page.locator('button[aria-expanded]').filter({ hasText: new RegExp(`^\\s*${t}\\s*$`) }).first();
             await H.expandAccordion(b);
@@ -152,6 +156,8 @@ test.describe('Celebrations', () => {
     });
 
     test('HFN-CEL-006 | Venue map links open Google Maps (new tab)', async ({ page }) => {
+        test.setTimeout(240000); // slow-hydrating page (see CEL-004)
+        await H.waitForHydration(page, 'button[aria-expanded]', 70000);
         // The venue links sit in an auto-rotating carousel: a click on a slide that is sliding away opens
         // nothing. Click the link on the slide that is SHOWN (move the carousel with its arrow if needed) and
         // retry when no tab opens.

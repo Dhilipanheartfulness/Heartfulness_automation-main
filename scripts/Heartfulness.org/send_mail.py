@@ -11,6 +11,16 @@ import sys
 import time
 from email.message import EmailMessage
 
+# HOLD: while logs/scheduled/HOLD_MAIL exists the mail is not sent; its subject/body/attachments are saved to
+# logs/scheduled/held-mail.json so a later step can merge more suites into the same report (used 2026-12-15).
+_hold = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "logs", "scheduled", "HOLD_MAIL")
+if os.path.exists(_hold):
+    import json
+    with open(os.path.join(os.path.dirname(_hold), "held-mail.json"), "w", encoding="utf-8") as f:
+        json.dump({k: os.environ.get(k, "") for k in ("MAIL_SUBJECT", "MAIL_HTML", "MAIL_ATTACH")}, f, indent=1)
+    print("send_mail: HOLD_MAIL present - e-mail held (logs/scheduled/held-mail.json), not sent")
+    sys.exit(0)
+
 user = os.environ.get("GMAIL_USER", "").strip()
 password = os.environ.get("GMAIL_APP_PASSWORD", "").strip().replace(" ", "")
 to = [a.strip() for a in os.environ.get("MAIL_TO", user).split(",") if a.strip()]

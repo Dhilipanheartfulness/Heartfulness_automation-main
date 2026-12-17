@@ -317,7 +317,43 @@ const money = (n, currency) => (currency === 'INR' ? '₹' + Number(n).toLocaleS
 // ------------------------------------------------------------------ Mailinator (public inbox)
 const SUBJECT = /Registration Confirmation for Gitopadesh course/i;
 
-/** Open the public inbox in a new tab; returns the confirmation mail text, or null when none arrived within `wait` ms. */
+/**
+ * The text of the mail in an inbox row. Read straight from Mailinator's message data (fetch_public?msgid=<row id>,
+ * the same request its viewer makes), because the viewer itself sometimes stays blank. Falls back to the viewer.
+ */
+async function mailText(p, row) {
+    const id = String(await row.getAttribute('id')).replace(/^row_/, '');
+    for (let tryNo = 1; tryNo <= 3; tryNo++) {
+        const res = await p.request.get(`https://www.mailinator.com/fetch_public?msgid=${encodeURIComponent(id)}`, { timeout: 30000 }).catch(() => null);
+        const json = res && res.ok() ? await res.json().catch(() => null) : null;
+        const part = ((json && json.data && json.data.parts) || []).find((x) => /text\/(html|plain)/i.test(JSON.stringify(x.headers || {})) && /\w/.test(x.body || '') && x.body !== 'attachment removed');
+        if (part) {
+            const text = await p.evaluate((html) => {
+                const d = new DOMParser().parseFromString(html, 'text/html');
+                d.querySelectorAll('br, p, div, tr, li, h1, h2, h3, td').forEach((el) => el.append(' '));
+                return d.body ? d.body.textContent : html;
+            }, part.body);
+            if (/\w/.test(text)) return text.replace(/\s+/g, ' ');
+        }
+        await p.waitForTimeout(5000);
+    }
+    // fallback: Mailinator's viewer (reload and open the mail again when it stays blank)
+    await row.click();
+    const body = p.frameLocator('#html_msg_body').locator('body');
+    for (let tryNo = 1; ; tryNo++) {
+        if (await expect(body).toContainText(/\w/, { timeout: 30000 }).then(() => true, () => false)) break;
+        if (tryNo >= 3) await expect(body, 'Mailinator message body').toContainText(/\w/, { timeout: 5000 });
+        await p.reload({ waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+        await p.locator('tr[id^="row_"]').filter({ hasText: SUBJECT }).first().click({ timeout: 30000 }).catch(() => {});
+    }
+    return (await body.innerText()).replace(/\s+/g, ' ');
+}
+
+/**
+ * Open the public inbox in a new tab; returns the confirmation mail text, or null when none arrived within `wait` ms
+ * (wait 0 = one look). Mailinator fills the inbox list over a websocket some seconds AFTER the page loads, so each
+ * look gives the list 30 s to appear.
+ */
 async function confirmationMail(context, email, { wait = 240000 } = {}) {
     const inbox = email.split('@')[0];
     const p = await context.newPage();
@@ -325,13 +361,8 @@ async function confirmationMail(context, email, { wait = 240000 } = {}) {
         const deadline = Date.now() + wait;
         for (;;) {
             await p.goto(`https://www.mailinator.com/v4/public/inboxes.jsp?to=${inbox}`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
-            const row = p.getByText(SUBJECT).first();
-            if (await row.waitFor({ timeout: 15000 }).then(() => true, () => false)) {
-                await row.click();
-                const body = p.frameLocator('#html_msg_body').locator('body');
-                await expect(body).toContainText(/\w/, { timeout: 30000 });
-                return (await body.innerText()).replace(/\s+/g, ' ');
-            }
+            const row = p.locator('tr[id^="row_"]').filter({ hasText: SUBJECT }).first();
+            if (await row.waitFor({ timeout: 30000 }).then(() => true, () => false)) return await mailText(p, row);
             if (Date.now() > deadline) return null;
             await p.waitForTimeout(10000);
         }

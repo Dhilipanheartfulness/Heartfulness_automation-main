@@ -184,7 +184,6 @@ test.describe('Home page', () => {
     });
 
     test('HFN-JP-HOME-044 | Volunteer call-to-action heading is spelled correctly [DEF-JP-HOM-2]', async ({ page }) => {
-        H.knownDefect(test, 'DEF-JP-HOM-2', 'Home volunteer heading reads "Heartfulnessスで ボランティアをする" - the stray "ス" makes it "Heartfulness-su de"; it should read "Heartfulnessで ボランティアをする"');
         await expect(page.getByRole('heading', { name: VOLUNTEER_HEADING })).toHaveCount(0);
     });
 

@@ -101,6 +101,8 @@ DEFECTS = [
      '1. iPhone 13 viewport\n2. Open events, inspect the फिल्टर toggle', 'Accessible name फिल्टर / FILTERS', 'Accessible name SEARCH', 'HFN-HI-RSP-036'),
     ('DEF-HI-RSP-3', 'High', 'Responsive / Masterclass', BASE + 'masterclass/', 'Masterclass on mobile: the schedule section is empty - the 3-day schedule with the language video lists is desktop-only and has no mobile version, so phone users cannot open any masterclass video (in-en / in-mr show it on mobile)',
      '1. iPhone 13 viewport\n2. Open /in-hi/masterclass/\n3. Scroll to the schedule', 'Schedule with the language video lists', 'Empty section', 'HFN-HI-RSP-037'),
+    ('DEF-HI-HOM-4', 'Medium', 'Home / Heartfulness stories', BASE, 'Heartfulness stories: the Guy Shahar and Akshay Nagpal videos are uncompressed ~52 MB .mov files (Guy_Shaher_23cb98806a.mov, Akshay_623ed98f11.mov, served as binary/octet-stream) - very slow to start and keep buffering (Guy: 1.6 s played after 6 s; Akshay: 6.6 s in 20 s). The other 4 story videos are 3-13 MB MP4s and play smoothly. Fix: convert both to compressed MP4 (H.264) in the CMS.',
+     '1. Open the home page\n2. Heartfulness stories: go to Guy Shahar (slide 5) / Akshay Nagpal (slide 6)\n3. Play the video', 'The video starts within a few seconds and plays smoothly', 'Long wait before it starts, then keeps buffering', 'HFN-HI-HOME-033 HFN-HI-HOME-034'),
 ]
 
 # Issue-log tracker fields per defect: ID -> (title, priority, category, suggested fix). Used by build_hfn_in_hi_issue_log.py.

@@ -9,13 +9,24 @@ test.use({ ...devices['iPhone 13'], browserName: 'chromium' });
 async function openMobile(page, path = '') {
     await page.goto(H.BASE_URL + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await expect(page.getByRole('button', { name: 'Open menu' })).toBeVisible({ timeout: 30000 });
+    await H.waitForHydration(page, 'button[aria-label="Open menu"]');
     await H.dismissOverlays(page);
+}
+
+/** Open the hamburger menu; a tap that lands before the page is live is ignored, so tap again until it opens. */
+async function openMenu(page) {
+    const menu = page.getByRole('button', { name: 'Open menu' });
+    const explore = page.getByRole('button', { name: 'Explore', exact: true }).filter({ visible: true });
+    await expect(async () => {
+        if (!(await explore.count())) await menu.click();
+        await expect(explore.first()).toBeVisible({ timeout: 3000 });
+    }).toPass({ timeout: 30000 });
 }
 
 test.describe('Mobile', () => {
     test('HFN-RSP-001 | Hamburger menu shows About / Explore / Insights / Events / Donate', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await openMenu(page);
         for (const b of ['About', 'Explore', 'Insights']) await expect(H.visible(page.getByRole('button', { name: b, exact: true }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: 'Events', exact: true }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: 'Donate', exact: true }))).toBeVisible();
@@ -23,7 +34,7 @@ test.describe('Mobile', () => {
 
     test('HFN-RSP-002 | Mobile menu: Explore > Individual Practice navigates', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await openMenu(page);
         await H.visible(page.getByRole('button', { name: 'Explore', exact: true })).click();
         const link = H.visible(page.getByRole('link', { name: 'Individual Practice' }));
         // OBS-03: on mobile this link opens a NEW TAB (desktop opens it in the same tab).

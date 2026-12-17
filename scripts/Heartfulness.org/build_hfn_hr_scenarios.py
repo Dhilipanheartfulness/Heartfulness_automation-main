@@ -133,6 +133,8 @@ DEFECTS = [
      '1. Open /hr/events/\n2. Run HFN-HR-RSP-036 (or check by hand as described)', 'Correct behaviour (see summary)', 'Mobile FILTERS toggle announced as "SEARCH"', 'HFN-HR-RSP-036'),
     ('DEF-HR-SMK-2', 'Low', 'Page health / SEO', BASE + 'meditate-online/', 'The hr "Osobni Trener" (meditate-online) page has NO heading at all (no H1 / H2) - it shows only the button "PRIJAVITE SE NA MEDITACIJU ONLINE" and "Vratite se na početnu stranicu"; search engines and screen readers get no page title in the content (the meditate-online pages of the other locales have one)',
      '1. Open /hr/meditate-online/\n2. Run HFN-HR-SMK-001 (or check by hand as described)', 'Correct behaviour (see summary)', 'Meditate-online page has no H1 / H2 heading', 'HFN-HR-SMK-001'),
+    ('DEF-HR-HOME-4', 'Medium', 'Home / Heartfulness stories', BASE, 'Heartfulness stories: the Guy Shahar and Akshay Nagpal videos are uncompressed ~52 MB .mov files (Guy_Shaher_23cb98806a.mov, Akshay_623ed98f11.mov, served as binary/octet-stream) - very slow to start and keep buffering (Guy: 1.6 s played after 6 s; Akshay: 6.6 s in 20 s). The other 4 story videos are 3-13 MB MP4s and play smoothly. Fix: convert both to compressed MP4 (H.264) in the CMS.',
+     '1. Open the home page\n2. Heartfulness stories: go to Guy Shahar (slide 5) / Akshay Nagpal (slide 6)\n3. Play the video', 'The video starts within a few seconds and plays smoothly', 'Long wait before it starts, then keeps buffering', 'HFN-HR-HOME-033 HFN-HR-HOME-034'),
 ]
 
 # Issue-log tracker fields per defect: ID -> (title, priority, category, suggested fix).

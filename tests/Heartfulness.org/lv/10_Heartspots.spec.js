@@ -176,8 +176,10 @@ test.describe('Heartspots - trainer and centre results', () => {
     });
 
     test('HFN-LV-HS-016 | Centre "visit website" button text is correct Latvian [DEF-LV-HS-3]', async ({ page }) => {
-        H.knownDefect(test, 'DEF-LV-HS-3', 'Centre cards: the "visit website" link reads "VIST VIETNE" - "Vist" is not a Latvian word (should be e.g. "Apmeklēt vietni")');
+        H.knownDefect(test, 'DEF-LV-HS-3', 'Centre cards: the "visit website" link reads "VIST VIETNE" - "Vist" is not a Latvian word (e.g. "Apmeklēt vietni")');
         await tab(page, /^Meditācijas centri/i).click();
+        // wait until the centre cards are shown - an empty panel must not count as "fixed"
+        await expect(panel(page).getByRole('link', { name: /vist vietne|apmeklēt vietni/i }).first()).toBeVisible({ timeout: 30000 });
         await expect(panel(page).getByRole('link', { name: /^vist vietne$/i })).toHaveCount(0);
     });
 
@@ -189,6 +191,7 @@ test.describe('Heartspots - trainer and centre results', () => {
 
     test('HFN-LV-HS-016 | Centre phone numbers are tel: links and e-mails are mailto: links', async ({ page }) => {
         await tab(page, /^Meditācijas centri/i).click();
+        await expect(panel(page).locator('a[href^="tel:"]').first()).toBeAttached({ timeout: 30000 }); // centre cards render a moment after the tab switch
         const tels = await panel(page).locator('a[href^="tel:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         const mails = await panel(page).locator('a[href^="mailto:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         expect(tels.length).toBeGreaterThan(0);
@@ -247,7 +250,7 @@ test.describe('Heartspots - NOSŪTĪT ZIŅU pop-up (validations only, never subm
             await expect(d.getByText(l, { exact: false }).first()).toBeVisible();
         }
         for (const n of ['name', 'email', 'location', 'message']) await expect(field(page, n)).toBeVisible();
-        await expect(d.locator('input[type="tel"]')).toBeVisible();
+        await expect(d.locator('input[type="tel"]')).toBeVisible({ timeout: 30000 }); // the phone widget mounts last
         await expect(d.getByRole('checkbox')).toBeVisible();
         await expect(submit(page)).toBeVisible();
     });

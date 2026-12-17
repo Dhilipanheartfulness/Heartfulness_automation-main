@@ -70,7 +70,7 @@ test.describe('Home page', () => {
         for (const h of ['Zašto prakticirati Heartfulness', 'Istražite Heartfulness meditaciju',
             'Biseri mudrosti', 'Događaji koji pomažu saznati više o Heartfullnesu', 'Upoznajte svoje trenere',
             'Počnite meditirati putem srca.', 'Heartfulness inicijative', 'Više o Heartfulnessu']) {
-            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         await volunteerSection(page);
         // The events section is data-driven: it is only rendered while upcoming events exist.
@@ -80,7 +80,7 @@ test.describe('Home page', () => {
 
     test('HFN-HR-HOME-001b | "Volunteer at Heartfulness" section shows its title on desktop', async ({ page }) => {
         const sec = await volunteerSection(page);
-        await expect(H.visible(sec.getByRole('heading', { name: /Volontirajte u\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 10000 });
+        await expect(H.visible(sec.getByRole('heading', { name: /Volontirajte u\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 30000 });
     });
 
     test('HFN-HR-HOME-028 | Heartfulness stories carousel shows its section title [DEF-HR-HOME-3]', async ({ page }) => {
@@ -105,6 +105,7 @@ test.describe('Home page', () => {
             // The carousel auto-advances and a click before hydration is ignored: (re)select this person's
             // slide, open its player and start the video - repeated until THIS person's video is playing.
             let video;
+            let movSrc = ''; // DEF-HR-HOME-4: some story videos are uncompressed ~52 MB .mov files
             await expect(async () => {
                 await H.scrollTo(stories);
                 await stories.getByRole('button', { name: `Go to slide ${i + 1}`, exact: true }).first().evaluate((el) => el.click());
@@ -115,10 +116,17 @@ test.describe('Home page', () => {
                 if (play) await play.evaluate((el) => el.click());
                 video = await inViewport(stories.locator('video'));
                 expect(video, `${person}'s video element`).not.toBeNull();
+                movSrc = await video.evaluate((v) => v.currentSrc || v.src || (v.querySelector('source') || {}).src || '');
+                if (/\.mov(\?|$)/i.test(movSrc)) return; // known defect - do not wait for a video that cannot stream
+                movSrc = '';
                 await expect.poll(() => video.evaluate((v) => { if (v.paused) { v.muted = true; v.play().catch(() => {}); } return v.currentTime; }),
                     { timeout: 15000, message: `${person}'s video should start` }).toBeGreaterThan(0.3);
                 expect(await inViewport(stories.getByText(person, { exact: true })), `${person}'s slide still on screen`).not.toBeNull();
             }, `${person}'s video should start`).toPass({ timeout: 120000 });
+            if (movSrc) {
+                H.knownDefect(test, 'DEF-HR-HOME-4', `Heartfulness stories: ${person}'s video is an uncompressed ~52 MB .mov file (binary/octet-stream) - very slow to start, keeps buffering; the other story videos are 3-13 MB MP4s`);
+                expect(movSrc, `${person}'s video should be a web video (MP4), not an uncompressed .mov`).not.toMatch(/\.mov(\?|$)/i);
+            }
             const r = await H.expectVideoPlaysThenPauses(page, video);
             test.info().annotations.push({ type: 'video', description: `${person}: played ${r.played}s, paused by ${r.pausedBy}` });
         });

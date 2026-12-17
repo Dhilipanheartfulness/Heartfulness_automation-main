@@ -94,6 +94,7 @@ function createFlow(suiteName) {
             // Lighter pages: block analytics / ad trackers (not under test; they cost CPU and bandwidth when
             // many browsers run in parallel). reCAPTCHA, Google Maps and YouTube are NOT blocked.
             await context.route(TRACKERS, (route) => route.abort()).catch(() => {});
+            await addConsentCookie(context);
             let current = page;
             const results = [];
             let networkSuspect = false; // set after a network error; the next scenario waits for the connection
@@ -314,9 +315,35 @@ async function waitForNetwork(id) {
     console.log(`   ~ ${id}: still offline after ${NETWORK_WAIT_MS / 60000} min - running anyway`);
 }
 
-/** Logged-out start: clear cookies and web storage for heartfulness.org. */
+/**
+ * Cookie banner ("We value your privacy" - Accept All / Essential Cookies / Manage Cookies, added to the site
+ * 2026-12-15). It covers the bottom half of the phone screen and the desktop footer and swallows clicks there,
+ * so every browser starts with the consent the site stores after "Essential Cookies" (cookie hfn_consent,
+ * action reject_all = only necessary cookies, so test visits are not counted in analytics).
+ * If the site changes the banner text (bannerTextHash) the banner can show again: hfn.dismissOverlays()
+ * then clicks "Essential Cookies" itself.
+ */
+const CONSENT = {
+    policyVersion: '1.0',
+    bannerTextHash: '3a4cf1c7c96fe86318bff134341926bd308f1c62435ef42e01c5785b98fe0c1c',
+    action: 'reject_all',
+    categories: { necessary: true, functional: false, analytics: false, marketing: false },
+    domain: 'heartfulness.org',
+};
+async function addConsentCookie(context) {
+    const value = encodeURIComponent(JSON.stringify({
+        consentId: 'hfn-automation', ...CONSENT, locale: 'in-en', timestamp: new Date().toISOString(),
+    }));
+    await context.addCookies([{
+        name: 'hfn_consent', value, domain: 'heartfulness.org', path: '/',
+        expires: Math.floor(Date.now() / 1000) + 30 * 86400, secure: true, sameSite: 'Lax',
+    }]).catch(() => {});
+}
+
+/** Logged-out start: clear cookies and web storage for heartfulness.org (the cookie-banner consent is kept). */
 async function resetSession(context, page) {
     await context.clearCookies();
+    await addConsentCookie(context);
     try {
         await page.goto('https://heartfulness.org/in-en/', { waitUntil: 'domcontentloaded', timeout: 60000 });
         await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });

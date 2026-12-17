@@ -27,7 +27,7 @@ test.describe('Connect With Us - page & tabs', () => {
         }
         for (const g of ['Male', 'Female', 'Others']) await expect(f.getByText(g, { exact: true })).toBeVisible();
         await expect(f.getByRole('checkbox')).toBeVisible();
-        await expect(page.frameLocator('iframe[title="reCAPTCHA"]').first().locator('#recaptcha-anchor')).toBeVisible();
+        await expect(page.frameLocator('iframe[title="reCAPTCHA"]').first().locator('#recaptcha-anchor')).toBeVisible({ timeout: 45000 }); // Google reCAPTCHA can load slowly
         await expect(submit(page)).toBeVisible();
     });
 

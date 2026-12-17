@@ -82,7 +82,7 @@ test.describe('Connect With Us - page & tabs', () => {
         }
         await expect(f.locator('textarea[name="street"]')).toBeVisible();
         await expect(f.locator('textarea[name="message"]')).toBeVisible();
-        await expect(page.frameLocator('iframe[title="reCAPTCHA"]').first().locator('#recaptcha-anchor')).toBeVisible();
+        await expect(page.frameLocator('iframe[title="reCAPTCHA"]').first().locator('#recaptcha-anchor')).toBeVisible({ timeout: 45000 }); // Google reCAPTCHA can load slowly
         await expect(submit(page)).toBeVisible();
     });
 

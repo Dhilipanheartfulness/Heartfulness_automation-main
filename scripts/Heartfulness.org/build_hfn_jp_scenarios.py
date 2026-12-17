@@ -141,7 +141,9 @@ EXTRA = {
 }
 
 # Defects confirmed fixed on the live site: ID -> (fixed on, retest result, comment)
-FIXED = {}
+FIXED = {
+    'DEF-JP-HOM-2': ('2026-12-15', 'Pass', 'Volunteer heading now spelled correctly; HFN-JP-HOME-044 passes (regression 15-Dec-2026)'),
+}
 
 # in-en scenarios intentionally NOT mirrored on jp: en TC ID prefix/ID -> reason.
 OMITTED = {

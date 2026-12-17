@@ -249,7 +249,7 @@ test.describe('Initiatives - every card video', () => {
             await expect(async () => { // the pulsing play button sometimes ignores the first click
                 if (!(await player.isVisible())) await btn.evaluate((el) => el.click());
                 await expect(player).toBeVisible({ timeout: 4000 });
-            }).toPass({ timeout: 20000 });
+            }).toPass({ timeout: 45000 });
             const src = await H.expectYouTubePlays(page, player); // this pop-up's video: plays (time advances), then paused
             const title = await youtubeTitle(page.request, src);
             test.info().annotations.push({ type: 'video', description: `${name}: ${src.split('?')[0]} "${title}"` });

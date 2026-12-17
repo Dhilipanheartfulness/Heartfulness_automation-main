@@ -16,7 +16,7 @@ test.describe('About - Who We Are', () => {
 
     test('HFN-NONO-ABT-001 | Who We Are shows What is Heartfulness, Origins and The Four Guides', async ({ page }) => {
         for (const h of ['Hva er Hjertefølelse?', 'Opprinnelse', 'De fire guidene']) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

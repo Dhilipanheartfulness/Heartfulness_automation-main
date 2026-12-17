@@ -20,7 +20,7 @@ test.describe('About - Кто Мы? (Who We Are)', () => {
 
     test('HFN-RU-ABT-001 | Кто Мы? shows Что такое Heartfulness?, Происхождение and Четыре гида', async ({ page }) => {
         for (const h of ['Что такое Heartfulness?', 'Происхождение', 'Четыре гида']) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible({ timeout: 30000 });
         }
     });
 

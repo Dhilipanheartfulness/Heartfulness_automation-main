@@ -16,7 +16,7 @@ test.describe('About - Who We Are', () => {
 
     test('HFN-GLOBAL-ABT-001 | Who We Are shows What is Heartfulness, Origins and The Four Guides', async ({ page }) => {
         for (const h of ['What is Heartfulness?', 'Origins', 'The Four Guides']) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

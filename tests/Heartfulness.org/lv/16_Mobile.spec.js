@@ -16,7 +16,7 @@ async function openMobile(page, path = '') {
 test.describe('Mobile', () => {
     test('HFN-LV-RSP-001 | Hamburger menu shows Par Mums / Izmēģini / Ieskaties / Pasākumi / Ziedojumi', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await H.openMobileMenu(page);
         for (const b of [H.L.about, H.L.explore, H.L.insights]) await expect(H.visible(page.getByRole('button', { name: b, exact: true })), b).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: H.L.events, exact: true }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: H.L.donate, exact: true }))).toBeVisible();
@@ -24,7 +24,7 @@ test.describe('Mobile', () => {
 
     test('HFN-LV-RSP-002 | Mobile menu: Izmēģini > Individuālā Prakse navigates', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await H.openMobileMenu(page);
         await H.visible(page.getByRole('button', { name: H.L.explore, exact: true })).click();
         const link = H.visible(page.getByRole('link', { name: 'Individuālā Prakse' }));
         await H.verifyLink(page, link, /\/lv\/heartfulness-practices\/?$/);

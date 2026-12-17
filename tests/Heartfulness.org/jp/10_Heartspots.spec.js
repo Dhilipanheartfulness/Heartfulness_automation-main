@@ -189,6 +189,7 @@ test.describe('Heartspots - trainer and centre results', () => {
 
     test('HFN-JP-HS-016 | Centre phone numbers are tel: links and e-mails are mailto: links', async ({ page }) => {
         await tab(page, /^瞑想センター/).click();
+        await expect(panel(page).locator('a[href^="tel:"]').first()).toBeAttached({ timeout: 30000 }); // centre cards render a moment after the tab switch
         const tels = await panel(page).locator('a[href^="tel:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         const mails = await panel(page).locator('a[href^="mailto:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         expect(tels.length).toBeGreaterThan(0);
@@ -233,7 +234,7 @@ test.describe('Heartspots - メッセージを送信 pop-up (validations only, n
             await expect(d.getByText(l, { exact: false }).first()).toBeVisible();
         }
         for (const n of ['name', 'email', 'location', 'message']) await expect(field(page, n)).toBeVisible();
-        await expect(d.locator('input[type="tel"]')).toBeVisible();
+        await expect(d.locator('input[type="tel"]')).toBeVisible({ timeout: 30000 }); // the phone widget mounts last
         await expect(d.getByRole('checkbox')).toBeVisible();
         await expect(submit(page)).toBeVisible();
     });

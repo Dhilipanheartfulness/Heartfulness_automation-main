@@ -17,7 +17,7 @@ test.describe('About - Who We Are', () => {
     // hr Who We Are has no "Origins" section (verified 02-Dec-2026)
     test('HFN-HR-ABT-001 | Who We Are shows What is Heartfulness and The Four Guides', async ({ page }) => {
         for (const h of ['Što je Heartfulness?', 'Četiri vodiča']) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

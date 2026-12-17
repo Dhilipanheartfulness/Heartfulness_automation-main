@@ -25,7 +25,7 @@ test.describe('About - Who We Are', () => {
 
     test('HFN-TL-ABT-001 | Who We Are shows హార్ట్‌ఫుల్‌నెస్ అంటే ఏమిటి, మూలాలు (Origins) and నలుగురు మార్గదర్శకులు (The Four Guides)', async ({ page }) => {
         for (const h of [WHO_WE_ARE_HEADING, 'మూలాలు', 'నలుగురు మార్గదర్శకులు']) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

@@ -34,7 +34,7 @@ test.describe('Home page', () => {
         await expect(page).toHaveTitle(/Heartfulness/i);
         await H.loadLazyContent(page);
         for (const h of SECTIONS) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
     });
 

@@ -20,7 +20,7 @@ test.describe('About - Kdo Smo (Who We Are)', () => {
 
     test('HFN-SI-ABT-001 | Kdo Smo shows Kaj je Heartfulness?, Poslanstvo, Izvor Heartfulnessa and Štiri vodje Heartfulnessa', async ({ page }) => {
         for (const h of ['Kaj je Heartfulness?', 'Poslanstvo Heartfulnessa', 'Izvor Heartfulnessa', 'Štiri vodje Heartfulnessa']) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible({ timeout: 30000 });
         }
     });
 

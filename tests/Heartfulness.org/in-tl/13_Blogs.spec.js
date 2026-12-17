@@ -153,11 +153,14 @@ test.describe('Blogs - sample posts and every post link', () => {
             const { title, href, imageHref } = posts[i - 1];
             expect(imageHref, `"${title}": image link should open the same post as the title`).toBe(href);
             const link = page.locator(`a[href="${href}"]`).filter({ hasText: title }).filter({ visible: true }).first();
-            await H.scrollTo(link);
-            await link.click();
-            // Telugu slugs: compare decoded paths
-            await expect.poll(() => decodeURI(new URL(page.url()).pathname).replace(/\/$/, ''), { timeout: 30000 })
-                .toBe(decodeURI(new URL(href, H.BASE_URL).pathname).replace(/\/$/, ''));
+            // Telugu slugs: compare decoded paths. A click that lands before the listing has hydrated is ignored -> click again.
+            const want = decodeURI(new URL(href, H.BASE_URL).pathname).replace(/\/$/, '');
+            const here = () => decodeURI(new URL(page.url()).pathname).replace(/\/$/, '');
+            await H.waitForHydration(page);
+            await expect(async () => {
+                if (here() !== want) { await H.scrollTo(link); await link.click({ timeout: 10000 }); }
+                await expect.poll(here, { timeout: 10000 }).toBe(want);
+            }).toPass({ timeout: 45000 });
             await expect(page.getByRole('heading', { name: /Page Not Found/i })).toHaveCount(0);
             const h1 = (await page.locator('h1').first().innerText()).trim();
             expect(h1.length, `"${title}" post should have a title`).toBeGreaterThan(3);

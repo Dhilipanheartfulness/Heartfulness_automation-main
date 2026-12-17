@@ -72,6 +72,8 @@ DEFECTS = [
      '1. iPhone 13 viewport\n2. Inspect header icon buttons', 'aria-label on both', 'No accessible name', 'HFN-SG-RSP-016'),
     ('DEF-SG-RSP-2', 'Low', 'Responsive / Accessibility', BASE + 'events/', 'On mobile the Events "FILTERS" toggle has aria-label="SEARCH" (same as in-en DEF-023)',
      '1. iPhone 13 viewport, /sg/events/\n2. Inspect FILTERS toggle', 'Name "FILTERS"', 'Name "SEARCH"', 'HFN-SG-RSP-036'),
+    ('DEF-SG-HOM-2', 'High', 'Home', BASE, 'Home page section "Bring balance in your life and clarity to your mind" is EMPTY on /sg/: the CMS sends its text but the page does not display it (the same section shows on /lv/ and in-en)',
+     '1. Open https://heartfulness.org/sg/\n2. Scroll to the section below the hero', 'Section heading and text are shown', 'Empty block', 'HFN-SG-HOME-001'),
 ]
 
 # Issue-log tracker fields per defect: ID -> (title, priority, category, suggested fix).

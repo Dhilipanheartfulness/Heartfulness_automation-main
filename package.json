@@ -99,6 +99,8 @@
     "test:his-thumkunta": "playwright test tests/HIS_Thumkunta --project=chromium --workers=4 --retries=1",
     "report:his-thumkunta": "python scripts/Heartfulness.org/build_app_reports.py tests/HIS_Thumkunta data/HIS_Thumkunta/results.json",
     "test:hfn-magazine": "playwright test tests/HFN_Magazine --project=chromium --workers=4 --retries=1",
-    "report:hfn-magazine": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Magazine data/HFN_Magazine/parts"
+    "report:hfn-magazine": "python scripts/Heartfulness.org/build_app_reports.py tests/HFN_Magazine data/HFN_Magazine/parts",
+    "test:daaji": "playwright test tests/Daaji --project=chromium --workers=4 --retries=1",
+    "report:daaji": "python scripts/Heartfulness.org/build_app_reports.py tests/Daaji data/Daaji/results.json"
   }
 }

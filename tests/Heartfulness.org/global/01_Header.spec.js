@@ -72,7 +72,7 @@ test.describe('Header navigation', () => {
         await H.openHeaderMenu(page, 'Explore');
         const link = H.visible(page.getByRole('link', { name: 'Group Sessions' }));
         // Note: the href is the legacy /in/heartspots/ - the site redirects it to /global/heartspots.
-        await H.verifySameTab(page, link, /\/global\/heartspots\/?$/, { heading: 'Find Certified Trainers or Meditation Centre nearby', goBack: false });
+        await H.verifySameTab(page, link, /\/global\/heartspots\/?$/, { heading: /Find Certified Trainers or Meditation Cent(re|er) nearby/, goBack: false });
     });
 
     // ---------------- Insights menu: every item ----------------

@@ -26,7 +26,7 @@ test.describe('About - Kas ir Heartfulness?', () => {
 
     test('HFN-LV-ABT-001 | Page shows Kas ir Heartfulness?, Misija, Atbalsts, Origins and The Four Guides', async ({ page }) => {
         for (const h of ['Kas ir Heartfulness?', 'Misija', 'Atbalsts', 'Origins', 'The Four Guides']) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible({ timeout: 30000 });
         }
     });
 

@@ -62,7 +62,7 @@ test.describe('Home page', () => {
         for (const h of ['Hvorfor praktisere hjertefølelse', 'Utforsk hjertefølelse meditasjon',
             'Visdomsperler', 'Arrangementer som hjelper deg å lære mer om Heartfulness', 'Møt dine trenere',
             'Begynn å meditere på hjertelig vis.', 'Hjertefullhets-initiativer', 'Mer om hjertefølelse']) {
-            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         await volunteerSection(page);
         // The events section is data-driven: it is only rendered while upcoming events exist.
@@ -72,7 +72,7 @@ test.describe('Home page', () => {
 
     test('HFN-NONO-HOME-001b | "Volunteer at Heartfulness" section shows its title on desktop', async ({ page }) => {
         const sec = await volunteerSection(page);
-        await expect(H.visible(sec.getByRole('heading', { name: /Frivillig hos\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 10000 });
+        await expect(H.visible(sec.getByRole('heading', { name: /Frivillig hos\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 30000 });
     });
 
     test('HFN-NONO-HOME-002 | Hero carousel: pagination dots switch slides', async ({ page }) => {

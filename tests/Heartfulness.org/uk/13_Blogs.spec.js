@@ -30,9 +30,14 @@ test.describe('Blog listing', () => {
     test('HFN-UK-BLG-003 | Daaji category lists only some of the posts and links back to All Posts', async ({ page }) => {
         const all = new Set(await postLinks(page).evaluateAll((as) => as.map((a) => a.href.split('?')[0])));
         await H.verifySameTab(page, page.getByRole('link', { name: 'Daaji', exact: true }).first(), /\/blog\/categories\/daaji\/?$/, { goBack: false });
-        await H.loadLazyContent(page);
-        const daaji = new Set(await postLinks(page).evaluateAll((as) => as.map((a) => a.href.split('?')[0])));
-        expect(daaji.size, 'Daaji posts').toBeGreaterThan(0);
+        // the external (Wix) blog page keeps loading after the URL changes - wait, then count once the list is there
+        await page.waitForLoadState('load', { timeout: 45000 }).catch(() => {});
+        let daaji = new Set();
+        await expect(async () => {
+            await H.loadLazyContent(page).catch(() => {});
+            daaji = new Set(await postLinks(page).evaluateAll((as) => as.map((a) => a.href.split('?')[0])));
+            expect(daaji.size, 'Daaji posts').toBeGreaterThan(0);
+        }).toPass({ timeout: 60000 });
         expect(daaji.size, 'the category filters the list').toBeLessThan(all.size);
         await H.verifySameTab(page, page.getByRole('link', { name: 'All Posts' }).first(), /\/blog\/?$/, { goBack: false });
     });

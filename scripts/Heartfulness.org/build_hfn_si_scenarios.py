@@ -142,7 +142,9 @@ EXTRA = {
 }
 
 # Defects confirmed fixed on the live site: ID -> (fixed on, retest result, comment)
-FIXED = {}
+FIXED = {
+    'DEF-SI-HDR-1': ('2026-12-15', 'Pass', 'Donacije (Donate) now opens a donation page for Slovenia; HFN-SI-HDR-015 passes (regression 15-Dec-2026)'),
+}
 
 # in-en scenarios intentionally NOT mirrored on si: en TC ID prefix/ID -> reason.
 OMITTED = {

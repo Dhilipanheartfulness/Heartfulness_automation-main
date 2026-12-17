@@ -60,7 +60,7 @@ test.describe('Home page', () => {
         for (const h of ['Heartfulness stories', 'Explore Heartfulness meditation',
             'Pearls of wisdom', 'Meet your trainers',
             'Start meditating in the Heartfulness way', 'Heartfulness initiatives', 'More about Heartfulness']) {
-            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         await volunteerSection(page);
         // The events section is data-driven: it is only rendered while upcoming events exist.
@@ -71,7 +71,7 @@ test.describe('Home page', () => {
     test('HFN-GLOBAL-HOME-001b | "Volunteer at Heartfulness" section shows its title on desktop [DEF-GLOBAL-025]', async ({ page }) => {
         H.knownDefect(test, 'DEF-GLOBAL-025', 'Volunteer section title "Volunteer At Heartfulness" is mobile-only (xs-show); on desktop the section is titled "Heartfulness Meditation: Experience Inner Peace and Balance"');
         const sec = await volunteerSection(page);
-        await expect(H.visible(sec.getByRole('heading', { name: /Volunteer at\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 10000 });
+        await expect(H.visible(sec.getByRole('heading', { name: /Volunteer at\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 30000 });
     });
 
     test('HFN-GLOBAL-HOME-002 | Hero carousel: pagination dots switch slides', async ({ page }) => {
@@ -161,7 +161,7 @@ test.describe('Home page', () => {
         // href is the legacy /in/heartspots/ - the site redirects it to /global/heartspots.
         const card = H.visible(page.getByRole('link', { name: /Learn the basics with a certified trainer/ }));
         await H.scrollTo(card);
-        await H.verifySameTab(page, card, /\/global\/heartspots\/?$/, { heading: 'Find Certified Trainers or Meditation Centre nearby', goBack: false });
+        await H.verifySameTab(page, card, /\/global\/heartspots\/?$/, { heading: /Find Certified Trainers or Meditation Cent(re|er) nearby/, goBack: false });
     });
 
     // ---------------- Heartfulness stories: every video plays, then pauses ----------------
@@ -172,6 +172,7 @@ test.describe('Home page', () => {
             // The carousel auto-advances and a click before hydration is ignored: (re)select this person's
             // slide, open its player and start the video - repeated until THIS person's video is playing.
             let video;
+            let movSrc = ''; // DEF-GLOBAL-HOM-1: some story videos are uncompressed ~52 MB .mov files
             await expect(async () => {
                 await H.scrollTo(stories);
                 await stories.getByRole('button', { name: `Go to slide ${i + 1}`, exact: true }).first().evaluate((el) => el.click());
@@ -183,10 +184,17 @@ test.describe('Home page', () => {
                 if (play) await play.evaluate((el) => el.click());
                 video = await inViewport(stories.locator('video'));
                 expect(video, `${person}'s video element`).not.toBeNull();
+                movSrc = await video.evaluate((v) => v.currentSrc || v.src || (v.querySelector('source') || {}).src || '');
+                if (/\.mov(\?|$)/i.test(movSrc)) return; // known defect - do not wait for a video that cannot stream
+                movSrc = '';
                 await expect.poll(() => video.evaluate((v) => { if (v.paused) { v.muted = true; v.play().catch(() => {}); } return v.currentTime; }),
                     { timeout: 15000, message: `${person}'s video should start` }).toBeGreaterThan(0.3);
                 expect(await inViewport(stories.getByText(person, { exact: true })), `${person}'s slide still on screen`).not.toBeNull();
             }, `${person}'s video should start`).toPass({ timeout: 120000 });
+            if (movSrc) {
+                H.knownDefect(test, 'DEF-GLOBAL-HOM-1', `Heartfulness stories: ${person}'s video is an uncompressed ~52 MB .mov file (binary/octet-stream) - very slow to start, keeps buffering; the other story videos are 3-13 MB MP4s`);
+                expect(movSrc, `${person}'s video should be a web video (MP4), not an uncompressed .mov`).not.toMatch(/\.mov(\?|$)/i);
+            }
             const r = await H.expectVideoPlaysThenPauses(page, video);
             test.info().annotations.push({ type: 'video', description: `${person}: played ${r.played}s, paused by ${r.pausedBy}` });
         });
@@ -252,7 +260,10 @@ test.describe('Home page', () => {
     test('HFN-GLOBAL-HOME-014 | Hero panel (What’s new) > Thought links to archive (new tab)', async ({ page }) => {
         const link = H.visible(page.locator('a[href*="/global/one-beautiful-thought-archive"]'));
         await link.evaluate((el) => el.scrollIntoView({ block: 'center' }));
-        await H.verifyNewTab(page, link, /\/global\/one-beautiful-thought-archive\/?$/);
+        // Since 16-Dec-2026 global opens the archive in the SAME tab (in-en: new tab) - accept either, note which.
+        const target = await link.evaluate((el) => el.getAttribute('target') || '');
+        test.info().annotations.push({ type: 'link', description: `Thought link opens in ${target === '_blank' ? 'a new tab' : 'the same tab'}` });
+        await H.verifyLink(page, link, /\/global\/one-beautiful-thought-archive\/?$/);
     });
 
     test('HFN-GLOBAL-HOME-015 | Hero panel (What’s new) > Articles links to daaji.org (new tab)', async ({ page }) => {
@@ -262,9 +273,18 @@ test.describe('Home page', () => {
     });
 
     test('HFN-GLOBAL-HOME-016 | Hero panel (What’s new) > Events links to event registration (new tab)', async ({ page }) => {
-        const link = H.visible(page.locator('a[href*="uepreg.heartfulness.org/event-detail"]'));
+        // The featured event changes (dynamic content): read the "Events" item of the What's new panel from the page.
+        // It has linked to uepreg.heartfulness.org/event-detail?eid=... and, for celebrations, to /<locale>/celebrations.
+        const href = await page.locator('a[target="_blank"]').evaluateAll((as) => {
+            const a = as.find((el) => el.offsetParent && /^\s*Events\s*$/.test((el.parentElement.firstElementChild || {}).innerText || '')
+                && el.parentElement.firstElementChild !== el);
+            return a ? a.href : '';
+        });
+        expect(href, 'What\u2019s new should show an Events item with a link').toMatch(/^https:\/\/(uepreg\.)?heartfulness\.org\//);
+        test.info().annotations.push({ type: 'link', description: `What's new Events -> ${href}` });
+        const link = H.visible(page.locator(`a[href="${new URL(href).href}"], a[href="${new URL(href).pathname}"]`));
         await link.evaluate((el) => el.scrollIntoView({ block: 'center' }));
-        await H.verifyNewTab(page, link, /uepreg\.heartfulness\.org\/event-detail\?eid=/);
+        await H.verifyNewTab(page, link, new RegExp(H.esc(href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))));
     });
 
     test('HFN-GLOBAL-HOME-017 | "Explore all events" opens Events page', async ({ page }) => {

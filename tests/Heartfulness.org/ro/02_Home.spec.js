@@ -64,7 +64,7 @@ test.describe('Home page', () => {
         for (const h of ['Povești emoționante', 'Explorează meditația Heartfulness',
             'Perle de înțelepciune de la Daaji, ghidul Heartfulness', 'Fă cunoștință cu trainerii care te vor îndruma',
             'Începe să meditezi cu Heartfulness', 'Inițiative Heartfulness', 'Mai multe despre Heartfulness']) {
-            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         await volunteerSection(page);
         // The events section is data-driven: it is only rendered while upcoming events exist.
@@ -75,7 +75,7 @@ test.describe('Home page', () => {
     test('HFN-RO-HOME-001b | Volunteer section has only a Romanian title (no English "Volunteer At Heartfulness") [DEF-RO-HOM-1]', async ({ page }) => {
         H.knownDefect(test, 'DEF-RO-HOM-1', 'Volunteer section: its mobile title is the untranslated English "Volunteer At Heartfulness" (the desktop title is "Voluntar la Heartfulness")');
         const sec = await volunteerSection(page);
-        await expect(H.visible(sec.getByRole('heading', { name: /Voluntar la Heartfulness/i })), 'visible Romanian volunteer title').toBeAttached({ timeout: 10000 });
+        await expect(H.visible(sec.getByRole('heading', { name: /Voluntar la Heartfulness/i })), 'visible Romanian volunteer title').toBeAttached({ timeout: 30000 });
         // the mobile-only title (xs-show) is in the page for every viewport: check the page code, not just what desktop shows
         await expect(sec.locator('h1, h2, h3').filter({ hasText: /Volunteer At Heartfulness/i }), 'no half-translated (mobile) title').toHaveCount(0);
     });

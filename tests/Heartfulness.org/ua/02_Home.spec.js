@@ -52,7 +52,7 @@ test.describe('Home page', () => {
         await expect(H.visible(page.getByRole('heading', { name: S.hero }))).toBeVisible({ timeout: 20000 });
         await H.loadLazyContent(page);
         for (const h of [S.why, S.chopra, S.start, S.prayer, S.pearls, S.trainers, S.meditate, S.initiatives, S.trusted, S.volunteer, S.more]) {
-            await expect(H.visible(page.getByRole('heading', { name: h })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: h })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
     });
 

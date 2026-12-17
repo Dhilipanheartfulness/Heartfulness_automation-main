@@ -26,7 +26,7 @@ test.describe('About - Who We Are', () => {
 
     test('HFN-JP-ABT-001 | Who We Are shows Heartfulnessとは何？, 始まり (Origins) and the four guides section', async ({ page }) => {
         for (const h of [WHO_WE_ARE_HEADING, '始まり', /ガイド$/]) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

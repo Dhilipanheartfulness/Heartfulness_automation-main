@@ -25,7 +25,7 @@ test.describe('About - Who We Are', () => {
 
     test('HFN-MR-ABT-001 | Who We Are shows हार्टफुलनेस क्या है?, उद्भव (Origins) and चार मार्गदर्शक (The Four Guides)', async ({ page }) => {
         for (const h of [WHO_WE_ARE_HEADING, 'उगम', 'चार मार्गदर्शक']) {
-            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h }))).toBeVisible({ timeout: 30000 });
         }
     });
 

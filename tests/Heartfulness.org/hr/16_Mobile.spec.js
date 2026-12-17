@@ -15,7 +15,7 @@ async function openMobile(page, path = '') {
 test.describe('Mobile', () => {
     test('HFN-HR-RSP-001 | Hamburger menu shows About / Explore / Insights / Events / Donate', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await H.openMobileMenu(page);
         for (const b of ['O Nama', 'Istraži', 'Uvidi']) await expect(H.visible(page.getByRole('button', { name: b, exact: true }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: 'Događaji', exact: true }))).toBeVisible();
         await expect(H.visible(page.getByRole('link', { name: 'Donirajte', exact: true }))).toBeVisible();
@@ -23,7 +23,7 @@ test.describe('Mobile', () => {
 
     test('HFN-HR-RSP-002 | Mobile menu: Explore > Individual Practice navigates', async ({ page }) => {
         await openMobile(page);
-        await page.getByRole('button', { name: 'Open menu' }).click();
+        await H.openMobileMenu(page);
         await H.visible(page.getByRole('button', { name: 'Istraži', exact: true })).click();
         const link = H.visible(page.getByRole('link', { name: 'Individualna Praksa' }));
         // OBS-03: on mobile this link opens a NEW TAB (desktop opens it in the same tab).

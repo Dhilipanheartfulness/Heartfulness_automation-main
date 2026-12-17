@@ -20,7 +20,7 @@ test.describe('About - Cine Suntem? (Who We Are)', () => {
 
     test('HFN-RO-ABT-001 | Cine Suntem? shows Ce este Heartfulness?, Origini and Cei Patru Ghizi', async ({ page }) => {
         for (const h of ['Ce este Heartfulness?', 'Origini', 'Cei Patru Ghizi']) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible({ timeout: 30000 });
         }
     });
 

@@ -215,8 +215,8 @@ add('BK-HT-013', 'Holy Tirthankars: the co-author\'s books (Aalaya Virutchangal,
     steps: '1. Look at the link of each co-author book button (not clicked)', expected: 'Every button links to a real address (no "#")' });
 add('BK-POP-011', 'The Power of Paradox: Endorsement shows its four endorsers', { module: 'Book page - The Power of Paradox', ...bp('the-power-of-paradox'), feature: 'Endorsement', type: 'Content',
     steps: '1. Scroll to "Endorsement"', expected: 'Shri Ram Nath Kovind, Shri Narendra Modi, Mr. Kabir Bedi, Dr. Sharon Salzberg' });
-add('BK-WB-011', 'Wisdom Bridge: "Where the nervous system meets the subtle" sections show their topics', { module: 'Book page - Wisdom Bridge', ...bp('the-wisdom-bridge'), feature: 'Topics', type: 'Content',
-    steps: '1. Scroll through the two topic sections', expected: 'The Body as Instrument, The Heart\'s Intelligence, Science Meets Sadhana, A Map for the Modern Seeker, Pranahuti, or Yogic Transmission ...; topic headings spelled correctly (DEF-BK-WB-1)' });
+add('BK-WB-011', 'Wisdom Bridge: "Why wisdom, and why now" and "The Nine Principles" sections show their topics', { module: 'Book page - Wisdom Bridge', ...bp('the-wisdom-bridge'), feature: 'Topics', type: 'Content',
+    steps: '1. Scroll through "Why wisdom, and why now" and "The Nine Principles"', expected: 'Why wisdom: Wisdom Is Caught, Not Taught; Building Wisdom Bridges; For Every Stage of Family Life; Practical, Not Preachy. The Nine Principles: nine principle headings (page content replaced 16-Dec-2026; the old chakra topics and DEF-BK-WB-1 / DEF-BK-WB-2 are gone)' });
 add('BK-WB-012', 'Wisdom Bridge: page content matches the book (the tab title and topics describe Wisdom Bridge, not another book)', { module: 'Book page - Wisdom Bridge', ...bp('the-wisdom-bridge'), feature: 'Content', type: 'Content', priority: 'P2',
     steps: '1. Read the tab title and the topic sections', expected: 'Wisdom Bridge is a parenting book (cover "Nine Principles...", tab title "Parenting & Child Development"): the subtitle and sections describe it (DEF-BK-WB-2: they describe chakras / the vagus nerve)' });
 add('BK-DD-011', 'Designing Destiny: "Available Across 8 Languages" - every language has a real Amazon and HFN Life link', { module: 'Book page - Designing Destiny', ...bp('designing-destiny'), feature: '8 languages',
@@ -255,11 +255,11 @@ const defects = [
         steps: `1. Open ${pageUrl('the-wisdom-bridge')} on a phone (390 x 844)
 2. Scroll down to the quote and the topic cards
 3. Swipe sideways`, expected: 'The page fits the screen; text wraps', actual: 'Page 810 px wide on a 390 px screen; quote and cards cut off', fix: 'Let the quote and the topic cards wrap / shrink on small screens (max-width: 100%).' },
-    { id: 'DEF-BK-WB-1', severity: 'Low', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-011', category: 'Content',
+    { id: 'DEF-BK-WB-1', status: 'Fixed (16-Dec-2026)', severity: 'Low', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-011', category: 'Content',
         title: 'Wisdom Bridge: topic heading "Chakras as Living Systemsa" (typo)',
         description: 'In the second "Where the nervous system meets the subtle..." section the first topic heading reads "Chakras as Living Systemsa".',
         steps: `1. Open ${pageUrl('the-wisdom-bridge')}\n2. Scroll to the second topic section`, expected: '"Chakras as Living Systems"', actual: '"Chakras as Living Systemsa"', fix: 'Correct the heading in the CMS.' },
-    { id: 'DEF-BK-WB-2', severity: 'High', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-012', category: 'Content',
+    { id: 'DEF-BK-WB-2', status: 'Fixed (16-Dec-2026)', severity: 'High', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-012', category: 'Content',
         title: 'Wisdom Bridge page contradicts itself: the cover, tab title and books list describe the parenting book, the page text describes a chakra / neuroscience book',
         description: 'The Wisdom Bridge is Daaji\'s parenting book: the cover on the page reads "Nine Principles to a Life that Embraces the Heart of Your Longing", the tab title is "The Wisdom Bridge by Daaji | Parenting & Child Development" and the books list says "nine principles to guide you ... to live a life that inspires your children". ' +
             'The page text, however, is about the subtle body: subtitle "Mapping the Subtle Body, from Chakra to Cortex", introduction on chakras and nadis, and two sections "Where the nervous system meets the subtle..." (Chakras as Living Systems, The Wandering Nerve and the Heart, Pranahuti) - the themes of Spiritual Anatomy.',
@@ -268,12 +268,12 @@ const defects = [
 ];
 
 const defects2 = [
-    { id: 'DEF-BK-WB-4', severity: 'Medium', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-005', category: 'Placeholder link',
-        title: 'Wisdom Bridge "Get Your Copy Today": the Flipkart and HFN Life logos open nothing (address "#", clicking switched off)',
-        description: 'Under "Get Your Copy Today" only the Amazon logo works. The Flipkart and HFN Life logos are links to "#" with pointer-events: none, so clicking them does nothing - the reader cannot buy the book from those stores although the logos are shown (the same as DEF-THW-LINK-1 on The Heartfulness Way page).',
+    { id: 'DEF-BK-WB-4', severity: 'Medium', module: 'Book page - Wisdom Bridge', url: pageUrl('the-wisdom-bridge'), tc: 'BK-WB-005', category: 'Broken link',
+        title: 'Wisdom Bridge "Get Your Copy Today": the HFN Life logo opens a "Page not found" (404) page on hfnlife.com',
+        description: 'Under "Get Your Copy Today" the HFN Life logo links to https://hfnlife.com/products/the-wisdom-bridge-english-%20ebook?_pos=4&amp;_sid=2cb9f5c9c&amp;_ss=r - the product name contains a stray space ("english- ebook") and the address contains "&amp;" (HTML-escaped). hfnlife.com answers 404 "Page not found", so the reader cannot buy the book there. All other HFN Life book links on the books site work (HTTP 200). (Until 11-Dec-2026 the logo linked to "#".)',
         steps: `1. Open ${pageUrl('the-wisdom-bridge')}
-2. Under "Get Your Copy Today" click the Flipkart logo, then the HFN Life logo`, expected: 'Each logo opens the book on that store in a new tab',
-        actual: 'Nothing happens (href "#", pointer-events none)', fix: 'Add the Flipkart and HFN Life product addresses of The Wisdom Bridge, or hide the logos until the book is on those stores.' },
+2. Under "Get Your Copy Today" click the HFN Life logo`, expected: 'The Wisdom Bridge product page opens on hfnlife.com in a new tab',
+        actual: 'hfnlife.com "Page not found" (HTTP 404)', fix: 'Correct the HFN Life product address in the CMS (remove the space, use & instead of &amp;).' },
     { id: 'DEF-BK-PRV-1', severity: 'Low', module: 'Preview', url: BASE, tc: 'BK-PRV-101', category: 'Usability / Accessibility',
         title: 'Preview reader cannot be closed with the Escape key or by clicking the dimmed background - only its Close button works',
         description: 'The Preview reader is a full-screen dialog over a dimmed page. Pressing Escape or clicking outside the reader does nothing; keyboard users must find the Close button. Common dialog behaviour (and WAI-ARIA dialog practice) is to close on Escape.',

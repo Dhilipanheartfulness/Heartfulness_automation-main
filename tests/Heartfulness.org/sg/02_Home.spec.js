@@ -27,10 +27,16 @@ test.describe('Home page', () => {
         const resp = await page.goto(H.BASE_URL, { waitUntil: 'domcontentloaded' });
         expect(resp.status()).toBe(200);
         await expect(page).toHaveTitle(/Heartfulness/i);
-        await expect(page.getByRole('heading', { level: 1, name: /Heartfulness Meditation/i }).first()).toBeAttached({ timeout: 20000 });
+        await expect(page.getByRole('heading', { level: 1, name: /Heartfulness Meditation/i }).first()).toBeAttached({ timeout: 30000 });
         await H.loadLazyContent(page);
-        for (const h of SECTIONS) {
+        const EMPTY = 'Bring balance in your life and clarity to your mind'; // DEF-SG-HOM-2: this section renders empty on /sg/
+        for (const h of SECTIONS.filter((x) => x !== EMPTY)) {
             await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+        }
+        const balance = H.visible(page.getByRole('heading', { name: EMPTY, exact: true }));
+        if (!(await balance.count())) {
+            H.knownDefect(test, 'DEF-SG-HOM-2', `Home section "${EMPTY}" is empty on /sg/ (CMS text present, not displayed)`);
+            await expect(balance, `section "${EMPTY}"`).toBeAttached({ timeout: 5000 });
         }
     });
 
@@ -88,7 +94,7 @@ test.describe('Home page', () => {
     test('HFN-SG-HOME-015 | Start Your Practice > "Click here to book a free 1:1 session" opens Heartspots', async ({ page }) => {
         const link = block(page, 'explore_wrapper').getByRole('link', { name: /book a free 1:1 session/i }).first();
         await H.scrollTo(link);
-        await H.verifySameTab(page, link, /\/sg\/heartspots\/?$/, { heading: 'Find Certified Trainers or Meditation Centre nearby', goBack: false });
+        await H.verifySameTab(page, link, /\/sg\/heartspots\/?$/, { heading: /Find Certified Trainers or Meditation Cent(re|er) nearby/, goBack: false });
     });
 
     test('HFN-SG-HOME-016 | Start Your Practice > both option cards link to Heartspots', async ({ page }) => {

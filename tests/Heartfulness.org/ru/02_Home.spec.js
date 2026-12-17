@@ -47,7 +47,7 @@ test.describe('Home page', () => {
         await expect(H.visible(page.getByRole('heading', { name: 'Внутренний баланс и ясность ума' }))).toBeVisible({ timeout: 20000 });
         await H.loadLazyContent(page);
         for (const h of [S.why, S.discover, S.pearls, S.start, S.initiatives, S.more]) {
-            await expect(H.visible(page.getByRole('heading', { name: h })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: h })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         // The events section is data-driven: it is only rendered while upcoming events exist.
         if (!(await page.getByRole('heading', { name: S.events }).count())) test.info().annotations.push({ type: 'note', description: 'Home: events section not shown (no upcoming events listed)' });

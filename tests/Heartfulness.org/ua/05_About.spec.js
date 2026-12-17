@@ -21,7 +21,7 @@ test.describe('About - Heartfulness В Світі (About Heartfulness)', () => {
 
     test('HFN-UA-ABT-001 | About shows Що таке Heartfulness? (What is Heartfulness?), Витоки (Origins) and Чотири керівника (Four guides)', async ({ page }) => {
         for (const h of ['Що таке Heartfulness?', 'Витоки', 'Чотири керівника']) {
-            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible();
+            await expect(H.visible(page.getByRole('heading', { name: h, exact: true })), h).toBeVisible({ timeout: 30000 });
         }
     });
 

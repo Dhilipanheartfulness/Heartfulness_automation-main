@@ -46,7 +46,7 @@ test.describe('Heartspots - search', () => {
     test.beforeEach(async ({ page }) => { await H.blockSubmissions(page.context()); await H.openPage(page, 'heartspots/'); });
 
     test('HFN-NOEN-HS-001 | Page shows heading, location search, radius, unit, SEARCH and result tabs', async ({ page }) => {
-        await expect(page.getByRole('heading', { name: 'Find Certified Trainers or Meditation Centre nearby' })).toBeVisible();
+        await expect(page.getByRole('heading', { name: /Find Certified Trainers or Meditation Cent(re|er) nearby/ })).toBeVisible();
         await expect(locationBox(page)).toBeVisible();
         await expect(radiusBox(page)).toBeVisible();
         await expect(unit(page)).toHaveText('KM');
@@ -180,6 +180,7 @@ test.describe('Heartspots - trainer and centre results', () => {
 
     test('HFN-NOEN-HS-016 | Centre phone numbers are tel: links and e-mails are mailto: links', async ({ page }) => {
         await tab(page, /^MEDITATION CENTERS/).click();
+        await expect(panel(page).locator('a[href^="tel:"]').first()).toBeAttached({ timeout: 30000 }); // centre cards render a moment after the tab switch
         const tels = await panel(page).locator('a[href^="tel:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         const mails = await panel(page).locator('a[href^="mailto:"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
         expect(tels.length).toBeGreaterThan(0);
@@ -219,7 +220,7 @@ test.describe('Heartspots - SEND A MESSAGE pop-up (validations only, never submi
             await expect(d.getByText(l, { exact: false }).first()).toBeVisible();
         }
         for (const n of ['name', 'email', 'location', 'message']) await expect(field(page, n)).toBeVisible();
-        await expect(d.locator('input[type="tel"]')).toBeVisible();
+        await expect(d.locator('input[type="tel"]')).toBeVisible({ timeout: 30000 }); // the phone widget mounts last
         await expect(d.getByRole('checkbox')).toBeVisible();
         await expect(submit(page)).toBeVisible();
     });

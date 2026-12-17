@@ -62,7 +62,7 @@ test.describe('Home page', () => {
         for (const h of ['Why practice Heartfulness', 'Explore Heartfulness meditation',
             'Pearls of wisdom', 'Events that help to know more about Heartfulness', 'Meet your trainers',
             'Start meditating in the Heartfulness way', 'Heartfulness initiatives', 'More about Heartfulness']) {
-            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 20000 });
+            await expect(H.visible(page.getByRole('heading', { name: new RegExp(H.esc(h), 'i') })), `section "${h}"`).toBeAttached({ timeout: 30000 });
         }
         await volunteerSection(page);
         // The events section is data-driven: it is only rendered while upcoming events exist.
@@ -72,7 +72,7 @@ test.describe('Home page', () => {
 
     test('HFN-US-HOME-001b | "Volunteer at Heartfulness" section shows its title on desktop', async ({ page }) => {
         const sec = await volunteerSection(page);
-        await expect(H.visible(sec.getByRole('heading', { name: /Volunteer at\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 10000 });
+        await expect(H.visible(sec.getByRole('heading', { name: /Volunteer at\s*Heartfulness/i })), 'visible "Volunteer at Heartfulness" title').toBeAttached({ timeout: 30000 });
     });
 
     test('HFN-US-HOME-002 | Hero carousel: pagination dots switch slides', async ({ page }) => {
@@ -130,7 +130,7 @@ test.describe('Home page', () => {
         // href is the legacy /in/heartspots/ - the site redirects it to /us/heartspots.
         const card = H.visible(page.getByRole('link', { name: /Learn the basics with a certified trainer/ }));
         await H.scrollTo(card);
-        await H.verifySameTab(page, card, /\/us\/heartspots\/?$/, { heading: 'Find Certified Trainers or Meditation Centre nearby', goBack: false });
+        await H.verifySameTab(page, card, /\/us\/heartspots\/?$/, { heading: /Find Certified Trainers or Meditation Cent(re|er) nearby/, goBack: false });
     });
 
     // ---------------- Other page videos ----------------

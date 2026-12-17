@@ -66,16 +66,18 @@ function common(test, b) {
             expect(retail.filter((l) => !/^https:\/\//.test((l.href || '').trim())).map((l) => l.href), 'store links without an https address').toEqual([]);
             // Get Your Copy Today: the store logos. Amazon / HFN Life are clicked; Flipkart is checked by address only.
             const dead = [];
+            if (KNOWN[`${b.code}-005`]) H.knownDefect(test, ...KD(KNOWN[`${b.code}-005`]));
             for (const store of ['amazon', 'hfnlife', 'flipkart']) {
                 const logo = page.locator('a').filter({ has: page.getByAltText(new RegExp(`^${store}$`, 'i')) }).filter({ visible: true }).first();
                 if (!await logo.count()) continue;
                 const info = await logo.evaluate((a) => ({ href: (a.getAttribute('href') || '').trim(), pe: getComputedStyle(a).pointerEvents }));
                 console.log(`   i ${store} logo: "${info.href.slice(0, 80)}" pointer-events ${info.pe}`);
                 if (!/^https:\/\/./.test(info.href) || info.pe === 'none') { dead.push(`${store} (href "${info.href}", pointer-events ${info.pe})`); continue; }
-                if (store !== 'flipkart') await B.clickToStore(page, logo, { title: b.storeTitle }, `${store} logo`);
+                if (store === 'flipkart') continue;
+                // a store page that does not load is collected, so every logo is still checked
+                await B.clickToStore(page, logo, { title: b.storeTitle }, `${store} logo`).catch((e) => dead.push(`${store} (${info.href.slice(0, 90)}): ${String(e.message || e).split('\n')[0]}`));
             }
-            if (KNOWN[`${b.code}-005`]) H.knownDefect(test, ...KD(KNOWN[`${b.code}-005`]));
-            expect(dead, 'store logos that open nothing').toEqual([]);
+            expect(dead, 'store logos that open nothing or a broken store page').toEqual([]);
         });
     });
 

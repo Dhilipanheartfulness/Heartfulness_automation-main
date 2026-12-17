@@ -125,7 +125,6 @@ test.describe('Header navigation', () => {
     }
 
     test('HFN-SI-HDR-015 | Donacije (Donate) opens a donation page for Slovenia (not the Indian in-en portal) [DEF-SI-HDR-1]', async ({ page }) => {
-        H.knownDefect(test, 'DEF-SI-HDR-1', 'Donacije (Donate) links to donations.heartfulness.org, which lands on the Indian English contributions portal contributions.heartfulness.org/in-en - Slovenian visitors get the India donation page');
         const link = H.visible(page.getByRole('link', { name: L.donate, exact: true }));
         await expect(link).toHaveAttribute('href', /donations\.heartfulness\.org|contributions\.heartfulness\.org/);
         await link.click();

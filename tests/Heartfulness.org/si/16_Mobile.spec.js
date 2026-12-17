@@ -18,7 +18,7 @@ async function openMobile(page, path = '') {
 async function openHamburger(page) {
     const about = page.getByRole('button', { name: L.about, exact: true }).filter({ visible: true });
     await expect(async () => {
-        if (!(await about.count())) await page.getByRole('button', { name: 'Open menu' }).click();
+        if (!(await about.count())) await H.openMobileMenu(page);
         await expect(about.first()).toBeVisible({ timeout: 3000 });
     }).toPass({ timeout: 20000 });
 }

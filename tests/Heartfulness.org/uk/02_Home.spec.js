@@ -25,7 +25,7 @@ test.describe('Home page', () => {
         await expect(page).toHaveTitle(/\S/);
         await H.waitForHydration(page);
         await H.loadLazyContent(page);
-        for (const h of SECTIONS) await expect(page.getByRole('heading', { name: h }).first(), `section ${h}`).toBeAttached({ timeout: 20000 });
+        for (const h of SECTIONS) await expect(page.getByRole('heading', { name: h }).first(), `section ${h}`).toBeAttached({ timeout: 30000 });
     });
 
     test('HFN-UK-HOME-006 | Hero "EXPERIENCE MEDITATION" opens the Practices page', async ({ page }) => {

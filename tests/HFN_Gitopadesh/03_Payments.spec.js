@@ -12,6 +12,7 @@ const test = require('../Heartfulness.org/_shared/flow').createFlow('HFN Gitopad
 test.use({ actionTimeout: 20000 });
 
 const PAY_TIMEOUT = 300000; // form + checkout + demo bank + result page
+const MAIL_WAIT = 600000; // a successful payment's confirmation mail must arrive within 10 min (17-Dec: arrived 4-6 min after payment)
 const NO_MAIL_WAIT = 60000; // a failed payment's inbox is checked at least this long after the failure
 
 /** Registrations made by the payment scenarios of one group, checked by the group's MAIL scenario. */
@@ -64,12 +65,11 @@ async function usdAmount(page, c) {
 
 /** The group's e-mail check: every success has its confirmation (registration number + names), every failure none. */
 async function checkMails(context, ids) {
-    test.setTimeout(420000);
+    test.setTimeout(MAIL_WAIT + 360000);
     const problems = [];
     const notRun = ids.filter((id) => !inboxes.has(id));
     const records = ids.filter((id) => inboxes.has(id)).map((id) => ({ id, ...inboxes.get(id) }));
     expect(records.length, `registrations to check (payment scenarios that did not finish: ${notRun.join(', ') || 'none'})`).toBeGreaterThan(0);
-    const deadline = Date.now() + 240000; // all success mails of the group must be there within 4 min of this check starting
     const mailProblems = (r, mail) => {
         if (!mail) return [`${r.id}: no confirmation e-mail in ${r.email}`];
         const p = [];
@@ -78,17 +78,21 @@ async function checkMails(context, ids) {
         if (!mail.toUpperCase().includes(r.data.parent.toUpperCase())) p.push(`${r.id}: e-mail does not address ${r.data.parent}`);
         return p;
     };
-    // two looks: a late mail (or an inbox page that did not render fully) gets a second look before it counts
+    // rounds over all inboxes still waiting: a mail counts as missing only when it is not there MAIL_WAIT after its payment
     let pending = records.filter((x) => x.success);
-    for (let look = 1; look <= 2 && pending.length; look++) {
-        if (look === 2) await new Promise((res) => setTimeout(res, 30000));
+    for (let round = 1; pending.length; round++) {
         const again = [];
         for (const r of pending) {
-            const p = mailProblems(r, await G.confirmationMail(context, r.email, { wait: look === 1 ? Math.max(0, deadline - Date.now()) : 60000 }));
-            if (!p.length) continue;
-            if (look === 1) { console.log(`   e-mail check, 1st look: ${p.join(' | ')}`); again.push(r); } else problems.push(...p);
+            const mail = await G.confirmationMail(context, r.email, { wait: 0 });
+            if (mail) problems.push(...mailProblems(r, mail));
+            else if (Date.now() > r.at + MAIL_WAIT) problems.push(`${r.id}: no confirmation e-mail in ${r.email} within ${MAIL_WAIT / 60000} min of the payment`);
+            else again.push(r);
         }
         pending = again;
+        if (pending.length) {
+            if (round === 1) console.log(`   e-mail check: not arrived yet (waiting up to ${MAIL_WAIT / 60000} min after each payment): ${pending.map((r) => r.id).join(', ')}`);
+            await new Promise((res) => setTimeout(res, 20000));
+        }
     }
     for (const r of records.filter((x) => !x.success)) {
         const wait = r.at + NO_MAIL_WAIT - Date.now();

@@ -26,7 +26,11 @@ const urlRe = (prefix) => new RegExp('^' + esc(prefix.replace(/\/$/, '')) + '(/|
 
 /** Best-effort dismissal of the cookie banner. Never throws. */
 async function dismissOverlays(page) {
+    // Normally never shown: flow.js gives every browser the hfn_consent cookie. This is the fallback for a
+    // changed banner (new text = new hash). "Essential Cookies" = only necessary cookies.
     try {
+        const essential = page.getByRole('button', { name: 'Essential Cookies', exact: true }).filter({ visible: true }).first();
+        if (await essential.count()) { await essential.click({ timeout: 2500 }); return; }
         await page.getByRole('link', { name: 'Accept' }).first().click({ timeout: 2500 });
     } catch (e) { /* banner not present */ }
 }
@@ -52,13 +56,18 @@ async function waitForHydration(page, selector = 'header button, button', timeou
  * dropped connection) it waits a few seconds and loads it ONCE more, with a longer timeout.
  */
 async function gotoWithRetry(page, url, timeout = 60000) {
+    let response;
     try {
-        return await page.goto(url, { waitUntil: 'domcontentloaded', timeout });
+        response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout });
     } catch (e) {
         if (!/Timeout|ERR_|net::|NS_ERROR|interrupted/i.test(e.message)) throw e;
         await page.waitForTimeout(5000);
-        return page.goto(url, { waitUntil: 'domcontentloaded', timeout: timeout * 1.5 });
+        response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: timeout * 1.5 });
     }
+    // Let the page finish loading its scripts before checks start: on a slow moment the sections are
+    // rendered by JS a few seconds after DOMContentLoaded (capped - a page that never fires "load" is fine).
+    await page.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
+    return response;
 }
 
 /** Navigate to an in-en path (relative to BASE_URL) and wait until the header is ready. */
@@ -71,6 +80,20 @@ async function openPage(page, path = '') {
     await waitForHydration(page); // clicks before hydration are ignored by the site
     await dismissOverlays(page);
     return response;
+}
+
+/**
+ * Open the phone hamburger menu. A tap that lands before the page has hydrated is silently ignored,
+ * so tap again until the menu is really open (its button turns into "Close menu").
+ */
+async function openMobileMenu(page) {
+    const { expect } = require('@playwright/test');
+    const close = page.getByRole('button', { name: 'Close menu' }).filter({ visible: true });
+    await waitForHydration(page);
+    await expect(async () => {
+        if (!(await close.count())) await page.getByRole('button', { name: 'Open menu' }).filter({ visible: true }).first().click({ timeout: 5000 });
+        await expect(close.first()).toBeVisible({ timeout: 3000 });
+    }, 'hamburger menu should open').toPass({ timeout: 30000 });
 }
 
 /** First visible match of a locator (pages render hidden duplicates for carousels / mobile menu). */
@@ -135,7 +158,14 @@ async function verifyNewTab(page, clickable, expectedUrl, { timeout = 30000, for
  * heading), then go back so the caller can continue its flow.
  */
 async function verifySameTab(page, clickable, expectedUrl, { heading, goBack = true } = {}) {
+    const before = page.url();
     await clickable.click();
+    // a click that lands before the page has hydrated is silently ignored: still on the same page -> click once more
+    const moved = await expect(page).toHaveURL(expectedUrl, { timeout: 10000 }).then(() => true, () => false);
+    if (!moved && page.url() === before && await clickable.isVisible().catch(() => false)) {
+        await waitForHydration(page);
+        await clickable.click({ timeout: 10000 }).catch(() => {});
+    }
     await expect(page).toHaveURL(expectedUrl, { timeout: 45000 });
     // The page renders client-side: on a busy PC it can stay blank for a while after the URL changes.
     if (heading) await expect(visible(page.getByRole('heading', { name: heading }))).toBeVisible({ timeout: 45000 });
@@ -203,18 +233,38 @@ async function verifyLink(page, clickable, expectedUrl) {
 /** Scroll an element to the viewport centre without waiting for it to be 'stable'
  *  (carousels / animated icons never settle). */
 async function scrollTo(locator) {
+    // Lazily-rendered sections only exist after the page has been scrolled; on a slow load scroll the
+    // whole page through and wait again instead of failing on the first miss.
+    try {
+        await locator.waitFor({ state: 'attached', timeout: 15000 });
+    } catch {
+        await loadLazyContent(locator.page());
+        await locator.waitFor({ state: 'attached', timeout: 45000 });
+    }
     await locator.evaluate((el) => el.scrollIntoView({ block: 'center' }));
 }
 
 /** Scroll through the whole page step by step so lazily-rendered sections mount. */
 async function loadLazyContent(page) {
-    await page.evaluate(async () => {
-        for (let y = 0; y < document.body.scrollHeight; y += 700) {
+    // Wait until the page has a body and its scripts have run (scrolling an unhydrated page mounts nothing).
+    await page.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
+    await page.waitForFunction(() => document.body, null, { timeout: 30000 }).catch(() => {});
+    await waitForHydration(page);
+    const scroll = () => page.evaluate(async () => {
+        const height = () => (document.body || document.documentElement).scrollHeight;
+        for (let y = 0; y < height(); y += 700) {
             window.scrollTo(0, y);
             await new Promise((r) => setTimeout(r, 150));
         }
         window.scrollTo(0, 0);
     });
+    try {
+        await scroll();
+    } catch (e) { // the page navigated / re-rendered mid-scroll (slow redirect): settle and scroll once more
+        if (!/context was destroyed|Target closed|navigation|null/i.test(e.message)) throw e;
+        await page.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
+        await scroll();
+    }
 }
 
 /** Known broken URLs (already logged as defects) - reported, but they do not fail the audit. */
@@ -233,10 +283,11 @@ const BOT_PROTECTED = /(facebook|linkedin|instagram|twitter|x)\.com|sciencedirec
 
 /** HTTP status of a URL (one retry on network error). Returns 0 when unreachable. */
 async function linkStatus(request, url) {
-    for (let attempt = 0; attempt < 3; attempt++) {
+    // slow external hosts (e.g. yogaacademy.heartfulness.org answers in 2-9 s and sometimes not at all for a minute)
+    for (let attempt = 0; attempt < 4; attempt++) {
         const r = await request.get(url, { maxRedirects: 8, timeout: 45000, failOnStatusCode: false }).catch(() => null);
         if (r) return r.status();
-        await new Promise((res) => setTimeout(res, 2000 * (attempt + 1))); // back off, then retry
+        await new Promise((res) => setTimeout(res, 5000 * (attempt + 1))); // back off, then retry
     }
     return 0;
 }
@@ -247,7 +298,7 @@ async function loadStatus(request, url) {
     let s = await linkStatus(request, url);
     // No answer to our own request, but the new tab opened by the click loaded it: use the browser's status.
     if (s === 0 && NEW_TAB_STATUS.has(stripHash(url))) s = NEW_TAB_STATUS.get(stripHash(url));
-    if (s === 0) throw new Error(`Link unreachable - no HTTP response after 3 tries: ${url}`);
+    if (s === 0) throw new Error(`Link unreachable - no HTTP response after 4 tries: ${url}`);
     return s;
 }
 
@@ -538,6 +589,7 @@ function knownDefect(test, id, description) {
 }
 
 module.exports = {
+    openMobileMenu,
     gotoWithRetry,
     waitForHydration,
     MSG,

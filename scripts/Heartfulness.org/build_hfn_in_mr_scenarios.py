@@ -111,6 +111,8 @@ DEFECTS = [
      '1. iPhone 13 viewport\n2. Open /in-mr/kaushalam/\n3. Scroll to प्रशस्तिपत्र', 'Quote wraps inside the screen', 'Quote cut off left and right', 'HFN-MR-RSP-003 (kaushalam)'),
     ('DEF-MR-RSP-2', 'Low', 'Responsive / Accessibility', BASE + 'events/', 'On mobile the Events "फिल्टर" toggle has aria-label="SEARCH" - screen readers announce it as a second "SEARCH" button (same as in-en DEF-023)',
      '1. iPhone 13 viewport\n2. Open events, inspect the फिल्टर toggle', 'Accessible name फिल्टर / FILTERS', 'Accessible name SEARCH', 'HFN-MR-RSP-036'),
+    ('DEF-MR-HOM-2', 'Medium', 'Home / Heartfulness stories', BASE, 'Heartfulness stories: the Guy Shahar and Akshay Nagpal videos are uncompressed ~52 MB .mov files (Guy_Shaher_23cb98806a.mov, Akshay_623ed98f11.mov, served as binary/octet-stream) - very slow to start and keep buffering (Guy: 1.6 s played after 6 s; Akshay: 6.6 s in 20 s). The other 4 story videos are 3-13 MB MP4s and play smoothly. Fix: convert both to compressed MP4 (H.264) in the CMS.',
+     '1. Open the home page\n2. Heartfulness stories: go to Guy Shahar (slide 5) / Akshay Nagpal (slide 6)\n3. Play the video', 'The video starts within a few seconds and plays smoothly', 'Long wait before it starts, then keeps buffering', 'HFN-MR-HOME-033 HFN-MR-HOME-034'),
 ]
 
 # Issue-log tracker fields per defect: ID -> (title, priority, category, suggested fix).
